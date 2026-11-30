@@ -6,6 +6,8 @@
  *   Garuda     https://beasiswagaruda.kemdiktisaintek.go.id/ (+ official "Buku Panduan Pendaftaran Beasiswa Garuda 2027" PDF)
  *   Djarum     https://djarumbeasiswaplus.org/about-us (the site blocks automated access; the owner supplied a screenshot of the page)
  *   TELADAN    https://www.tanotofoundation.org/initiative/teladan/
+ *   Unggulan   https://beasiswaunggulan.kemendikdasmen.go.id/
+ *   Pertamina Sobat Bumi https://www.pertaminafoundation.org/
  *   BCA PPBP/PPTI + Bakti BCA: official BCA press releases on bca.co.id (karir.bca.co.id/beasiswa-bca is the registration page)
  * Not included: Beasiswa Bank Indonesia and SatuBeasiswa (sites block automated access); do not bypass blocks.
  * Rules: official source only, no figure that is not on the official page, summary <=150 chars, status <=80 chars,
@@ -15,7 +17,7 @@
 import type { Lang } from './i18n';
 type T = Record<Lang, string>;
 
-export const BEASISWA_CHECKED = '2026-11-26';
+export const BEASISWA_CHECKED = '2026-11-30';
 
 export type Scholarship = {
   name: string; url: string; group: 'siswa' | 'mahasiswa'; state: 'open' | 'unknown' | 'closed';
@@ -66,6 +68,18 @@ export const BEASISWA: Scholarship[] = [
     summary: { id: 'Dana pendidikan berupa uang saku dan bantuan biaya kuliah, program orientasi, dan jaringan alumni. Ada tiga kategori seleksi.', en: 'Education funds (living allowance and tuition aid), orientation program and alumni network. Three categories: financial, academic, non-academic.' },
     status: { id: 'Pendaftaran 3 Agustus - 30 September 2026 (sudah berakhir)', en: 'Applications 3 August - 30 September 2026 (closed)' },
   },
+  {
+    name: 'Beasiswa Unggulan (Kemendikdasmen)', url: 'https://beasiswaunggulan.kemendikdasmen.go.id/', group: 'mahasiswa', state: 'closed',
+    level: { id: 'Jenjang S1, S2, dan S3', en: 'S1, S2 and S3 levels' },
+    summary: { id: 'Pemberian biaya pendidikan oleh pemerintah bagi putra-putri terbaik bangsa di perguruan tinggi dalam atau luar negeri.', en: 'Government-funded education costs for outstanding Indonesians at universities in Indonesia or abroad.' },
+    status: { id: 'Jadwal 2026: pendaftaran 20-24 Agustus 2026 (sudah berakhir); jadwal 2027 belum tertulis.', en: '2026 schedule: applications 20-24 August 2026 (closed); 2027 dates not stated.' },
+  },
+  {
+    name: 'Beasiswa Pertamina Sobat Bumi (Pertamina Foundation)', url: 'https://www.pertaminafoundation.org/', group: 'siswa', state: 'closed',
+    level: { id: 'Putra-putri terbaik Indonesia berprestasi akademik dan non-akademik', en: 'Outstanding Indonesians with academic and non-academic achievements' },
+    summary: { id: 'Beasiswa Pertamina Foundation untuk putra-putri terbaik Indonesia yang berprestasi di bidang akademik dan non-akademik.', en: 'Pertamina Foundation scholarship for outstanding Indonesians with academic and non-academic achievements.' },
+    status: { id: 'Pendaftaran 1 - 31 Mei 2026 (sudah ditutup); penerima 2026 sudah diumumkan.', en: 'Applications 1 - 31 May 2026 (closed); 2026 recipients announced.' },
+  },
 ];
 
 export const BEASISWA_UI = {
@@ -74,7 +88,7 @@ export const BEASISWA_UI = {
   seeAll: { id: 'Lihat semua beasiswa →', en: 'See all scholarships →' } as T,
   open: { id: 'Dibuka', en: 'Open' } as T,
   closed: { id: 'Ditutup', en: 'Closed' } as T,
-  note: { id: 'Dirangkum dari situs resmi penyedia, diperiksa 26 November 2026. Syarat dan jadwal dapat berubah; selalu cek situs resminya.', en: 'Summarised from each provider’s official site, checked 26 November 2026. Terms and dates may change; always check the official site.' } as T,
+  note: { id: 'Dirangkum dari situs resmi penyedia, diperiksa 30 November 2026. Syarat dan jadwal dapat berubah; selalu cek situs resminya.', en: 'Summarised from each provider’s official site, checked 30 November 2026. Terms and dates may change; always check the official site.' } as T,
   pageTitle: { id: 'Info Beasiswa SMA dan Kuliah: Ringkasan dari Situs Resmi', en: 'Scholarships for SMA and University: Summaries from Official Sites' } as T,
   pageDesc: { id: 'Ringkasan beasiswa untuk siswa SMA/SMK dan mahasiswa (PIP, KIP Kuliah, Garuda, Djarum, TELADAN, BCA), dengan tautan ke situs resmi penyedia dan status pendaftaran.', en: 'Scholarship summaries for SMA/SMK students and university students (PIP, KIP Kuliah, Garuda, Djarum, TELADAN, BCA), with links to each provider’s official site and registration status.' } as T,
   groupSiswa: { id: 'Untuk siswa SMA/SMK dan calon mahasiswa', en: 'For SMA/SMK students and prospective university students' } as T,
