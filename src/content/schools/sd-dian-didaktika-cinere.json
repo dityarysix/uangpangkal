@@ -114,6 +114,58 @@
         "published": "2026-02-10"
       },
       "checked": "2026-11-22"
+    },
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "registrationFee": 550000,
+      "entryFee": {
+        "min": 28000000,
+        "max": 32000000
+      },
+      "tuition": {
+        "amount": 2800000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Pakaian seragam",
+            "en": "School uniforms"
+          },
+          "amount": 1850000
+        },
+        {
+          "label": {
+            "id": "Buku paket",
+            "en": "Textbooks"
+          },
+          "amount": 2750000
+        },
+        {
+          "label": {
+            "id": "Kegiatan tahunan",
+            "en": "Annual activities"
+          },
+          "amount": 4250000
+        },
+        {
+          "label": {
+            "id": "Iuran BP3 (bulanan)",
+            "en": "BP3 contribution (monthly)"
+          },
+          "amount": 20000
+        }
+      ],
+      "notes": {
+        "id": "Form A (calon siswa dari Dian Didaktika): pendaftaran & psikotes Rp550.000, uang pangkal Rp28.000.000, total pembayaran awal Rp40.220.000. Form B (dari luar): Rp600.000, Rp32.000.000, total Rp44.270.000. Total sama dengan jumlah semua komponen di halaman. SPP Rp2.800.000 dan iuran BP3 Rp20.000 adalah kewajiban bulanan.",
+        "en": "Form A (pupils from Dian Didaktika): registration & psychological test Rp550,000, entry fee Rp28,000,000, first-payment total Rp40,220,000. Form B (external pupils): Rp600,000, Rp32,000,000, total Rp44,270,000. Totals equal the sum of all listed items. Tuition Rp2,800,000 and BP3 contribution Rp20,000 are monthly obligations."
+      },
+      "source": {
+        "title": "PSB Dian Didaktika – Info Pendaftaran SD, Biaya Sekolah (situs resmi)",
+        "url": "https://infopsb.diandidaktika.sch.id/sd"
+      },
+      "checked": "2026-11-30"
     }
   ]
 }
