@@ -27,6 +27,44 @@
         "published": "2026-04-23"
       },
       "checked": "2026-11-22"
+    },
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "registrationFee": 200000,
+      "entryFee": {
+        "min": 10500000
+      },
+      "tuition": {
+        "amount": 800000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Biaya administrasi (tahunan)",
+            "en": "Administration fee (annual)"
+          },
+          "amount": 80000
+        },
+        {
+          "label": {
+            "id": "Asuransi (tahunan)",
+            "en": "Insurance (annual)"
+          },
+          "amount": 35000
+        }
+      ],
+      "notes": {
+        "id": "Biaya pangkal Rp10.500.000 sama untuk semua gelombang; total pembayaran awal Rp11.415.000 (pangkal + biaya tahunan Rp115.000 + SPP Juli 2027 Rp800.000). Promo potongan uang pangkal: Early Bird Intern 25% (17 Nov 2025–31 Mar 2026, khusus peserta dari TK Maitreyawira), Early Bird Ekstern 10% (17 Nov 2025–31 Mar 2026, dari TK umum), Gelombang I Intern 15% (1 Apr–30 Sep 2026); potongan saudara kandung Rp500.000 (semua gelombang, sampai kuota terpenuhi). Formulir pendaftaran Rp200.000. Belum termasuk seragam dan buku paket (dibeli di Koperasi Sekolah). Tidak ada uang pangkal saat naik kelas. HATI-HATI: gambar rincian ini diunggah akun pihak ketiga (@pusat.info.sumsel, berlabel 'AI content'), bukan akun resmi sekolah; konfirmasi ke sekolah (CP Admin SD 085380808003 tertera di dokumen).",
+        "en": "Entry (pangkal) fee Rp10,500,000 is the same in every wave; first-payment total Rp11,415,000 (entry fee + annual fees Rp115,000 + July 2027 tuition Rp800,000). Entry-fee discounts: Early Bird Intern 25% (17 Nov 2025–31 Mar 2026, for pupils from Maitreyawira kindergarten), Early Bird External 10% (17 Nov 2025–31 Mar 2026, other kindergartens), Wave I Intern 15% (1 Apr–30 Sep 2026); sibling discount Rp500,000 (all waves, while quota lasts). Registration form Rp200,000. Uniforms and textbooks not included (bought at the school cooperative). No entry fee on moving up a grade. CAUTION: this fee table was posted by a third-party account (@pusat.info.sumsel, labelled 'AI content'), not the school's official account; confirm with the school (admin contact 085380808003 is printed on the document)."
+      },
+      "source": {
+        "title": "Rincian Biaya SPMB SD Maitreyawira TP 2027/2028 (unggahan Instagram @pusat.info.sumsel, 5 Mei 2026)",
+        "url": "https://www.instagram.com/p/DX8D-P0zK9K/",
+        "published": "2026-05-05"
+      },
+      "checked": "2026-11-30"
     }
   ]
 }

@@ -22,6 +22,10 @@ Sources:
   (official SPH site; 2026/2027 stated; read 2026-11-30). The page has campus tabs (Lippo Village, Sentul City, Lippo Cikarang, Kemang Village,
   Pluit Village) but only the default tab (Lippo Village) is in the HTML, so only Lippo Village is updated. DPP is described as an ANNUAL fee
   with multi-year prepay discounts, so it goes to otherFees, not entryFee.
+- Sekolah Maitreyawira Palembang (SD), image "Rincian Biaya Sistem Penerimaan Murid Baru SD Maitreyawira TP 2027/2028" in an Instagram post by
+  @pusat.info.sumsel (third-party info account labelled "AI content", NOT the school's account; post dated 5 May 2026), supplied as a screenshot by the
+  owner on 2026-11-30. The table looks like the school's own document; items add up (10.500.000 + 115.000 + 800.000 = 11.415.000). Year 2027/2028 stated.
+  Post URL read from the screenshot address bar: https://www.instagram.com/p/DX8D-P0zK9K/
 Rejected in this drive: Kalderanews 2023 Makassar list (figures belonged to Al-Akhyar, already in the data; SD Kristen YHS has none).
 """
 from seedlib import *
@@ -146,3 +150,14 @@ upsert("sekolah-pelita-harapan-lippo-village", level="SMA", year="2026/2027", **
        otherFees=[SPH_DPP, fee("SPP per tahun Kelas 11–12 (IB Diploma)", "Tuition per year, Grades 11–12 (IB Diploma)", 411000000)], source=SPH_SRC, checked=CHK,
        notes=L("Kelas 10 (IB MYP): SPP Rp342.000.000 per tahun; Kelas 11–12 (IB Diploma): Rp411.000.000 per tahun." + SPH_NOTE_ID,
                "Grade 10 (IB MYP): tuition Rp342,000,000 per year; Grades 11–12 (IB Diploma): Rp411,000,000 per year." + SPH_NOTE_EN))
+
+
+# --- Sekolah Maitreyawira Palembang: SD 2027/2028 (fee table image reposted on Instagram by a third-party account)
+upsert("sekolah-maitreyawira-palembang", name="Sekolah Maitreyawira Palembang", city="Kota Palembang", level="SD", year="2027/2028",
+       religion="Buddha", registrationFee=200000, entryFee={"min": 10500000},
+       tuition={"amount": 800000, "period": "month"},
+       otherFees=[fee("Biaya administrasi (tahunan)", "Administration fee (annual)", 80000), fee("Asuransi (tahunan)", "Insurance (annual)", 35000)],
+       notes=L("Biaya pangkal Rp10.500.000 sama untuk semua gelombang; total pembayaran awal Rp11.415.000 (pangkal + biaya tahunan Rp115.000 + SPP Juli 2027 Rp800.000). Promo potongan uang pangkal: Early Bird Intern 25% (17 Nov 2025–31 Mar 2026, khusus peserta dari TK Maitreyawira), Early Bird Ekstern 10% (17 Nov 2025–31 Mar 2026, dari TK umum), Gelombang I Intern 15% (1 Apr–30 Sep 2026); potongan saudara kandung Rp500.000 (semua gelombang, sampai kuota terpenuhi). Formulir pendaftaran Rp200.000. Belum termasuk seragam dan buku paket (dibeli di Koperasi Sekolah). Tidak ada uang pangkal saat naik kelas. HATI-HATI: gambar rincian ini diunggah akun pihak ketiga (@pusat.info.sumsel, berlabel 'AI content'), bukan akun resmi sekolah; konfirmasi ke sekolah (CP Admin SD 085380808003 tertera di dokumen).",
+               "Entry (pangkal) fee Rp10,500,000 is the same in every wave; first-payment total Rp11,415,000 (entry fee + annual fees Rp115,000 + July 2027 tuition Rp800,000). Entry-fee discounts: Early Bird Intern 25% (17 Nov 2025–31 Mar 2026, for pupils from Maitreyawira kindergarten), Early Bird External 10% (17 Nov 2025–31 Mar 2026, other kindergartens), Wave I Intern 15% (1 Apr–30 Sep 2026); sibling discount Rp500,000 (all waves, while quota lasts). Registration form Rp200,000. Uniforms and textbooks not included (bought at the school cooperative). No entry fee on moving up a grade. CAUTION: this fee table was posted by a third-party account (@pusat.info.sumsel, labelled 'AI content'), not the school's official account; confirm with the school (admin contact 085380808003 is printed on the document)."),
+       source={"title": "Rincian Biaya SPMB SD Maitreyawira TP 2027/2028 (unggahan Instagram @pusat.info.sumsel, 5 Mei 2026)", "url": "https://www.instagram.com/p/DX8D-P0zK9K/", "published": "2026-05-05"},
+       checked=CHK)
