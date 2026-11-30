@@ -1,0 +1,86 @@
+{
+  "name": "SD Integral Luqman Al-Hakim Jember",
+  "city": "Kabupaten Jember",
+  "district": "Sumbersari",
+  "address": "Jl. Kaliurang No. 5, Krajan Barat, Sumbersari, Kabupaten Jember",
+  "levels": [
+    "SD"
+  ],
+  "religion": "Islam",
+  "website": "https://lah.sch.id",
+  "fees": [
+    {
+      "level": "SD",
+      "academicYear": "2024/2025",
+      "registrationFee": 150000,
+      "entryFee": {
+        "min": 5500000,
+        "max": 7500000
+      },
+      "tuition": {
+        "amount": 525000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Kegiatan (per tahun)",
+            "en": "Activities (per year)"
+          },
+          "amount": 700000
+        },
+        {
+          "label": {
+            "id": "Seragam putri (sekali)",
+            "en": "Uniform, girls (once)"
+          },
+          "amount": 1200000
+        },
+        {
+          "label": {
+            "id": "Seragam putra (sekali)",
+            "en": "Uniform, boys (once)"
+          },
+          "amount": 1150000
+        },
+        {
+          "label": {
+            "id": "Buku (per tahun)",
+            "en": "Books (per year)"
+          },
+          "amount": 850000
+        },
+        {
+          "label": {
+            "id": "Multimedia pembelajaran (sekali)",
+            "en": "Learning multimedia (once)"
+          },
+          "amount": 300000
+        },
+        {
+          "label": {
+            "id": "Sampul rapor + foto (sekali)",
+            "en": "Report cover + photo (once)"
+          },
+          "amount": 75000
+        },
+        {
+          "label": {
+            "id": "Kalender (per tahun)",
+            "en": "Calendar (per year)"
+          },
+          "amount": 30000
+        }
+      ],
+      "notes": {
+        "id": "Gelombang inden (1 Agu–31 Des 2023): pendaftaran Rp150.000 (sudah termasuk potongan 50%), pengembangan gedung Rp5.500.000, total Rp9.330.000 (putri) / Rp9.280.000 (putra). Gelombang reguler (1 Jan–30 Apr 2024): pendaftaran Rp300.000, pengembangan gedung Rp7.500.000, total Rp11.480.000 / Rp11.430.000. Data lama (2024/2025); lembar 2026/2027 belum ditemukan. Tabel berupa gambar di situs sekolah.",
+        "en": "Early (inden) wave (1 Aug–31 Dec 2023): registration Rp150,000 (includes a 50% discount), building development Rp5,500,000, total Rp9,330,000 (girls) / Rp9,280,000 (boys). Regular wave (1 Jan–30 Apr 2024): registration Rp300,000, building development Rp7,500,000, total Rp11,480,000 / Rp11,430,000. Older data (2024/2025); a 2026/2027 sheet was not found. The table is an image on the school site."
+      },
+      "source": {
+        "title": "SD Luqman Al-Hakim Jember – PPDB: Rincian Biaya TA 2024/2025 (situs resmi)",
+        "url": "https://lah.sch.id/ppdb"
+      },
+      "checked": "2026-11-30"
+    }
+  ]
+}

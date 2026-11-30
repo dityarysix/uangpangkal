@@ -1,7 +1,12 @@
 ---
 import AreaView from '../../../views/AreaView.astro';
-import { AREAS } from '../../../lib/areas';
-export const getStaticPaths = () => AREAS.map((a) => ({ params: { area: a.slug } }));
+import { AREAS, areaOfCity } from '../../../lib/areas';
+import { allSchools } from '../../../lib/schools';
+// Only areas that already have at least one school get a page (empty pages would be thin content).
+export const getStaticPaths = async () => {
+  const used = new Set((await allSchools()).map((s) => areaOfCity(s.data.city).slug));
+  return AREAS.filter((a) => used.has(a.slug)).map((a) => ({ params: { area: a.slug } }));
+};
 const { area } = Astro.params;
 ---
 <AreaView lang="en" slug={area!} />

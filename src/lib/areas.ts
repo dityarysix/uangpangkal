@@ -95,13 +95,38 @@ export const AREAS = [
   },
   {
     slug: 'samarinda-raya',
-    name: { id: 'Samarinda Raya', en: 'Greater Samarinda' },
+    name: { id: 'Samarinda/Balikpapan Raya', en: 'Greater Samarinda/Balikpapan' },
     cities: ['Kota Samarinda', 'Kutai Kartanegara', 'Bontang', 'Balikpapan'],
   },
   {
     slug: 'makassar-raya',
     name: { id: 'Makassar Raya', en: 'Greater Makassar' },
     cities: ['Kota Makassar', 'Gowa', 'Maros', 'Takalar'],
+  },
+  {
+    slug: 'cirebon-raya',
+    name: { id: 'Cirebon Raya', en: 'Greater Cirebon' },
+    cities: ['Kota Cirebon', 'Kabupaten Cirebon', 'Kabupaten Indramayu', 'Kabupaten Majalengka', 'Kabupaten Kuningan'],
+  },
+  {
+    slug: 'jember-raya',
+    name: { id: 'Jember Raya', en: 'Greater Jember' },
+    cities: ['Kabupaten Jember', 'Banyuwangi', 'Lumajang', 'Bondowoso', 'Situbondo', 'Probolinggo'],
+  },
+  {
+    slug: 'manado-raya',
+    name: { id: 'Manado Raya', en: 'Greater Manado' },
+    cities: ['Kota Manado', 'Kota Bitung', 'Kota Tomohon', 'Kabupaten Minahasa'],
+  },
+  {
+    slug: 'pontianak-raya',
+    name: { id: 'Pontianak Raya', en: 'Greater Pontianak' },
+    cities: ['Kota Pontianak', 'Kabupaten Kubu Raya', 'Kabupaten Mempawah'],
+  },
+  {
+    slug: 'jambi-raya',
+    name: { id: 'Jambi Raya', en: 'Greater Jambi' },
+    cities: ['Kota Jambi', 'Kabupaten Muaro Jambi', 'Kabupaten Batanghari'],
   },
 ] as const;
 

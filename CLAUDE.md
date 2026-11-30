@@ -16,7 +16,7 @@ fees** (uang pangkal / entry fee, SPP / tuition, registration and other fees) an
 - Repo: `dityarysix/uangpangkal` (branch `main`). Every push to `main` deploys to GitHub Pages.
 - Domain `uangpangkal.com` is registered at **Hostinger** (DNS: four GitHub Pages A records + `www` CNAME to
   `dityarysix.github.io`; Hostinger's default nameservers stay as they are). HTTPS is enforced in GitHub Pages.
-- Status (Nov 2026): **620 schools, 20 areas**, AdSense **approved** (Nov 2026), Google Analytics live,
+- Status (30 Nov 2026): **633 schools, 22 areas shown** (25 defined), AdSense **approved** (Nov 2026), Google Analytics live,
   Search Console verified with `https://uangpangkal.com/sitemap-index.xml` submitted.
 
 ## 2. Stack and repo map
@@ -60,6 +60,11 @@ strings (e.g. 'Jakarta Selatan', 'Kota Bekasi', 'Kabupaten Bekasi', 'Surakarta (
   includes Balikpapan, Bontang and Kutai Kartanegara.
 - The home page shows only areas that have ≥1 school. Adding/renaming an area: edit areas.ts, add redirects
   for any changed slug, rebuild. Never remove a city that schools still use (build fails).
+
+- Added 30 Nov 2026: Cirebon Raya, Jember Raya (have schools), and Manado Raya, Pontianak Raya, Jambi Raya (defined in areas.ts but
+  EMPTY: area pages and home cards appear only once a school exists; private-school fees there are rarely published online — the owner
+  may supply brochures/screenshots). Samarinda Raya is displayed as "Samarinda/Balikpapan Raya" (slug unchanged). The home hero says
+  "22 kota besar": raise it (ask the owner first) when an empty area gets its first school.
 
 ## 4. Data model and how to add data
 
@@ -185,7 +190,7 @@ Admission entry: `level?`, `academicYear`, `period{id,en}?`, `steps[{id,en}]`, `
   figure; plus "Sebanyak N sekolah sudah memiliki data tahun ajaran <CURRENT_YEAR-1> atau lebih baru".
   **Never hardcode numbers** (no medians — owner asked to remove them); levels without data are skipped.
 - **Home hero** (`i18n.ts` heroTitle/heroLead): "Berapa biaya masuk sekolah swasta?" / "Bandingkan uang
-  pangkal, SPP, dan prosedur pendaftaran lebih dari 600 sekolah swasta di 20 kota besar di Indonesia."
+  pangkal, SPP, dan prosedur pendaftaran lebih dari 600 sekolah swasta di 22 kota besar di Indonesia."
   Update the number only if the owner asks (or when it passes a round milestone, ask first).
 - **CURRENT_YEAR** in i18n.ts = '2027/2028' (the "latest fees" badge and the recent-data sentence use it).
   Move it forward one year when the next SPMB cycle starts (around August–September), after asking the owner.
