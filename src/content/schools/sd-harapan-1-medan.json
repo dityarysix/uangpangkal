@@ -2,11 +2,12 @@
   "name": "SD Harapan 1 Medan",
   "city": "Kota Medan",
   "district": "Medan Maimun",
-  "address": "Jl. Imam Bonjol No.32, Medan Maimun, Kota Medan",
+  "address": "Jl. Imam Bonjol No.35, Jati, Kec. Medan Maimun, Kota Medan, Sumatera Utara 20152",
   "levels": [
     "SD"
   ],
   "religion": "Islam",
+  "website": "https://www.harapan.ac.id",
   "fees": [
     {
       "level": "SD",
@@ -39,6 +40,37 @@
         "published": "2023-10-25"
       },
       "checked": "2026-11-22"
+    },
+    {
+      "level": "SD",
+      "academicYear": "2026/2027",
+      "registrationFee": 500000,
+      "entryFee": {
+        "min": 4500000
+      },
+      "tuition": {
+        "amount": 750000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Uang sarana pendidikan (sekali bayar)",
+            "en": "Education facilities fee (one-off)"
+          },
+          "amount": 1250000
+        }
+      ],
+      "notes": {
+        "id": "Rincian Kampus 1 (Jl. Imam Bonjol No.35) TA 2026/2027: pendaftaran Rp500.000, uang sarana pendidikan Rp1.250.000, uang pangkal Rp4.500.000, uang sekolah Rp750.000 per bulan; total biaya awal Rp7.000.000 (termasuk uang sekolah bulan pertama). Diskon uang pangkal 50% untuk pendaftaran 17 Nov 2025–28 Feb 2026 (syarat dan ketentuan berlaku). Kampus II (Johor, Deli Tua) tidak tercantum dalam tabel ini. Sumber: unggahan Instagram resmi Yayasan Pendidikan Harapan.",
+        "en": "Campus 1 (Jl. Imam Bonjol No.35) breakdown for 2026/2027: registration Rp500,000, education facilities fee Rp1.250.000, entry fee Rp4.500.000, tuition Rp750.000 per month; total initial payment Rp7.000.000 (including the first month's tuition). 50% entry-fee discount for registration 17 Nov 2025–28 Feb 2026 (terms apply). Campus II (Johor, Deli Tua) is not in this table. Source: official Instagram post of Yayasan Pendidikan Harapan."
+      },
+      "source": {
+        "title": "Pendaftaran Peserta Didik Baru Kampus 1 TA 2026-2027 – rincian biaya (Instagram resmi @yaspendharmedan, 24 Des 2025)",
+        "url": "https://www.instagram.com/p/DSo_rZhE0bv/",
+        "published": "2025-12-24"
+      },
+      "checked": "2026-11-30"
     }
   ]
 }

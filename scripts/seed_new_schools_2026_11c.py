@@ -26,6 +26,10 @@ Sources:
   @pusat.info.sumsel (third-party info account labelled "AI content", NOT the school's account; post dated 5 May 2026), supplied as a screenshot by the
   owner on 2026-11-30. The table looks like the school's own document; items add up (10.500.000 + 115.000 + 800.000 = 11.415.000). Year 2027/2028 stated.
   Post URL read from the screenshot address bar: https://www.instagram.com/p/DX8D-P0zK9K/
+- Yayasan Pendidikan Harapan Medan, Kampus 1 (Jl. Imam Bonjol No.35): image "Pendaftaran Peserta Didik Baru Kampus 1 / TA 2026-2027" in the Instagram
+  post https://www.instagram.com/p/DSo_rZhE0bv/ by the foundation's OWN account @yaspendharmedan (posted 24 Dec 2025), supplied as a screenshot by the
+  owner on 2026-11-30. Columns are separate school units on the campus (TK 1, SD 1, SD 2, SMP 1, SMP 2, SMA 1). Each column's total equals the sum of
+  its items. Kampus II (Johor, Deli Tua) is listed in the caption but has no fee table, so it is not included. Year 2026/2027 stated.
 Rejected in this drive: Kalderanews 2023 Makassar list (figures belonged to Al-Akhyar, already in the data; SD Kristen YHS has none).
 """
 from seedlib import *
@@ -161,3 +165,25 @@ upsert("sekolah-maitreyawira-palembang", name="Sekolah Maitreyawira Palembang", 
                "Entry (pangkal) fee Rp10,500,000 is the same in every wave; first-payment total Rp11,415,000 (entry fee + annual fees Rp115,000 + July 2027 tuition Rp800,000). Entry-fee discounts: Early Bird Intern 25% (17 Nov 2025–31 Mar 2026, for pupils from Maitreyawira kindergarten), Early Bird External 10% (17 Nov 2025–31 Mar 2026, other kindergartens), Wave I Intern 15% (1 Apr–30 Sep 2026); sibling discount Rp500,000 (all waves, while quota lasts). Registration form Rp200,000. Uniforms and textbooks not included (bought at the school cooperative). No entry fee on moving up a grade. CAUTION: this fee table was posted by a third-party account (@pusat.info.sumsel, labelled 'AI content'), not the school's official account; confirm with the school (admin contact 085380808003 is printed on the document)."),
        source={"title": "Rincian Biaya SPMB SD Maitreyawira TP 2027/2028 (unggahan Instagram @pusat.info.sumsel, 5 Mei 2026)", "url": "https://www.instagram.com/p/DX8D-P0zK9K/", "published": "2026-05-05"},
        checked=CHK)
+
+
+# --- Yayasan Pendidikan Harapan Medan, Kampus 1: six units, TA 2026/2027 (official Instagram account)
+HRP_SRC = {"title": "Pendaftaran Peserta Didik Baru Kampus 1 TA 2026-2027 – rincian biaya (Instagram resmi @yaspendharmedan, 24 Des 2025)",
+           "url": "https://www.instagram.com/p/DSo_rZhE0bv/", "published": "2025-12-24"}
+HRP = dict(city="Kota Medan", district="Medan Maimun", website="https://www.harapan.ac.id",
+           address="Jl. Imam Bonjol No.35, Jati, Kec. Medan Maimun, Kota Medan, Sumatera Utara 20152")
+HRP_UNITS = [  # slug, name, level, sarana, pangkal, spp, total
+    ("tk-harapan-1-medan", "TK Harapan 1 Medan", "TK", 1000000, 4000000, 650000, 6150000),
+    ("sd-harapan-1-medan", "SD Harapan 1 Medan", "SD", 1250000, 4500000, 750000, 7000000),
+    ("sd-harapan-2-medan", "SD Harapan 2 Medan", "SD", 1500000, 4500000, 850000, 7350000),
+    ("smp-harapan-1-medan", "SMP Harapan 1 Medan", "SMP", 1500000, 5500000, 850000, 8350000),
+    ("smp-harapan-2-medan", "SMP Harapan 2 Medan", "SMP", 1100000, 5200000, 800000, 7600000),
+    ("sma-harapan-1-medan", "SMA Harapan 1 Medan", "SMA", 1750000, 6500000, 1000000, 9750000),
+]
+def rp(n): return "Rp" + f"{n:,}".replace(",", ".")
+for slug, name, lvl, sarana, pangkal, spp, total in HRP_UNITS:
+    upsert(slug, name=name, level=lvl, year="2026/2027", **HRP, registrationFee=500000, entryFee={"min": pangkal},
+           tuition={"amount": spp, "period": "month"}, otherFees=[fee("Uang sarana pendidikan (sekali bayar)", "Education facilities fee (one-off)", sarana)],
+           notes=L(f"Rincian Kampus 1 (Jl. Imam Bonjol No.35) TA 2026/2027: pendaftaran Rp500.000, uang sarana pendidikan {rp(sarana)}, uang pangkal {rp(pangkal)}, uang sekolah {rp(spp)} per bulan; total biaya awal {rp(total)} (termasuk uang sekolah bulan pertama). Diskon uang pangkal 50% untuk pendaftaran 17 Nov 2025–28 Feb 2026 (syarat dan ketentuan berlaku). Kampus II (Johor, Deli Tua) tidak tercantum dalam tabel ini. Sumber: unggahan Instagram resmi Yayasan Pendidikan Harapan.",
+                   f"Campus 1 (Jl. Imam Bonjol No.35) breakdown for 2026/2027: registration Rp500,000, education facilities fee {rp(sarana)}, entry fee {rp(pangkal)}, tuition {rp(spp)} per month; total initial payment {rp(total)} (including the first month's tuition). 50% entry-fee discount for registration 17 Nov 2025–28 Feb 2026 (terms apply). Campus II (Johor, Deli Tua) is not in this table. Source: official Instagram post of Yayasan Pendidikan Harapan."),
+           source=HRP_SRC, checked=CHK)
