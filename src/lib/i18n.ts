@@ -7,8 +7,8 @@ const dict = {
   },
   heroTitle: { id: 'Berapa biaya masuk sekolah swasta?', en: 'How much does a private school cost?' },
   heroLead: {
-    id: 'Bandingkan uang pangkal, SPP, dan prosedur pendaftaran lebih dari 600 sekolah swasta di 20 kota besar di Indonesia.',
-    en: 'Compare entry fees, tuition and admission procedures of more than 600 private schools in 20 major cities across Indonesia.',
+    id: 'Bandingkan uang pangkal, SPP, dan prosedur pendaftaran lebih dari 600 sekolah swasta di 25 kota besar di Indonesia.',
+    en: 'Compare entry fees, tuition and admission procedures of more than 600 private schools in 25 major cities across Indonesia.',
   },
   searchPlaceholder: { id: 'Cari nama sekolah…', en: 'Search school name…' },
   allAreas: { id: 'Semua wilayah', en: 'All areas' },

@@ -185,7 +185,7 @@ Admission entry: `level?`, `academicYear`, `period{id,en}?`, `steps[{id,en}]`, `
   figure; plus "Sebanyak N sekolah sudah memiliki data tahun ajaran <CURRENT_YEAR-1> atau lebih baru".
   **Never hardcode numbers** (no medians — owner asked to remove them); levels without data are skipped.
 - **Home hero** (`i18n.ts` heroTitle/heroLead): "Berapa biaya masuk sekolah swasta?" / "Bandingkan uang
-  pangkal, SPP, dan prosedur pendaftaran lebih dari 600 sekolah swasta di 20 kota besar di Indonesia."
+  pangkal, SPP, dan prosedur pendaftaran lebih dari 600 sekolah swasta di 25 kota besar di Indonesia."
   Update the number only if the owner asks (or when it passes a round milestone, ask first).
 - **CURRENT_YEAR** in i18n.ts = '2027/2028' (the "latest fees" badge and the recent-data sentence use it).
   Move it forward one year when the next SPMB cycle starts (around August–September), after asking the owner.
