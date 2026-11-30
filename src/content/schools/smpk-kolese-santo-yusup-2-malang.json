@@ -1,0 +1,65 @@
+{
+  "name": "SMPK Kolese Santo Yusup 2 Malang (Kosayu 2)",
+  "city": "Kota Malang",
+  "district": "Blimbing",
+  "address": "Jl. Simpang Borobudur No. 1, Malang 65142",
+  "levels": [
+    "SMP"
+  ],
+  "curriculum": [
+    "Nasional"
+  ],
+  "religion": "Katolik",
+  "website": "https://spmb.kosayu.org",
+  "phone": "0341-491776",
+  "fees": [
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "registrationFee": 300000,
+      "entryFee": {
+        "min": 8000000,
+        "max": 10000000
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Uang kegiatan 1 tahun, buku paket, modul/LKS",
+            "en": "Activities (1 year), textbooks and modules"
+          },
+          "amount": 2575000
+        },
+        {
+          "label": {
+            "id": "Seragam sekolah (1 paket)",
+            "en": "School uniform (1 set)"
+          },
+          "amount": 1650000
+        },
+        {
+          "label": {
+            "id": "Uang pangkal asrama putra (sekali, khusus asrama)",
+            "en": "Boys' dormitory entry fee (one-off, boarders only)"
+          },
+          "amount": 8000000
+        },
+        {
+          "label": {
+            "id": "Uang bulanan asrama putra (per bulan, khusus asrama)",
+            "en": "Boys' dormitory monthly fee (boarders only)"
+          },
+          "amount": 3500000
+        }
+      ],
+      "notes": {
+        "id": "Uang pangkal Rp8.000.000 untuk lulusan SD satu Yayasan Kosayu, Rp10.000.000 untuk SD luar Kosayu; dibayar sekali. SPP per bulan 'sesuai penetapan sekolah' (nominal tidak dicantumkan di pedoman). Butir 2–7 dikembalikan 100% bila tidak lulus.",
+        "en": "Entry fee Rp8,000,000 for graduates of Kosayu foundation primary schools, Rp10,000,000 for outside schools; paid once. Monthly tuition is 'as set by the school' (amount not stated in the guide). Items 2-7 are refunded 100% if not accepted."
+      },
+      "source": {
+        "title": "Pedoman SPMB SMPK Kolese Santo Yusup 2 TP 2027-2028 (PDF resmi)",
+        "url": "http://www.kosayu.org/spmb/assets1/Buku%20Pedoman%20SMPK%202%20SPMB%202027-2028.pdf"
+      },
+      "checked": "2026-11-30"
+    }
+  ]
+}

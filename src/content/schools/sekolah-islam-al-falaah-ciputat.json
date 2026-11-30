@@ -4,12 +4,44 @@
   "district": "Ciputat",
   "address": "Villa Mutiara, Sawah Baru, Ciputat, Tangerang Selatan",
   "levels": [
+    "TK",
     "SD",
     "SMP"
   ],
   "religion": "Islam",
   "website": "https://sekolahal-falaah.sch.id",
   "fees": [
+    {
+      "level": "TK",
+      "academicYear": "2027/2028",
+      "registrationFee": 315000,
+      "entryFee": {
+        "min": 7437500,
+        "max": 8750000
+      },
+      "tuition": {
+        "amount": 900000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Seragam 5 stel, kegiatan 1 tahun, BKOMG",
+            "en": "5 uniforms, 1 year of activities, parents' association"
+          },
+          "amount": 3785000
+        }
+      ],
+      "notes": {
+        "id": "Uang pangkal normal Rp8.750.000; diskon 15% (kakak/adik di Al-Falaah) Rp7.437.500; diskon 10% (kakak/adik alumni) Rp7.875.000. Total normal Rp13.435.000 (termasuk SPP Juli 2027). Tahap I 60% pada 2–11 Des 2026, tahap II 40% pada 25 Jan–3 Feb 2027; mundur dipotong 80%. SPP naik Rp50.000 per tahun. Kelompok A usia 4,2 tahun pada Juli 2027.",
+        "en": "Normal entry fee Rp8,750,000; 15% discount (sibling at Al-Falaah) Rp7,437,500; 10% discount (sibling/alumni) Rp7,875,000. Normal total Rp13,435,000 (incl. July 2027 tuition). Stage I 60% on 2-11 Dec 2026, stage II 40% on 25 Jan-3 Feb 2027; withdrawal forfeits 80%. Tuition rises Rp50,000 per year. Group A age 4.2 years in July 2027."
+      },
+      "source": {
+        "title": "Prosedur SPMB TK Al-Falaah TA 2027/2028 (PDF situs resmi)",
+        "url": "https://sekolahal-falaah.sch.id/wp-content/uploads/2026/07/TK-PROSEDUR-SPMB-2027-2028.pdf"
+      },
+      "checked": "2026-11-30"
+    },
     {
       "level": "SD",
       "academicYear": "2027/2028",

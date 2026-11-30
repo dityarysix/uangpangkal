@@ -1,0 +1,108 @@
+{
+  "name": "Pondok Modern Darul Ishlah Palima",
+  "city": "Kabupaten Serang",
+  "district": "Pabuaran",
+  "address": "Jl. Perbankan, Kp. Jalupang Wetan RT 05/02, Ds. Sindangheula, Kec. Pabuaran, Kab. Serang, Banten 42163",
+  "levels": [
+    "SMP",
+    "SMA"
+  ],
+  "curriculum": [
+    "Nasional"
+  ],
+  "religion": "Islam",
+  "website": "https://pmdi.sch.id",
+  "phone": "021 5570 0436",
+  "fees": [
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "registrationFee": 400000,
+      "entryFee": {
+        "min": 13115000,
+        "max": 13115000
+      },
+      "tuition": {
+        "amount": 1825000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Buku paket (per tahun)",
+            "en": "Textbooks (per year)"
+          },
+          "amount": 1100000
+        },
+        {
+          "label": {
+            "id": "Perlengkapan siswa (seragam, rapor, foto)",
+            "en": "Student kit (uniform, report, photos)"
+          },
+          "amount": 1500000
+        },
+        {
+          "label": {
+            "id": "Iuran OSIS (per bulan)",
+            "en": "Student council dues (per month)"
+          },
+          "amount": 10000
+        }
+      ],
+      "notes": {
+        "id": "Entry fee = Dana Pengembangan Pendidikan (DPP) sekali bayar. SPP Juli 2027 sudah termasuk laundry seragam. Total biaya pendidikan awal Rp17.550.000; beasiswa alumni THI −Rp3.000.000. SK Yayasan ditetapkan 14 Sep 2026.",
+        "en": "Entry fee = one-off education development fund (DPP). July 2027 tuition includes uniform laundry. Total initial cost Rp17,550,000; THI alumni scholarship −Rp3,000,000. Foundation decree dated 14 Sep 2026."
+      },
+      "source": {
+        "title": "Informasi SPMB 2027/2028 – Biaya SPMB (situs resmi PMDI)",
+        "url": "https://pmdi.sch.id/psb/"
+      },
+      "checked": "2026-11-30"
+    },
+    {
+      "level": "SMA",
+      "academicYear": "2027/2028",
+      "registrationFee": 400000,
+      "entryFee": {
+        "min": 3085000,
+        "max": 13085000
+      },
+      "tuition": {
+        "amount": 1800000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Buku paket (per tahun)",
+            "en": "Textbooks (per year)"
+          },
+          "amount": 1200000
+        },
+        {
+          "label": {
+            "id": "Perlengkapan siswa (seragam, rapor, foto)",
+            "en": "Student kit (uniform, report, photos)"
+          },
+          "amount": 1655000
+        },
+        {
+          "label": {
+            "id": "Iuran OSIS (per bulan)",
+            "en": "Student council dues (per month)"
+          },
+          "amount": 10000
+        }
+      ],
+      "notes": {
+        "id": "MA Darul Ishlah. DPP Rp3.085.000 untuk siswa internal (lulusan SMP PMDI) dan Rp13.085.000 untuk eksternal; biaya registrasi Rp400.000 untuk eksternal. Total masuk internal Rp7.750.000, eksternal Rp17.750.000.",
+        "en": "MA Darul Ishlah. DPP Rp3,085,000 for internal students (PMDI SMP graduates) and Rp13,085,000 for external students; registration Rp400,000 for external students. Total initial cost Rp7,750,000 internal, Rp17,750,000 external."
+      },
+      "source": {
+        "title": "Informasi SPMB 2027/2028 – Biaya SPMB (situs resmi PMDI)",
+        "url": "https://pmdi.sch.id/psb/"
+      },
+      "checked": "2026-11-30"
+    }
+  ]
+}
