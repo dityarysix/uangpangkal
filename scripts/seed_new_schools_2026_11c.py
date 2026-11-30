@@ -11,6 +11,13 @@ Sources:
 - SD Dian Didaktika Cinere, "PSB Info Pendaftaran SD" https://infopsb.diandidaktika.sch.id/sd (undated; 2027/2028 stated in the
   agenda). City Depok / Cinere confirmed on the school's own site https://diandidaktika.sch.id. Form A = pupils from Dian Didaktika,
   Form B = external pupils. Both totals (Rp40.220.000 / Rp44.270.000) equal the sum of the listed items.
+- Assunnah Cirebon (Yayasan Assunnah), "PPDB Assunnah Cirebon 2027/2028 - Rincian Biaya Pendidikan" https://ppdb.assunnahcirebon.com/
+  (undated; T.A. 2027/2028 stated). Address from the same page. Each tier shows "Total Biaya Masuk Awal" (an all-in first payment that
+  includes uang pangkal, infak bangunan, first SPP, komite, uniforms, books, photo, eating utensils), "SPP Bulanan" and "Biaya Pendaftaran".
+  Full-day and boarding tiers share one entry per level (entryFee min/max = full day..boarding; boarding SPP in otherFees).
+  I'dad Lughoh (Rp22.600.000) and Ma'had Aly tiers are outside KB-SMA and not included.
+- SD Integral Luqman Al-Hakim Jember, PPDB page image "Rincian Biaya SD Luqman Al-Hakim TA 2024/2025" https://lah.sch.id/ppdb
+  (inden 1 Aug-31 Dec 2023, regular 1 Jan-30 Apr 2024). Image read by eye; totals reconcile. Older data, labelled as such.
 Rejected in this drive: Kalderanews 2023 Makassar list (figures belonged to Al-Akhyar, already in the data; SD Kristen YHS has none).
 """
 from seedlib import *
@@ -71,3 +78,41 @@ upsert("sd-dian-didaktika-cinere", name="SD Dian Didaktika Cinere", city="Depok"
                "Form A (pupils from Dian Didaktika): registration & psychological test Rp550,000, entry fee Rp28,000,000, first-payment total Rp40,220,000. Form B (external pupils): Rp600,000, Rp32,000,000, total Rp44,270,000. Totals equal the sum of all listed items. Tuition Rp2,800,000 and BP3 contribution Rp20,000 are monthly obligations."),
        source={"title": "PSB Dian Didaktika – Info Pendaftaran SD, Biaya Sekolah (situs resmi)", "url": "https://infopsb.diandidaktika.sch.id/sd"},
        checked=CHK)
+
+
+# --- Assunnah Cirebon (Kota Cirebon): KB/TK, SD, SMP, SMA - 2027/2028
+ASN = dict(name="Assunnah Cirebon", city="Kota Cirebon", district="Kesambi",
+           address="Jl. Kalitanjung No. 52B, Karyamulya, Kesambi, Kota Cirebon, Jawa Barat 45131",
+           religion="Islam", curriculum=["Nasional"], website="https://ppdb.assunnahcirebon.com")
+ASN_SRC = {"title": "PPDB Assunnah Cirebon 2027/2028 – Rincian Biaya Pendidikan (situs resmi)", "url": "https://ppdb.assunnahcirebon.com/"}
+ASN_INC_ID = "Biaya masuk = 'Total Biaya Masuk Awal' di halaman, sudah termasuk uang pangkal & pengembangan fasilitas, infak bangunan, SPP perdana Juli 2027, komite, seragam, buku, foto/kartu, dan peralatan makan; rinciannya tidak dipisah per komponen."
+ASN_INC_EN = "Entry fee = the page's 'Total Biaya Masuk Awal' (all-in first payment): it includes uang pangkal & facility development, building contribution, first SPP (July 2027), school committee, uniforms, books, photo/card and eating utensils; the components are not itemised."
+upsert("assunnah-cirebon", level="TK", year="2027/2028", **ASN, registrationFee=300000, entryFee={"min": 9755000},
+       tuition={"amount": 900000, "period": "month"}, source=ASN_SRC, checked=CHK,
+       notes=L("PG/TKIT full day. " + ASN_INC_ID, "PG/TKIT full day. " + ASN_INC_EN))
+upsert("assunnah-cirebon", level="SD", year="2027/2028", **ASN, registrationFee=500000, entryFee={"min": 17050000},
+       tuition={"amount": 1050000, "period": "month"}, source=ASN_SRC, checked=CHK,
+       notes=L("SDIT full day. " + ASN_INC_ID, "SDIT full day. " + ASN_INC_EN))
+upsert("assunnah-cirebon", level="SMP", year="2027/2028", **ASN, registrationFee=550000, entryFee={"min": 19500000, "max": 23250000},
+       tuition={"amount": 1100000, "period": "month"},
+       otherFees=[fee("SPP bulanan program boarding/asrama", "Monthly tuition, boarding programme", 1900000)], source=ASN_SRC, checked=CHK,
+       notes=L("MTs. Biaya masuk Rp19.500.000 (full day) sampai Rp23.250.000 (boarding); SPP full day Rp1.100.000, boarding Rp1.900.000 per bulan. " + ASN_INC_ID,
+               "MTs. Entry fee Rp19,500,000 (full day) to Rp23,250,000 (boarding); tuition Rp1,100,000 full day, Rp1,900,000 boarding per month. " + ASN_INC_EN))
+upsert("assunnah-cirebon", level="SMA", year="2027/2028", **ASN, registrationFee=550000, entryFee={"min": 20350000, "max": 24100000},
+       tuition={"amount": 1100000, "period": "month"},
+       otherFees=[fee("SPP bulanan program boarding/asrama", "Monthly tuition, boarding programme", 1900000)], source=ASN_SRC, checked=CHK,
+       notes=L("MA. Biaya masuk Rp20.350.000 (full day) sampai Rp24.100.000 (boarding); SPP full day Rp1.100.000, boarding Rp1.900.000 per bulan. " + ASN_INC_ID,
+               "MA. Entry fee Rp20,350,000 (full day) to Rp24,100,000 (boarding); tuition Rp1,100,000 full day, Rp1,900,000 boarding per month. " + ASN_INC_EN))
+
+# --- SD Integral Luqman Al-Hakim Jember: 2024/2025 (older, from the school's own PPDB image)
+upsert("sd-integral-luqman-al-hakim-jember", name="SD Integral Luqman Al-Hakim Jember", city="Kabupaten Jember", district="Sumbersari",
+       address="Jl. Kaliurang No. 5, Krajan Barat, Sumbersari, Kabupaten Jember", religion="Islam", website="https://lah.sch.id",
+       level="SD", year="2024/2025", registrationFee=150000, entryFee={"min": 5500000, "max": 7500000},
+       tuition={"amount": 525000, "period": "month"},
+       otherFees=[fee("Kegiatan (per tahun)", "Activities (per year)", 700000), fee("Seragam putri (sekali)", "Uniform, girls (once)", 1200000),
+                  fee("Seragam putra (sekali)", "Uniform, boys (once)", 1150000), fee("Buku (per tahun)", "Books (per year)", 850000),
+                  fee("Multimedia pembelajaran (sekali)", "Learning multimedia (once)", 300000),
+                  fee("Sampul rapor + foto (sekali)", "Report cover + photo (once)", 75000), fee("Kalender (per tahun)", "Calendar (per year)", 30000)],
+       notes=L("Gelombang inden (1 Agu–31 Des 2023): pendaftaran Rp150.000 (sudah termasuk potongan 50%), pengembangan gedung Rp5.500.000, total Rp9.330.000 (putri) / Rp9.280.000 (putra). Gelombang reguler (1 Jan–30 Apr 2024): pendaftaran Rp300.000, pengembangan gedung Rp7.500.000, total Rp11.480.000 / Rp11.430.000. Data lama (2024/2025); lembar 2026/2027 belum ditemukan. Tabel berupa gambar di situs sekolah.",
+               "Early (inden) wave (1 Aug–31 Dec 2023): registration Rp150,000 (includes a 50% discount), building development Rp5,500,000, total Rp9,330,000 (girls) / Rp9,280,000 (boys). Regular wave (1 Jan–30 Apr 2024): registration Rp300,000, building development Rp7,500,000, total Rp11,480,000 / Rp11,430,000. Older data (2024/2025); a 2026/2027 sheet was not found. The table is an image on the school site."),
+       source={"title": "SD Luqman Al-Hakim Jember – PPDB: Rincian Biaya TA 2024/2025 (situs resmi)", "url": "https://lah.sch.id/ppdb"}, checked=CHK)
