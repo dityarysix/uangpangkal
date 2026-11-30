@@ -1,0 +1,54 @@
+{
+  "name": "SMA Katolik Budi Murni 2 Medan",
+  "city": "Kota Medan",
+  "address": "Jl. Kapiten Purba I, Simalingkar, Medan 20141",
+  "levels": [
+    "SMA"
+  ],
+  "curriculum": [
+    "Nasional"
+  ],
+  "religion": "Katolik",
+  "website": "https://www.smabudimurni2.sch.id",
+  "phone": "061-8367126",
+  "fees": [
+    {
+      "level": "SMA",
+      "academicYear": "2026/2027",
+      "registrationFee": 300000,
+      "entryFee": {
+        "min": 1750000,
+        "max": 2300000
+      },
+      "tuition": {
+        "amount": 650000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Uang OSIS setahun",
+            "en": "Student council (per year)"
+          },
+          "amount": 240000
+        },
+        {
+          "label": {
+            "id": "Seragam olahraga, topi, dasi, atribut, baju kotak-kotak, batik",
+            "en": "Sports kit, cap, tie, badges, checked shirt, batik"
+          },
+          "amount": 587000
+        }
+      ],
+      "notes": {
+        "id": "Uang pangkal Rp1.750.000 (Katolik) / Rp2.300.000 (non-Katolik). Uang sekolah Juli 2026 Rp650.000. Total bayar awal Rp3.527.000 (Katolik) / Rp4.077.000 (non-Katolik). Seragam & atribut = jumlah enam item pada daftar sekolah (185.000+30.000+22.000+20.000+170.000+160.000). Tahun ajaran 2026/2027; info 2027/2028 belum terbit.",
+        "en": "Entry fee Rp1,750,000 (Catholic) / Rp2,300,000 (non-Catholic). July 2026 tuition Rp650,000. Total initial payment Rp3,527,000 (Catholic) / Rp4,077,000 (non-Catholic). Uniform & badges = sum of the six items on the school's list (185,000+30,000+22,000+20,000+170,000+160,000). Academic year 2026/2027; 2027/2028 info not yet published."
+      },
+      "source": {
+        "title": "PPDB Online SMA Budi Murni 2 Medan TP 2026/2027 (situs resmi)",
+        "url": "https://www.smabudimurni2.sch.id/ppdb-online"
+      },
+      "checked": "2026-11-30"
+    }
+  ]
+}
