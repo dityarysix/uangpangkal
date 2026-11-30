@@ -18,6 +18,10 @@ Sources:
   I'dad Lughoh (Rp22.600.000) and Ma'had Aly tiers are outside KB-SMA and not included.
 - SD Integral Luqman Al-Hakim Jember, PPDB page image "Rincian Biaya SD Luqman Al-Hakim TA 2024/2025" https://lah.sch.id/ppdb
   (inden 1 Aug-31 Dec 2023, regular 1 Jan-30 Apr 2024). Image read by eye; totals reconcile. Older data, labelled as such.
+- Sekolah Pelita Harapan Lippo Village, "Biaya Sekolah dan Informasi Pembayaran" https://sph.edu/id/pendaftaran/biaya
+  (official SPH site; 2026/2027 stated; read 2026-11-30). The page has campus tabs (Lippo Village, Sentul City, Lippo Cikarang, Kemang Village,
+  Pluit Village) but only the default tab (Lippo Village) is in the HTML, so only Lippo Village is updated. DPP is described as an ANNUAL fee
+  with multi-year prepay discounts, so it goes to otherFees, not entryFee.
 Rejected in this drive: Kalderanews 2023 Makassar list (figures belonged to Al-Akhyar, already in the data; SD Kristen YHS has none).
 """
 from seedlib import *
@@ -116,3 +120,29 @@ upsert("sd-integral-luqman-al-hakim-jember", name="SD Integral Luqman Al-Hakim J
        notes=L("Gelombang inden (1 Agu–31 Des 2023): pendaftaran Rp150.000 (sudah termasuk potongan 50%), pengembangan gedung Rp5.500.000, total Rp9.330.000 (putri) / Rp9.280.000 (putra). Gelombang reguler (1 Jan–30 Apr 2024): pendaftaran Rp300.000, pengembangan gedung Rp7.500.000, total Rp11.480.000 / Rp11.430.000. Data lama (2024/2025); lembar 2026/2027 belum ditemukan. Tabel berupa gambar di situs sekolah.",
                "Early (inden) wave (1 Aug–31 Dec 2023): registration Rp150,000 (includes a 50% discount), building development Rp5,500,000, total Rp9,330,000 (girls) / Rp9,280,000 (boys). Regular wave (1 Jan–30 Apr 2024): registration Rp300,000, building development Rp7,500,000, total Rp11,480,000 / Rp11,430,000. Older data (2024/2025); a 2026/2027 sheet was not found. The table is an image on the school site."),
        source={"title": "SD Luqman Al-Hakim Jember – PPDB: Rincian Biaya TA 2024/2025 (situs resmi)", "url": "https://lah.sch.id/ppdb"}, checked=CHK)
+
+
+# --- Sekolah Pelita Harapan Lippo Village: official 2026/2027 fees (existing school)
+SPH = dict(name="Sekolah Pelita Harapan Lippo Village", city="Kabupaten Tangerang", district="Kelapa Dua",
+           address="Jl. Boulevard Palem Raya No.2500, Lippo Village, Kelapa Dua, Kabupaten Tangerang", curriculum=["Internasional"])
+SPH_SRC = {"title": "Biaya Sekolah dan Informasi Pembayaran 2026/2027 (situs resmi SPH)", "url": "https://sph.edu/id/pendaftaran/biaya"}
+SPH_DPP = fee("Dana Pengembangan Pendidikan (DPP) per tahun akademik, K1–Kelas 12", "Education Development Fund (DPP) per academic year, K1–Grade 12", 56500000)
+SPH_NOTE_ID = " Biaya aplikasi Rp3.000.000 (saudara kandung Rp1.500.000), tidak dapat dikembalikan. DPP adalah biaya TAHUNAN (Rp56.500.000 per tahun akademik; bayar di muka: 2 tahun Rp99.500.000, 3 tahun Rp128.000.000, 4 tahun Rp157.000.000, 5 tahun Rp185.000.000, 6 tahun Rp214.200.000), tidak berlaku untuk Baby Eagles, Eaglets, dan Pra-TK. Halaman resmi memuat beberapa kampus (tab); hanya tab bawaan (Lippo Village) yang terbaca. Biaya lain (mata pelajaran pilihan, kunjungan lapangan, Discovery Academy) dikenakan terpisah."
+SPH_NOTE_EN = " Application fee Rp3,000,000 (siblings Rp1,500,000), non-refundable. DPP is an ANNUAL fee (Rp56,500,000 per academic year; prepaid: 2 years Rp99,500,000, 3 years Rp128,000,000, 4 years Rp157,000,000, 5 years Rp185,000,000, 6 years Rp214,200,000), not charged for Baby Eagles, Eaglets and Pre-K. The official page covers several campuses (tabs); only the default tab (Lippo Village) is readable. Other charges (elective courses, field trips, Discovery Academy) are billed separately."
+upsert("sekolah-pelita-harapan-lippo-village", level="TK", year="2026/2027", **SPH, registrationFee=3000000,
+       tuition={"amount": 130000000, "period": "year"}, otherFees=[SPH_DPP], source=SPH_SRC, checked=CHK,
+       notes=L("SPP per tahun (EYFS): Baby Eagles Rp37.000.000; Pra-TK Rp84.000.000; K1 half day Rp130.000.000 / full day Rp144.000.000; K2 half day Rp132.000.000 / full day Rp144.000.000; K3 Rp144.000.000. Angka SPP di kolom adalah K1 half day (terendah K1–K3)." + SPH_NOTE_ID,
+               "Tuition per year (EYFS): Baby Eagles Rp37,000,000; Pre-K Rp84,000,000; K1 half day Rp130,000,000 / full day Rp144,000,000; K2 half day Rp132,000,000 / full day Rp144,000,000; K3 Rp144,000,000. The tuition figure shown is K1 half day (lowest of K1–K3)." + SPH_NOTE_EN))
+upsert("sekolah-pelita-harapan-lippo-village", level="SD", year="2026/2027", **SPH, registrationFee=3000000,
+       tuition={"amount": 229000000, "period": "year"},
+       otherFees=[SPH_DPP, fee("SPP per tahun Kelas 3–6", "Tuition per year, Grades 3–6", 239000000)], source=SPH_SRC, checked=CHK,
+       notes=L("IB PYP. SPP per tahun: Kelas 1–2 Rp229.000.000; Kelas 3–6 Rp239.000.000." + SPH_NOTE_ID,
+               "IB PYP. Tuition per year: Grades 1–2 Rp229,000,000; Grades 3–6 Rp239,000,000." + SPH_NOTE_EN))
+upsert("sekolah-pelita-harapan-lippo-village", level="SMP", year="2026/2027", **SPH, registrationFee=3000000,
+       tuition={"amount": 304000000, "period": "year"}, otherFees=[SPH_DPP], source=SPH_SRC, checked=CHK,
+       notes=L("IB MYP, Kelas 7–9: SPP Rp304.000.000 per tahun." + SPH_NOTE_ID, "IB MYP, Grades 7–9: tuition Rp304,000,000 per year." + SPH_NOTE_EN))
+upsert("sekolah-pelita-harapan-lippo-village", level="SMA", year="2026/2027", **SPH, registrationFee=3000000,
+       tuition={"amount": 342000000, "period": "year"},
+       otherFees=[SPH_DPP, fee("SPP per tahun Kelas 11–12 (IB Diploma)", "Tuition per year, Grades 11–12 (IB Diploma)", 411000000)], source=SPH_SRC, checked=CHK,
+       notes=L("Kelas 10 (IB MYP): SPP Rp342.000.000 per tahun; Kelas 11–12 (IB Diploma): Rp411.000.000 per tahun." + SPH_NOTE_ID,
+               "Grade 10 (IB MYP): tuition Rp342,000,000 per year; Grades 11–12 (IB Diploma): Rp411,000,000 per year." + SPH_NOTE_EN))
