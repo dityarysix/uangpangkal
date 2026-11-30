@@ -1,13 +1,38 @@
 {
   "name": "Perguruan Islam Al-Ulum Terpadu Medan",
   "city": "Kota Medan",
-  "district": "Medan Area",
-  "address": "Jl. Puri No.154/346, Kota Matsum II, Medan Area, Kota Medan",
+  "district": "Medan Tembung",
+  "address": "Jl. Tuasan No.35, Sidorejo Hilir, Kec. Medan Tembung, Kota Medan",
   "levels": [
-    "SD"
+    "TK",
+    "SD",
+    "SMP",
+    "SMA"
   ],
   "religion": "Islam",
+  "website": "https://alulumterpadu.sch.id",
   "fees": [
+    {
+      "level": "TK",
+      "academicYear": "2027/2028",
+      "registrationFee": 200000,
+      "entryFee": {
+        "min": 5700000
+      },
+      "tuition": {
+        "amount": 350000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Unit RA (setara TK): 'Biaya SPMB' dibaca sebagai biaya masuk sekali bayar; total di halaman = biaya pendaftaran + SPP + biaya SPMB. Periode SPP tidak tertulis; dibaca bulanan karena total sudah memuat satu SPP. Pendaftaran dibuka 2 Nov 2026 sampai Juli 2027; brosur 2027/2028 masih diproses.",
+        "en": "Unit RA (setara TK): 'Biaya SPMB' is read as the one-off entry fee; the total on the page = registration + SPP + SPMB fee. The SPP period is not written; read as monthly because the total already includes one SPP. Registration runs 2 Nov 2026 to July 2027; the 2027/2028 brochure is still in preparation."
+      },
+      "source": {
+        "title": "Info Pendaftaran SPMB TP. 2027/2028 – Biaya Pendidikan (situs resmi Al-Ulum Terpadu)",
+        "url": "https://alulumterpadu.sch.id/ppdb/persyaratan"
+      },
+      "checked": "2026-11-30"
+    },
     {
       "level": "SD",
       "academicYear": "2026/2027",
@@ -29,6 +54,69 @@
         "published": "2026-09-29"
       },
       "checked": "2026-11-22"
+    },
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "registrationFee": 300000,
+      "entryFee": {
+        "min": 8700000
+      },
+      "tuition": {
+        "amount": 700000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Unit SD: 'Biaya SPMB' dibaca sebagai biaya masuk sekali bayar; total di halaman = biaya pendaftaran + SPP + biaya SPMB. Periode SPP tidak tertulis; dibaca bulanan karena total sudah memuat satu SPP. Pendaftaran dibuka 2 Nov 2026 sampai Juli 2027; brosur 2027/2028 masih diproses.",
+        "en": "Unit SD: 'Biaya SPMB' is read as the one-off entry fee; the total on the page = registration + SPP + SPMB fee. The SPP period is not written; read as monthly because the total already includes one SPP. Registration runs 2 Nov 2026 to July 2027; the 2027/2028 brochure is still in preparation."
+      },
+      "source": {
+        "title": "Info Pendaftaran SPMB TP. 2027/2028 – Biaya Pendidikan (situs resmi Al-Ulum Terpadu)",
+        "url": "https://alulumterpadu.sch.id/ppdb/persyaratan"
+      },
+      "checked": "2026-11-30"
+    },
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "registrationFee": 300000,
+      "entryFee": {
+        "min": 9000000
+      },
+      "tuition": {
+        "amount": 800000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Unit SMP: 'Biaya SPMB' dibaca sebagai biaya masuk sekali bayar; total di halaman = biaya pendaftaran + SPP + biaya SPMB. Periode SPP tidak tertulis; dibaca bulanan karena total sudah memuat satu SPP. Pendaftaran dibuka 2 Nov 2026 sampai Juli 2027; brosur 2027/2028 masih diproses.",
+        "en": "Unit SMP: 'Biaya SPMB' is read as the one-off entry fee; the total on the page = registration + SPP + SPMB fee. The SPP period is not written; read as monthly because the total already includes one SPP. Registration runs 2 Nov 2026 to July 2027; the 2027/2028 brochure is still in preparation."
+      },
+      "source": {
+        "title": "Info Pendaftaran SPMB TP. 2027/2028 – Biaya Pendidikan (situs resmi Al-Ulum Terpadu)",
+        "url": "https://alulumterpadu.sch.id/ppdb/persyaratan"
+      },
+      "checked": "2026-11-30"
+    },
+    {
+      "level": "SMA",
+      "academicYear": "2027/2028",
+      "registrationFee": 300000,
+      "entryFee": {
+        "min": 8800000
+      },
+      "tuition": {
+        "amount": 800000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Unit SMA: 'Biaya SPMB' dibaca sebagai biaya masuk sekali bayar; total di halaman = biaya pendaftaran + SPP + biaya SPMB. Periode SPP tidak tertulis; dibaca bulanan karena total sudah memuat satu SPP. Pendaftaran dibuka 2 Nov 2026 sampai Juli 2027; brosur 2027/2028 masih diproses.",
+        "en": "Unit SMA: 'Biaya SPMB' is read as the one-off entry fee; the total on the page = registration + SPP + SPMB fee. The SPP period is not written; read as monthly because the total already includes one SPP. Registration runs 2 Nov 2026 to July 2027; the 2027/2028 brochure is still in preparation."
+      },
+      "source": {
+        "title": "Info Pendaftaran SPMB TP. 2027/2028 – Biaya Pendidikan (situs resmi Al-Ulum Terpadu)",
+        "url": "https://alulumterpadu.sch.id/ppdb/persyaratan"
+      },
+      "checked": "2026-11-30"
     }
   ]
 }

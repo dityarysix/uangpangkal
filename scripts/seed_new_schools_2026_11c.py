@@ -5,6 +5,12 @@ Sources:
   https://highscope.or.id/en/network-of-school/shi-palembang/10 (publish date not shown; read 2026-11-30).
   Fee tables are images, transcribed from the images. Page headings state "Fee Structure 2026/2027 Academic Year".
   Registration form: Rp350.000 (early childhood), Rp450.000 (elementary and middle). Deposit Rp2.000.000.
+- Perguruan Islam Al-Ulum Terpadu Medan, "Info Pendaftaran SPMB TP. 2027/2028" https://alulumterpadu.sch.id/ppdb/persyaratan
+  (registration opened 2 Nov 2026; page undated; year 2027/2028 stated). The page's totals equal registration + SPP + "Biaya SPMB",
+  so "Biaya SPMB" is read as the one-off entry fee and SPP as monthly (period not written; the total includes one SPP).
+- SD Dian Didaktika Cinere, "PSB Info Pendaftaran SD" https://infopsb.diandidaktika.sch.id/sd (undated; 2027/2028 stated in the
+  agenda). City Depok / Cinere confirmed on the school's own site https://diandidaktika.sch.id. Form A = pupils from Dian Didaktika,
+  Form B = external pupils. Both totals (Rp40.220.000 / Rp44.270.000) equal the sum of the listed items.
 Rejected in this drive: Kalderanews 2023 Makassar list (figures belonged to Al-Akhyar, already in the data; SD Kristen YHS has none).
 """
 from seedlib import *
@@ -37,3 +43,31 @@ upsert("highscope-indonesia-palembang", level="SMP", year="2026/2027", **BASE,
        notes=L("Kelas 7–9: biaya masuk Rp25.570.000, SPP Rp2.850.000 per bulan. Tabel berupa gambar di situs sekolah.",
                "Grades 7–9: enrollment fee Rp25,570,000, tuition Rp2,850,000 per month. The table is an image on the school site."),
        source=SRC, checked=CHK)
+
+
+# --- Perguruan Islam Al-Ulum Terpadu Medan: 2027/2028 for RA (TK), SD, SMP, SMA (existing school, new entries)
+ULUM = dict(name="Perguruan Islam Al-Ulum Terpadu Medan", city="Kota Medan", district="Medan Tembung",
+            address="Jl. Tuasan No.35, Sidorejo Hilir, Kec. Medan Tembung, Kota Medan", religion="Islam",
+            website="https://alulumterpadu.sch.id")
+ULUM_SRC = {"title": "Info Pendaftaran SPMB TP. 2027/2028 – Biaya Pendidikan (situs resmi Al-Ulum Terpadu)",
+            "url": "https://alulumterpadu.sch.id/ppdb/persyaratan"}
+ULUM_NOTE = lambda unit: L(
+    f"{unit}: 'Biaya SPMB' dibaca sebagai biaya masuk sekali bayar; total di halaman = biaya pendaftaran + SPP + biaya SPMB. Periode SPP tidak tertulis; dibaca bulanan karena total sudah memuat satu SPP. Pendaftaran dibuka 2 Nov 2026 sampai Juli 2027; brosur 2027/2028 masih diproses.",
+    f"{unit}: 'Biaya SPMB' is read as the one-off entry fee; the total on the page = registration + SPP + SPMB fee. The SPP period is not written; read as monthly because the total already includes one SPP. Registration runs 2 Nov 2026 to July 2027; the 2027/2028 brochure is still in preparation.")
+for lvl, unit, reg, spp, spmb in [("TK", "Unit RA (setara TK)", 200000, 350000, 5700000), ("SD", "Unit SD", 300000, 700000, 8700000),
+                                  ("SMP", "Unit SMP", 300000, 800000, 9000000), ("SMA", "Unit SMA", 300000, 800000, 8800000)]:
+    upsert("perguruan-islam-al-ulum-terpadu-medan", level=lvl, year="2027/2028", **ULUM,
+           registrationFee=reg, entryFee={"min": spmb}, tuition={"amount": spp, "period": "month"},
+           notes=ULUM_NOTE(unit), source=ULUM_SRC, checked=CHK)
+
+# --- SD Dian Didaktika Cinere: 2027/2028 from the school's own PSB page
+upsert("sd-dian-didaktika-cinere", name="SD Dian Didaktika Cinere", city="Depok", district="Cinere", level="SD", year="2027/2028",
+       address="Jl. Rajawali Blok F No.10 & 16, Cinere, Depok", religion="Islam", website="https://diandidaktika.sch.id",
+       registrationFee=550000, entryFee={"min": 28000000, "max": 32000000},
+       tuition={"amount": 2800000, "period": "month"},
+       otherFees=[fee("Pakaian seragam", "School uniforms", 1850000), fee("Buku paket", "Textbooks", 2750000),
+                  fee("Kegiatan tahunan", "Annual activities", 4250000), fee("Iuran BP3 (bulanan)", "BP3 contribution (monthly)", 20000)],
+       notes=L("Form A (calon siswa dari Dian Didaktika): pendaftaran & psikotes Rp550.000, uang pangkal Rp28.000.000, total pembayaran awal Rp40.220.000. Form B (dari luar): Rp600.000, Rp32.000.000, total Rp44.270.000. Total sama dengan jumlah semua komponen di halaman. SPP Rp2.800.000 dan iuran BP3 Rp20.000 adalah kewajiban bulanan.",
+               "Form A (pupils from Dian Didaktika): registration & psychological test Rp550,000, entry fee Rp28,000,000, first-payment total Rp40,220,000. Form B (external pupils): Rp600,000, Rp32,000,000, total Rp44,270,000. Totals equal the sum of all listed items. Tuition Rp2,800,000 and BP3 contribution Rp20,000 are monthly obligations."),
+       source={"title": "PSB Dian Didaktika – Info Pendaftaran SD, Biaya Sekolah (situs resmi)", "url": "https://infopsb.diandidaktika.sch.id/sd"},
+       checked=CHK)
