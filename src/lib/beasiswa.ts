@@ -9,6 +9,9 @@
  *   Unggulan   https://beasiswaunggulan.kemendikdasmen.go.id/
  *   Pertamina Sobat Bumi https://www.pertaminafoundation.org/
  *   BCA PPBP/PPTI + Bakti BCA: official BCA press releases on bca.co.id (karir.bca.co.id/beasiswa-bca is the registration page)
+ * Garuda: its home page is a JavaScript app; re-read the official guide PDF https://beasiswagaruda.kemdiktisaintek.go.id/buku-panduan-pendaftaran-beasiswa-garuda-2027.pdf
+ *   (pdftotext; a newer cycle uses a new file name, look for 'buku-panduan-pendaftaran-beasiswa-garuda' on the site).
+ * When some items cannot be re-read, say so in BEASISWA_UI.note (it already does) instead of implying every item was re-checked on the date.
  * Not included: Beasiswa Bank Indonesia and SatuBeasiswa (sites block automated access); do not bypass blocks.
  * Rules: official source only, no figure that is not on the official page, summary <=150 chars, status <=80 chars,
  * texts first drafted by Haiku and verified against the page. Update BEASISWA_CHECKED when pages are re-read.
@@ -88,7 +91,7 @@ export const BEASISWA_UI = {
   seeAll: { id: 'Lihat semua beasiswa →', en: 'See all scholarships →' } as T,
   open: { id: 'Dibuka', en: 'Open' } as T,
   closed: { id: 'Ditutup', en: 'Closed' } as T,
-  note: { id: 'Dirangkum dari situs resmi penyedia, diperiksa 30 November 2026. Syarat dan jadwal dapat berubah; selalu cek situs resminya.', en: 'Summarised from each provider’s official site, checked 30 November 2026. Terms and dates may change; always check the official site.' } as T,
+  note: { id: 'Dirangkum dari situs resmi penyedia, diperiksa 30 November 2026 (sebagian situs tidak dapat dibaca ulang; teks sebelumnya dipertahankan). Syarat dan jadwal dapat berubah; selalu cek situs resminya.', en: 'Summarised from each provider’s official site, checked 30 November 2026 (some sites could not be re-read; earlier text kept). Terms and dates may change; always check the official site.' } as T,
   pageTitle: { id: 'Info Beasiswa SMA dan Kuliah: Ringkasan dari Situs Resmi', en: 'Scholarships for SMA and University: Summaries from Official Sites' } as T,
   pageDesc: { id: 'Ringkasan beasiswa untuk siswa SMA/SMK dan mahasiswa (PIP, KIP Kuliah, Garuda, Djarum, TELADAN, BCA), dengan tautan ke situs resmi penyedia dan status pendaftaran.', en: 'Scholarship summaries for SMA/SMK students and university students (PIP, KIP Kuliah, Garuda, Djarum, TELADAN, BCA), with links to each provider’s official site and registration status.' } as T,
   groupSiswa: { id: 'Untuk siswa SMA/SMK dan calon mahasiswa', en: 'For SMA/SMK students and prospective university students' } as T,
