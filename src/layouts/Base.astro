@@ -82,12 +82,12 @@ import { ADSENSE_CLIENT, GA_MEASUREMENT_ID } from '../lib/config';
   a { color: var(--brand); }
   .wrap { max-width: 1080px; margin: 0 auto; padding: 0 1.1rem; }
   .site-header { background: var(--navy); }
-  .bar { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .bar { display: flex; align-items: center; justify-content: space-between; min-height: 60px; flex-wrap: wrap; row-gap: 0.2rem; padding-top: 0.2rem; padding-bottom: 0.2rem; }
   .logo { font-weight: 800; font-size: 1.2rem; text-decoration: none; color: #fff; letter-spacing: -0.02em; }
   .logo span { color: var(--yellow); }
-  nav { display: flex; gap: 1.1rem; font-size: 0.95rem; white-space: nowrap; }
+  nav { display: flex; gap: 1.1rem; font-size: 0.95rem; white-space: nowrap; margin-left: auto; }
   nav .short { display: none; }
-  @media (max-width: 560px) { nav { gap: 0.8rem; font-size: 0.9rem; } nav .long { display: none; } nav .short { display: inline; } }
+  @media (max-width: 560px) { nav { gap: 0.55rem; font-size: 0.82rem; } nav .long { display: none; } nav .short { display: inline; } }
   nav a { text-decoration: none; color: #d5deea; }
   nav a:hover { color: #fff; }
   main { padding: 1.5rem 1.1rem 3rem; min-height: 70vh; }
