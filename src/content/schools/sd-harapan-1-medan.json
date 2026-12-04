@@ -72,5 +72,45 @@
       },
       "checked": "2026-11-30"
     }
+  ],
+  "admission": [
+    {
+      "level": "SD",
+      "academicYear": "2026/2027",
+      "steps": [
+        {
+          "id": "Daftar online di psb.harapan.ac.id, atau datang langsung ke Jl. Imam Bonjol No.35 Medan (Senin–Jumat 08.00–15.00, Sabtu 08.00–13.00).",
+          "en": "Register online at psb.harapan.ac.id, or in person at Jl. Imam Bonjol No.35 Medan (Mon–Fri 08:00–15:00, Sat 08:00–13:00)."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Formulir pendaftaran terisi",
+          "en": "Completed registration form"
+        },
+        {
+          "id": "Fotokopi akta kelahiran",
+          "en": "Copy of birth certificate"
+        },
+        {
+          "id": "Fotokopi kartu keluarga",
+          "en": "Copy of family card"
+        },
+        {
+          "id": "Fotokopi KTP orang tua siswa",
+          "en": "Copy of parents' ID cards"
+        }
+      ],
+      "notes": {
+        "id": "Diskon uang pangkal 50% untuk pendaftaran 17 Nov 2025–28 Feb 2026 (syarat dan ketentuan berlaku). Informasi pendaftaran Kampus 1; narahubung tercantum di poster (0812 9797 4141). Kampus II (Johor, Deli Tua) memiliki narahubung terpisah.",
+        "en": "50% entry-fee discount for registration 17 Nov 2025–28 Feb 2026 (terms apply). Campus 1 registration information; the contact person is printed on the poster (0812 9797 4141). Campus II (Johor, Deli Tua) has a separate contact."
+      },
+      "source": {
+        "title": "Pendaftaran Peserta Didik Baru Kampus 1 TA 2026-2027 (Instagram resmi @yaspendharmedan, 24 Des 2025)",
+        "url": "https://www.instagram.com/p/DSo_rZhE0bv/",
+        "published": "2025-12-24"
+      },
+      "checked": "2026-12-04"
+    }
   ]
 }

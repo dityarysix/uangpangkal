@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import AdSlot from '../components/AdSlot.astro';
+import ReadMore from '../components/ReadMore.astro';
 import { areaOfCity } from '../lib/areas';
 import { t, paths, rupiah, CURRENT_YEAR, type Lang } from '../lib/i18n';
 import { allSchools, latestFees, latestByLevel, compareInArea, relatedSchools, type School } from '../lib/schools';
@@ -121,6 +122,8 @@ const jsonld = {
       <p><a href={paths.area(lang, area.slug)}>{id ? `Lihat semua sekolah di ${area.name.id} →` : `See all schools in ${area.name.en} →`}</a></p>
     </section>
   )}
+
+  <ReadMore lang={lang} />
 
   <aside class="cta">
     <p>{t(lang, 'correctionCta')}</p>

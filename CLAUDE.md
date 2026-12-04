@@ -238,6 +238,18 @@ add 20–40 new schools (thin areas first), follow every rule in this file, writ
 `scripts/seed_monthly_YYYY_MM.py`, build, commit, push, and finish with a short summary (refreshed schools,
 new schools per area, new total, problems). Push notifications go to the owner's phone.
 
+### AdSense status and original content (Dec 2026)
+- 2 Dec 2026: AdSense shows the site as **"Needs attention — Low-value content"** (ads.txt Authorised). Do NOT click "Request review"
+  until the owner decides (fixes need time to be re-crawled; a rejected re-review lengthens the wait). Never remove/change the AdSense code or ads.txt.
+- Response (4 Dec 2026): original guides in `src/lib/articles.ts` (6 articles ID+EN, routes `/panduan/<slug>/` and `/en/guide/<slug>/`, index `/panduan/`),
+  a computed per-area fee article (the `data` block), richer About page, "Baca juga" links on school/area pages, sourced admission entries
+  (`scripts/seed_admission_2026_12.py`), and school-page comparison/related-schools sections.
+- Rules for articles (owner + Opus review): every concrete example/figure must already be in the site data (school JSON with source and year);
+  label old data ("TA 2024/2025, data lama"); never use third-party/"AI content" posts as examples; no invented claims. The owner said:
+  "no need to ask me again; if approval is needed, ask Opus and I agree with all his considerations" — get an Opus (subagent model "opus") review
+  before publishing new editorial content or other judgement calls, then apply its changes.
+- Open idea: stop Auto ads on very thin school pages (only if Opus approves; changing script loading touches the AdSense rule above).
+
 ### Scholarship info (added Nov 2026)
 - Home-page panel "Info Beasiswa" (left side rail on wide screens, collapsible block on small screens) + full pages
   `/beasiswa/` and `/en/scholarships/`. Data: `src/lib/beasiswa.ts` (read its header comment first). Panel and

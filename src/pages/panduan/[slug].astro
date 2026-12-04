@@ -1,0 +1,7 @@
+---
+import ArticleView from '../../views/ArticleView.astro';
+import { ARTICLES } from '../../lib/articles';
+export const getStaticPaths = () => ARTICLES.map((a) => ({ params: { slug: a.slug } }));
+const { slug } = Astro.params;
+---
+<ArticleView lang="id" slug={slug!} />

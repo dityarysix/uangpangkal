@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import { ARTICLES } from '../lib/articles';
+import { paths, type Lang } from '../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const id = lang === 'id';
+const title = id ? 'Panduan Biaya dan Pendaftaran Sekolah Swasta' : 'Guides to Private School Fees and Admissions';
+const description = id ? 'Panduan untuk orang tua: membaca rincian biaya, memilih sekolah sesuai anggaran, SPMB, jenis sekolah, dan sekolah swasta gratis 2027.' : 'Guides for parents: reading fee schedules, choosing within budget, admissions, kinds of schools and the 2027 free private school plan.';
+---
+<Base lang={lang} title={`${title} | uangpangkal.com`} description={description} altPath={paths.guides(id ? 'en' : 'id')}>
+  <p class="crumbs"><a href={paths.home(lang)}>{id ? 'Beranda' : 'Home'}</a> › {id ? 'Panduan' : 'Guides'}</p>
+  <article class="prose">
+    <h1>{title}</h1>
+    <p class="muted">{description}</p>
+    <ul class="list">
+      <li><a href={paths.guide(lang)}>{id ? 'Sekolah Swasta Gratis 2027: Panduan Lengkap untuk Orang Tua' : 'Free Private Schools 2027: A Parent’s Guide'}</a></li>
+      {ARTICLES.map((a) => <li><a href={paths.article(lang, a.slug)}>{a.title[lang]}</a><p class="muted">{a.description[lang]}</p></li>)}
+      <li><a href={paths.beasiswa(lang)}>{id ? 'Info Beasiswa SMA dan Kuliah' : 'Scholarships for SMA and University'}</a></li>
+    </ul>
+  </article>
+</Base>
+<style>
+  .prose { max-width: 740px; }
+  .list { padding-left: 1.2rem; }
+  .list li { margin: 0.9rem 0; font-weight: 600; }
+  .list p { font-weight: 400; margin: 0.2rem 0 0; font-size: 0.92rem; }
+</style>

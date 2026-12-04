@@ -52,7 +52,7 @@ import { ADSENSE_CLIENT, GA_MEASUREMENT_ID } from '../lib/config';
         <a class="logo" href={paths.home(lang)}>uang<span>pangkal</span>.com</a>
         <nav>
           <a href={paths.correction(lang)}><span class="long">{t(lang, 'submitData')}</span><span class="short">{t(lang, 'submitDataShort')}</span></a>
-          <a href={paths.guide(lang)}>{lang === 'id' ? 'Panduan' : 'Guide'}</a>
+          <a href={paths.guides(lang)}>{lang === 'id' ? 'Panduan' : 'Guide'}</a>
           <a href={paths.about(lang)}>{t(lang, 'about')}</a>
           <a class="lang" href={altPath} hreflang={other} lang={other}>{other === 'en' ? 'English' : 'Bahasa Indonesia'}</a>
         </nav>
@@ -62,7 +62,7 @@ import { ADSENSE_CLIENT, GA_MEASUREMENT_ID } from '../lib/config';
     <footer class="site-footer">
       <div class="wrap">
         <p>{t(lang, 'disclaimer')}</p>
-        <p>© {new Date().getFullYear()} uangpangkal.com · <a href={paths.beasiswa(lang)}>{lang === 'id' ? 'Beasiswa' : 'Scholarships'}</a> · <a href={paths.about(lang)}>{t(lang, 'about')}</a> · <a href={paths.correction(lang)}>{t(lang, 'submitData')}</a> · <a href={paths.privacy(lang)}>{t(lang, 'privacy')}</a></p>
+        <p>© {new Date().getFullYear()} uangpangkal.com · <a href={paths.guides(lang)}>{lang === 'id' ? 'Panduan' : 'Guides'}</a> · <a href={paths.beasiswa(lang)}>{lang === 'id' ? 'Beasiswa' : 'Scholarships'}</a> · <a href={paths.about(lang)}>{t(lang, 'about')}</a> · <a href={paths.correction(lang)}>{t(lang, 'submitData')}</a> · <a href={paths.privacy(lang)}>{t(lang, 'privacy')}</a></p>
       </div>
     </footer>
   </body>
