@@ -1,0 +1,104 @@
+---
+import Base from '../layouts/Base.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { ARTICLES, inline } from '../lib/articles';
+import { AREAS, areaOfCity } from '../lib/areas';
+import { allSchools, latestByLevel } from '../lib/schools';
+import { paths, rupiahShort, type Lang } from '../lib/i18n';
+interface Props { lang: Lang; slug: string }
+const { lang, slug } = Astro.props;
+const id = lang === 'id';
+const a = ARTICLES.find((x) => x.slug === slug)!;
+const other: Lang = id ? 'en' : 'id';
+const date = new Date(a.updated + 'T00:00:00Z').toLocaleDateString(id ? 'id-ID' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+
+// Data tables (only for the article with a 'data' block): computed at build time from the school data.
+const hasData = a.blocks.some((b) => b.k === 'data');
+const PER = { month: 1, quarter: 3, semester: 6, year: 12 } as const;
+const LEVELS = ['SD', 'SMP', 'SMA'] as const;
+type Row = { area: string; slug: string; n: number; entry?: [number, number]; spp?: [number, number] };
+const tables: { level: string; rows: Row[] }[] = [];
+let schoolCount = 0, areaCount = 0;
+if (hasData) {
+  const schools = await allSchools();
+  schoolCount = schools.length;
+  areaCount = new Set(schools.map((s) => areaOfCity(s.data.city).slug)).size;
+  for (const level of LEVELS) {
+    const rows: Row[] = [];
+    for (const ar of AREAS) {
+      const entry: number[] = [], spp: number[] = [];
+      let n = 0;
+      for (const s of schools) {
+        if (areaOfCity(s.data.city).slug !== ar.slug) continue;
+        const f = latestByLevel(s).get(level);
+        if (!f) continue;
+        n++;
+        if (f.entryFee && f.entryFee.min > 0) entry.push(f.entryFee.min);
+        if (f.tuition && f.tuition.amount > 0) spp.push(Math.round(f.tuition.amount / PER[f.tuition.period]));
+      }
+      const row: Row = { area: ar.name[lang], slug: ar.slug, n };
+      if (entry.length >= 2) row.entry = [Math.min(...entry), Math.max(...entry)];
+      if (spp.length >= 2) row.spp = [Math.min(...spp), Math.max(...spp)];
+      if (row.entry || row.spp) rows.push(row);
+    }
+    rows.sort((x, y) => x.area.localeCompare(y.area, 'id'));
+    tables.push({ level, rows });
+  }
+}
+const range = (r?: [number, number]) => (r ? `${rupiahShort(r[0], lang)} – ${rupiahShort(r[1], lang)}` : '—');
+const related = ARTICLES.filter((x) => x.slug !== slug).slice(0, 3);
+const jsonld = {
+  '@context': 'https://schema.org', '@type': 'Article', headline: a.title[lang], description: a.description[lang], inLanguage: lang,
+  datePublished: a.updated, dateModified: a.updated,
+  mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href,
+  author: { '@type': 'Organization', name: 'uangpangkal.com', url: 'https://uangpangkal.com/' },
+  publisher: { '@type': 'Organization', name: 'uangpangkal.com', url: 'https://uangpangkal.com/' },
+};
+---
+<Base lang={lang} title={`${a.title[lang]} | uangpangkal.com`} description={a.description[lang]} altPath={paths.article(other, slug)}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonld)} />
+  <p class="crumbs"><a href={paths.home(lang)}>{id ? 'Beranda' : 'Home'}</a> › <a href={paths.guides(lang)}>{id ? 'Panduan' : 'Guides'}</a></p>
+  <article class="prose">
+    <h1>{a.title[lang]}</h1>
+    <p class="muted">{id ? 'Diperbarui' : 'Updated'} {date} · {id ? 'Ditulis oleh tim uangpangkal.com' : 'Written by the uangpangkal.com team'}</p>
+    {a.blocks.map((b, i) => {
+      if (b.k === 'h2') return <h2 set:html={inline(b.t[lang])} />;
+      if (b.k === 'p') return <p set:html={inline(b.t[lang])} />;
+      if (b.k === 'note') return <p class="warn" set:html={inline(b.t[lang])} />;
+      if (b.k === 'ul') return <ul>{b.items.map((it) => <li set:html={inline(it[lang])} />)}</ul>;
+      if (b.k === 'ol') return <ol>{b.items.map((it) => <li set:html={inline(it[lang])} />)}</ol>;
+      if (b.k === 'data') return (
+        <div>
+          <p class="muted">{id ? `Data saat ini: ${schoolCount} sekolah di ${areaCount} wilayah.` : `Current data: ${schoolCount} schools in ${areaCount} areas.`}</p>
+          {tables.map((tb) => (
+            <section>
+              <h2>{id ? `Jenjang ${tb.level}` : `${tb.level} level`}</h2>
+              {tb.rows.length === 0 ? <p class="muted">{id ? 'Belum ada wilayah dengan data yang cukup.' : 'No area has enough data yet.'}</p> : (
+                <div class="tablewrap"><table>
+                  <thead><tr><th>{id ? 'Wilayah' : 'Area'}</th><th>{id ? 'Sekolah dengan data' : 'Schools with data'}</th><th>{id ? 'Uang pangkal' : 'Entry fee'}</th><th>{id ? 'SPP per bulan' : 'Tuition per month'}</th></tr></thead>
+                  <tbody>{tb.rows.map((r) => <tr><td><a href={paths.area(lang, r.slug)}>{r.area}</a></td><td>{r.n}</td><td>{range(r.entry)}</td><td>{range(r.spp)}</td></tr>)}</tbody>
+                </table></div>
+              )}
+            </section>
+          ))}
+        </div>
+      );
+      return null;
+    })}
+    <AdSlot />
+    <section class="more">
+      <h2>{id ? 'Panduan lainnya' : 'More guides'}</h2>
+      <ul>{related.map((r) => <li><a href={paths.article(lang, r.slug)}>{r.title[lang]}</a></li>)}<li><a href={paths.beasiswa(lang)}>{id ? 'Info Beasiswa' : 'Scholarship info'}</a></li></ul>
+    </section>
+  </article>
+</Base>
+<style>
+  .prose { max-width: 740px; }
+  .prose li { margin: 0.4rem 0; }
+  .tablewrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+  th, td { text-align: left; padding: 0.45rem 0.5rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--navy); }
+  td:nth-child(2) { font-variant-numeric: tabular-nums; }
+  .more ul { padding-left: 1.2rem; }
+</style>

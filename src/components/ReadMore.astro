@@ -1,0 +1,17 @@
+---
+import { ARTICLES } from '../lib/articles';
+import { paths, type Lang } from '../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const pick = ['cara-membaca-rincian-biaya-sekolah-swasta', 'checklist-memilih-sekolah-swasta-sesuai-anggaran', 'panduan-spmb-sekolah-swasta-2027-2028']
+  .map((slug) => ARTICLES.find((a) => a.slug === slug)!);
+---
+<section class="readmore">
+  <h2>{lang === 'id' ? 'Baca juga' : 'Read also'}</h2>
+  <ul>{pick.map((a) => <li><a href={paths.article(lang, a.slug)}>{a.title[lang]}</a></li>)}</ul>
+</section>
+<style>
+  .readmore { margin-top: 2rem; }
+  .readmore ul { padding-left: 1.2rem; margin: 0.4rem 0; }
+  .readmore li { margin: 0.35rem 0; }
+</style>
