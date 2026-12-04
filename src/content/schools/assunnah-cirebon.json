@@ -119,5 +119,183 @@
       },
       "checked": "2026-11-30"
     }
+  ],
+  "admission": [
+    {
+      "level": "TK",
+      "academicYear": "2027/2028",
+      "steps": [
+        {
+          "id": "Pilih jenjang sesuai usia dan kriteria calon siswa.",
+          "en": "Choose the level that matches the applicant's age and criteria."
+        },
+        {
+          "id": "Cek persyaratan usia, kualifikasi, dan dokumen administratif.",
+          "en": "Check the age, qualification and document requirements."
+        },
+        {
+          "id": "Bayar biaya pendaftaran dengan transfer sesuai kode bayar ke rekening resmi Yayasan.",
+          "en": "Pay the registration fee by transfer using the payment code to the foundation's official account."
+        },
+        {
+          "id": "Isi formulir online dan unggah dokumen persyaratan di portal PPDB.",
+          "en": "Fill in the online form and upload the required documents on the PPDB portal."
+        },
+        {
+          "id": "Ikuti seleksi: observasi (TK/SD) atau tes akademis, tes Al-Qur'an, dan wawancara (MTs/MA).",
+          "en": "Take the selection: observation (kindergarten/primary) or an academic test, Qur'an test and interview (MTs/MA)."
+        },
+        {
+          "id": "Pengumuman hasil kelulusan disampaikan melalui WhatsApp.",
+          "en": "Results are announced via WhatsApp."
+        },
+        {
+          "id": "Daftar ulang: verifikasi berkas fisik dan penyelesaian pembiayaan awal masuk sekolah.",
+          "en": "Re-registration: physical document verification and payment of the initial entry costs."
+        }
+      ],
+      "documents": [],
+      "test": {
+        "id": "Observasi.",
+        "en": "Observation."
+      },
+      "source": {
+        "title": "PPDB Assunnah Cirebon 2027/2028 – Alur Pendaftaran (situs resmi)",
+        "url": "https://ppdb.assunnahcirebon.com/"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "steps": [
+        {
+          "id": "Pilih jenjang sesuai usia dan kriteria calon siswa.",
+          "en": "Choose the level that matches the applicant's age and criteria."
+        },
+        {
+          "id": "Cek persyaratan usia, kualifikasi, dan dokumen administratif.",
+          "en": "Check the age, qualification and document requirements."
+        },
+        {
+          "id": "Bayar biaya pendaftaran dengan transfer sesuai kode bayar ke rekening resmi Yayasan.",
+          "en": "Pay the registration fee by transfer using the payment code to the foundation's official account."
+        },
+        {
+          "id": "Isi formulir online dan unggah dokumen persyaratan di portal PPDB.",
+          "en": "Fill in the online form and upload the required documents on the PPDB portal."
+        },
+        {
+          "id": "Ikuti seleksi: observasi (TK/SD) atau tes akademis, tes Al-Qur'an, dan wawancara (MTs/MA).",
+          "en": "Take the selection: observation (kindergarten/primary) or an academic test, Qur'an test and interview (MTs/MA)."
+        },
+        {
+          "id": "Pengumuman hasil kelulusan disampaikan melalui WhatsApp.",
+          "en": "Results are announced via WhatsApp."
+        },
+        {
+          "id": "Daftar ulang: verifikasi berkas fisik dan penyelesaian pembiayaan awal masuk sekolah.",
+          "en": "Re-registration: physical document verification and payment of the initial entry costs."
+        }
+      ],
+      "documents": [],
+      "test": {
+        "id": "Observasi.",
+        "en": "Observation."
+      },
+      "source": {
+        "title": "PPDB Assunnah Cirebon 2027/2028 – Alur Pendaftaran (situs resmi)",
+        "url": "https://ppdb.assunnahcirebon.com/"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "steps": [
+        {
+          "id": "Pilih jenjang sesuai usia dan kriteria calon siswa.",
+          "en": "Choose the level that matches the applicant's age and criteria."
+        },
+        {
+          "id": "Cek persyaratan usia, kualifikasi, dan dokumen administratif.",
+          "en": "Check the age, qualification and document requirements."
+        },
+        {
+          "id": "Bayar biaya pendaftaran dengan transfer sesuai kode bayar ke rekening resmi Yayasan.",
+          "en": "Pay the registration fee by transfer using the payment code to the foundation's official account."
+        },
+        {
+          "id": "Isi formulir online dan unggah dokumen persyaratan di portal PPDB.",
+          "en": "Fill in the online form and upload the required documents on the PPDB portal."
+        },
+        {
+          "id": "Ikuti seleksi: observasi (TK/SD) atau tes akademis, tes Al-Qur'an, dan wawancara (MTs/MA).",
+          "en": "Take the selection: observation (kindergarten/primary) or an academic test, Qur'an test and interview (MTs/MA)."
+        },
+        {
+          "id": "Pengumuman hasil kelulusan disampaikan melalui WhatsApp.",
+          "en": "Results are announced via WhatsApp."
+        },
+        {
+          "id": "Daftar ulang: verifikasi berkas fisik dan penyelesaian pembiayaan awal masuk sekolah.",
+          "en": "Re-registration: physical document verification and payment of the initial entry costs."
+        }
+      ],
+      "documents": [],
+      "test": {
+        "id": "Tes akademis, tes Al-Qur'an, dan wawancara (MTs).",
+        "en": "Academic test, Qur'an test and interview (MTs)."
+      },
+      "source": {
+        "title": "PPDB Assunnah Cirebon 2027/2028 – Alur Pendaftaran (situs resmi)",
+        "url": "https://ppdb.assunnahcirebon.com/"
+      },
+      "checked": "2026-12-04"
+    },
+    {
+      "level": "SMA",
+      "academicYear": "2027/2028",
+      "steps": [
+        {
+          "id": "Pilih jenjang sesuai usia dan kriteria calon siswa.",
+          "en": "Choose the level that matches the applicant's age and criteria."
+        },
+        {
+          "id": "Cek persyaratan usia, kualifikasi, dan dokumen administratif.",
+          "en": "Check the age, qualification and document requirements."
+        },
+        {
+          "id": "Bayar biaya pendaftaran dengan transfer sesuai kode bayar ke rekening resmi Yayasan.",
+          "en": "Pay the registration fee by transfer using the payment code to the foundation's official account."
+        },
+        {
+          "id": "Isi formulir online dan unggah dokumen persyaratan di portal PPDB.",
+          "en": "Fill in the online form and upload the required documents on the PPDB portal."
+        },
+        {
+          "id": "Ikuti seleksi: observasi (TK/SD) atau tes akademis, tes Al-Qur'an, dan wawancara (MTs/MA).",
+          "en": "Take the selection: observation (kindergarten/primary) or an academic test, Qur'an test and interview (MTs/MA)."
+        },
+        {
+          "id": "Pengumuman hasil kelulusan disampaikan melalui WhatsApp.",
+          "en": "Results are announced via WhatsApp."
+        },
+        {
+          "id": "Daftar ulang: verifikasi berkas fisik dan penyelesaian pembiayaan awal masuk sekolah.",
+          "en": "Re-registration: physical document verification and payment of the initial entry costs."
+        }
+      ],
+      "documents": [],
+      "test": {
+        "id": "Tes akademis, tes Al-Qur'an, dan wawancara (MA).",
+        "en": "Academic test, Qur'an test and interview (MA)."
+      },
+      "source": {
+        "title": "PPDB Assunnah Cirebon 2027/2028 – Alur Pendaftaran (situs resmi)",
+        "url": "https://ppdb.assunnahcirebon.com/"
+      },
+      "checked": "2026-12-04"
+    }
   ]
 }

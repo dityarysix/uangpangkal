@@ -47,13 +47,15 @@ if (hasData) {
 }
 const range = (r?: [number, number]) => (r ? `${rupiahShort(r[0], lang)} – ${rupiahShort(r[1], lang)}` : '—');
 const related = ARTICLES.filter((x) => x.slug !== slug).slice(0, 3);
-const jsonld = {
+const faqs = a.blocks.flatMap((b) => (b.k === 'faq' ? b.items : []));
+const jsonld: Record<string, unknown>[] = [{
   '@context': 'https://schema.org', '@type': 'Article', headline: a.title[lang], description: a.description[lang], inLanguage: lang,
   datePublished: a.updated, dateModified: a.updated,
   mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href,
   author: { '@type': 'Organization', name: 'uangpangkal.com', url: 'https://uangpangkal.com/' },
   publisher: { '@type': 'Organization', name: 'uangpangkal.com', url: 'https://uangpangkal.com/' },
-};
+}];
+if (faqs.length) jsonld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q[lang], acceptedAnswer: { '@type': 'Answer', text: f.a[lang] } })) });
 ---
 <Base lang={lang} title={`${a.title[lang]} | uangpangkal.com`} description={a.description[lang]} altPath={paths.article(other, slug)}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonld)} />
@@ -67,6 +69,12 @@ const jsonld = {
       if (b.k === 'note') return <p class="warn" set:html={inline(b.t[lang])} />;
       if (b.k === 'ul') return <ul>{b.items.map((it) => <li set:html={inline(it[lang])} />)}</ul>;
       if (b.k === 'ol') return <ol>{b.items.map((it) => <li set:html={inline(it[lang])} />)}</ol>;
+      if (b.k === 'faq') return (
+        <section>
+          <h2>FAQ</h2>
+          {b.items.map((f) => <details><summary>{f.q[lang]}</summary><p>{f.a[lang]}</p></details>)}
+        </section>
+      );
       if (b.k === 'data') return (
         <div>
           <p class="muted">{id ? `Data saat ini: ${schoolCount} sekolah di ${areaCount} wilayah.` : `Current data: ${schoolCount} schools in ${areaCount} areas.`}</p>
@@ -101,4 +109,6 @@ const jsonld = {
   th { color: var(--navy); }
   td:nth-child(2) { font-variant-numeric: tabular-nums; }
   .more ul { padding-left: 1.2rem; }
+  details { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 0.6rem 0.9rem; margin: 0.5rem 0; }
+  summary { cursor: pointer; font-weight: 600; color: var(--navy); }
 </style>
