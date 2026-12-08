@@ -4,7 +4,8 @@ import AdSlot from '../components/AdSlot.astro';
 import ReadMore from '../components/ReadMore.astro';
 import { areaOfCity } from '../lib/areas';
 import { t, paths, rupiah, CURRENT_YEAR, type Lang } from '../lib/i18n';
-import { allSchools, latestFees, latestByLevel, compareInArea, relatedSchools, type School } from '../lib/schools';
+import { allSchools, latestFees, latestByLevel, compareInArea, relatedSchools, isThinSchool, firstYearTotal, type School } from '../lib/schools';
+import { rupiahShort } from '../lib/i18n';
 interface Props { lang: Lang; school: School }
 const { lang, school } = Astro.props;
 const d = school.data;
@@ -17,6 +18,20 @@ const comparisons = [...latestByLevel(school).keys()]
   .map((level) => ({ level, ...compareInArea(all, school, level) }))
   .filter((c) => c.entry || c.tuition);
 const related = relatedSchools(all, school);
+const thin = isThinSchool(school);
+// Illustrative first-year totals (from each level's newest entry) and the figures of related schools.
+const firstYear = [...latestByLevel(school).entries()].map(([level, f]) => ({ level, f, t: firstYearTotal(f) })).filter((x) => x.t);
+const relFigure = (r: School) => {
+  const mine = new Set(d.levels as string[]);
+  for (const [lv, f] of latestByLevel(r)) if (mine.has(lv) || latestByLevel(school).has(lv)) {
+    const bits: string[] = [];
+    if (f.entryFee && f.entryFee.min > 0) bits.push(`${id ? 'pangkal' : 'entry'} ${rupiahShort(f.entryFee.min, lang)}`);
+    if (f.tuition && f.tuition.amount > 0) bits.push(`SPP ${rupiahShort(f.tuition.amount, lang)}${period(f.tuition.period)}`);
+    if (bits.length) return `${lv} ${f.academicYear}: ${bits.join(' · ')}`;
+  }
+  return '';
+};
+const freshest = fees[0];
 const period = (p: 'month' | 'quarter' | 'semester' | 'year') => t(lang, `perPeriod_${p}`);
 const prevYearStart = Number(CURRENT_YEAR.slice(0, 4)) - 1;
 const isOld = (y: string) => Number(y.slice(0, 4)) < prevYearStart;
@@ -33,12 +48,13 @@ const jsonld = {
   url: d.website, telephone: d.phone,
 };
 ---
-<Base lang={lang} title={title} description={desc} altPath={paths.school(lang === 'id' ? 'en' : 'id', school.id)}>
+<Base lang={lang} title={title} description={desc} altPath={paths.school(lang === 'id' ? 'en' : 'id', school.id)} ads={!thin}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonld)} />
   <p class="crumbs"><a href={paths.home(lang)}>{t(lang, 'home')}</a> › <a href={paths.area(lang, area.slug)}>{area.name[lang]}</a> › {d.name}</p>
   <h1>{d.name}</h1>
   <p class="altlang"><a href={paths.school(other, school.id)} hreflang={other} lang={other}>{id ? 'Read this page in English' : 'Baca halaman ini dalam Bahasa Indonesia'}</a></p>
   <p class="muted">{d.address ?? `${d.district ? d.district + ', ' : ''}${d.city}`}</p>
+  {freshest && <p class="muted small">{id ? `Data biaya terbaru: tahun ajaran ${freshest.academicYear}, dicek ${date(freshest.checked)}. Biaya dapat berubah; konfirmasikan ke sekolah.` : `Latest fee data: academic year ${freshest.academicYear}, checked ${date(freshest.checked)}. Fees may change; confirm with the school.`}</p>}
   <p>
     {d.levels.map((l) => <span class="tag">{l}</span>)}
     {d.religion && <span class="tag">{d.religion}</span>}
@@ -74,6 +90,22 @@ const jsonld = {
     </article>
   ))}
 
+  {firstYear.length > 0 && (
+    <section class="firstyear">
+      <h2>{id ? 'Perkiraan biaya tahun pertama' : 'Estimated first-year cost'}</h2>
+      <ul>
+        {firstYear.map((x) => (
+          <li>
+            <strong>{x.level}</strong> ({id ? 'tahun ajaran' : 'academic year'} {x.f.academicYear}):{' '}
+            {x.t!.min === x.t!.max ? rupiah(x.t!.min) : `${rupiah(x.t!.min)} – ${rupiah(x.t!.max)}`}
+            <span class="muted small"> = {[x.t!.parts.reg ? `${id ? 'pendaftaran' : 'registration'} ${rupiah(x.t!.parts.reg)}` : '', x.t!.parts.entry ? `${id ? 'uang pangkal' : 'entry fee'} ${x.t!.parts.entry[0] === x.t!.parts.entry[1] ? rupiah(x.t!.parts.entry[0]) : `${rupiah(x.t!.parts.entry[0])}–${rupiah(x.t!.parts.entry[1])}`}` : '', `${id ? 'SPP 12 bulan' : '12 months of tuition'} ${rupiah(x.t!.parts.tuitionYear)}`].filter(Boolean).join(' + ')}</span>
+          </li>
+        ))}
+      </ul>
+      <p class="muted small">{id ? 'Perhitungan ilustratif dari angka yang tertera di halaman ini; bukan angka resmi sekolah. Belum termasuk seragam, buku, kegiatan, antar-jemput, dan kenaikan biaya, kecuali bila sudah tercantum dalam angka di atas.' : 'An illustrative calculation from the figures shown on this page; not an official school figure. It excludes uniforms, books, activities, transport and fee increases unless already included in the figures above.'}</p>
+    </section>
+  )}
+
   {comparisons.length > 0 && (
     <section class="compare">
       <h2>{id ? `Perbandingan dengan sekolah lain di ${area.name.id}` : `How it compares with other schools in ${area.name.en}`}</h2>
@@ -94,7 +126,7 @@ const jsonld = {
     </section>
   )}
 
-  <AdSlot />
+  {!thin && <AdSlot />}
 
   <h2>{t(lang, 'admissionTitle')}</h2>
   {d.admission.length === 0 ? (
@@ -117,7 +149,7 @@ const jsonld = {
     <section class="related">
       <h2>{id ? `Sekolah lain di ${area.name.id}` : `Other schools in ${area.name.en}`}</h2>
       <ul>
-        {related.map((r) => <li><a href={paths.school(lang, r.id)}>{r.data.name}</a> <span class="muted small">{r.data.city} · {r.data.levels.join(', ')}</span></li>)}
+        {related.map((r) => <li><a href={paths.school(lang, r.id)}>{r.data.name}</a> <span class="muted small">{r.data.city} · {r.data.levels.join(', ')}{relFigure(r) ? ` · ${relFigure(r)}` : ''}</span></li>)}
       </ul>
       <p><a href={paths.area(lang, area.slug)}>{id ? `Lihat semua sekolah di ${area.name.id} →` : `See all schools in ${area.name.en} →`}</a></p>
     </section>
@@ -136,7 +168,8 @@ const jsonld = {
   .contact { display: flex; gap: 1rem; }
   .altlang { font-size: 0.85rem; margin: 0 0 0.4rem; }
   .small { font-size: 0.85rem; }
-  .compare ul, .related ul { padding-left: 1.2rem; }
+  .compare ul, .related ul, .firstyear ul { padding-left: 1.2rem; }
+  .firstyear li { margin: 0.4rem 0; }
   .compare h3 { font-size: 1rem; margin: 0.9rem 0 0.3rem; }
   .related li { margin: 0.3rem 0; }
   .fee { background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--teal); border-radius: var(--radius); padding: 1rem 1.1rem; margin-bottom: 1rem; }

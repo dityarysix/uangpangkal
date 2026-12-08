@@ -83,3 +83,28 @@ export function relatedSchools(all: School[], school: School, limit = 6) {
   if (start < 0) start = 0;
   return Array.from({ length: Math.min(limit, cand.length) }, (_, i) => cand[(start + i) % cand.length]);
 }
+
+/**
+ * A "thin" school page (decision recorded in CLAUDE.md): no admission entry, fewer than 2 fee entries, and its single fee entry
+ * is not both recent (academic year 2026/2027 or later) and made of at least 3 sourced components
+ * (registration, entry fee, tuition, other fees). Thin pages load no AdSense script (see Base.astro `ads`).
+ */
+export function isThinSchool(s: School): boolean {
+  if (s.data.admission.length > 0) return false;
+  if (s.data.fees.length >= 2) return false;
+  const f = s.data.fees[0];
+  if (!f) return true;
+  const comps = [f.registrationFee !== undefined, !!f.entryFee, !!f.tuition, (f.otherFees?.length ?? 0) > 0].filter(Boolean).length;
+  const recent = Number(f.academicYear.slice(0, 4)) >= 2026;
+  return !(comps >= 3 && recent);
+}
+
+/** Illustrative first-year total from a fee entry's own figures: registration + entry fee + 12 months of tuition. */
+export function firstYearTotal(f: Fee): { min: number; max: number; parts: { reg: number; entry: [number, number] | null; tuitionYear: number } } | null {
+  if (!f.tuition || f.tuition.amount <= 0) return null;
+  const reg = f.registrationFee && f.registrationFee > 0 ? f.registrationFee : 0;
+  const entry: [number, number] | null = f.entryFee && f.entryFee.min > 0 ? [f.entryFee.min, f.entryFee.max ?? f.entryFee.min] : null;
+  if (!entry && !reg) return null;
+  const tuitionYear = Math.round((f.tuition.amount / PER[f.tuition.period]) * 12);
+  return { min: reg + (entry ? entry[0] : 0) + tuitionYear, max: reg + (entry ? entry[1] : 0) + tuitionYear, parts: { reg, entry, tuitionYear } };
+}
