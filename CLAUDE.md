@@ -248,7 +248,16 @@ new schools per area, new total, problems). Push notifications go to the owner's
   label old data ("TA 2024/2025, data lama"); never use third-party/"AI content" posts as examples; no invented claims. The owner said:
   "no need to ask me again; if approval is needed, ask Opus and I agree with all his considerations" — get an Opus (subagent model "opus") review
   before publishing new editorial content or other judgement calls, then apply its changes.
-- Open idea: stop Auto ads on very thin school pages (only if Opus approves; changing script loading touches the AdSense rule above).
+- DECISIONS (8 Dec 2026, Opus; owner agreed to all of Opus's judgements):
+  1. **Request review: wait until about 22 Dec 2026 at the earliest** (the status does not change by itself; a rejected review lengthens the wait).
+     Before asking: key pages indexed in Search Console, thin school pages enriched.
+  2. **AdSense script is loaded only on substantive pages.** `Base.astro` has an `ads` prop (default true); school pages pass
+     `ads={!isThinSchool(school)}` (src/lib/schools.ts). Thin = no admission entry AND fewer than 2 fee entries AND the single entry is not
+     (academic year >= 2026/2027 with >= 3 components). Thin pages also render no AdSlot. Home, areas, guides, articles, beasiswa, About keep the script;
+     ads.txt and the publisher id are unchanged. The rule is automatic and reversible: a page that gains data gets ads again. 349 of 633 school pages were thin on 8 Dec.
+  3. **Do NOT noindex thin school pages — enrich them** with data computed from sourced figures only: fee position vs the area, illustrative first-year
+     total (registration + entry fee + 12 x tuition, labelled), freshness line (academic year + checked date), related schools with their figures, links to guides.
+     The best fix is real data: official admission entries and newer official fees (the monthly update should prefer thin pages).
 
 ### Scholarship info (added Nov 2026)
 - Home-page panel "Info Beasiswa" (left side rail on wide screens, collapsible block on small screens) + full pages

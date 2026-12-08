@@ -6,8 +6,10 @@ interface Props {
   description: string;
   /** Path of the same page in the other language. */
   altPath: string;
+  /** Load the AdSense script on this page (default true). Thin school pages pass false; see CLAUDE.md. */
+  ads?: boolean;
 }
-const { lang, title, description, altPath } = Astro.props;
+const { lang, title, description, altPath, ads = true } = Astro.props;
 const other: Lang = lang === 'id' ? 'en' : 'id';
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const alt = new URL(altPath, Astro.site);
@@ -30,7 +32,7 @@ import { ADSENSE_CLIENT, GA_MEASUREMENT_ID } from '../lib/config';
     <meta property="og:url" content={canonical} />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content={lang === 'id' ? 'id_ID' : 'en_US'} />
-    {ADSENSE_CLIENT && (
+    {ADSENSE_CLIENT && ads && (
       <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossorigin="anonymous"></script>
     )}
     {GA_MEASUREMENT_ID && (
