@@ -31,5 +31,51 @@
       },
       "checked": "2026-11-22"
     }
+  ],
+  "admission": [
+    {
+      "level": "SD",
+      "academicYear": "2026/2027",
+      "period": {
+        "id": "Tiga gelombang: pertama sampai 31 Oktober 2025; gelombang kedua dan ketiga lihat situs (batas 31 Des 2025 dan 31 Mar 2026).",
+        "en": "Three waves: first until 31 October 2025; see the site for the second and third (deadlines 31 Dec 2025 and 31 Mar 2026)."
+      },
+      "steps": [
+        {
+          "id": "Orang tua mengisi formulir daring sesuai jenjang, atau datang langsung ke sekolah.",
+          "en": "Parents fill in the online form for the level, or visit the school."
+        },
+        {
+          "id": "Kirim formulir lewat situs; nomor pendaftaran langsung terbit.",
+          "en": "Submit the form on the website; a registration number is issued immediately."
+        },
+        {
+          "id": "Bayar biaya pendaftaran ke rekening sekolah dan kirim bukti ke admin.",
+          "en": "Pay the registration fee to the school account and send the proof to the admin."
+        },
+        {
+          "id": "Ikuti observasi 'Sit In' selama 2 hari, lalu wawancara dengan kepala sekolah.",
+          "en": "Take the 2-day 'Sit In' observation, then an interview with the principal."
+        },
+        {
+          "id": "Tanda tangani surat kesepakatan dan bayar biaya sekolah tahun ajaran 2026/2027.",
+          "en": "Sign the agreement letter and pay the school fees for 2026/2027."
+        }
+      ],
+      "documents": [],
+      "test": {
+        "id": "Observasi 'Sit In' 2 hari (bukan tes akademik) dan wawancara.",
+        "en": "2-day 'Sit In' observation (not an academic test) and interview."
+      },
+      "notes": {
+        "id": "Rincian biaya disampaikan tim PPDB atau lewat WhatsApp admin; tidak dipublikasikan di halaman. Halaman juga mencakup Playgroup, TK, dan SM.",
+        "en": "Fee details are given by the PPDB team or via the admin's WhatsApp; not published on the page. The page also covers Playgroup, TK and SM."
+      },
+      "source": {
+        "title": "PPDB TA 2026/2027 – School of Universe (situs resmi)",
+        "url": "https://sou.sch.id/ppdb.php"
+      },
+      "checked": "2026-12-10"
+    }
   ]
 }
