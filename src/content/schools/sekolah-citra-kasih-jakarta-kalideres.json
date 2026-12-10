@@ -24,5 +24,51 @@
       },
       "checked": "2026-11-22"
     }
+  ],
+  "admission": [
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "steps": [
+        {
+          "id": "Buka portal PSB dan pilih calon siswa Internal atau Eksternal.",
+          "en": "Open the PSB portal and choose Internal or External applicant."
+        },
+        {
+          "id": "Isi data pendaftaran; aplikasi mengirim email cara pembayaran melalui virtual account BCA.",
+          "en": "Fill in the registration data; the app emails payment instructions via a BCA virtual account."
+        },
+        {
+          "id": "Kirim bukti pembayaran ke Relation Officer (RO) unit melalui email/WhatsApp; RO memverifikasi pembayaran.",
+          "en": "Send the proof of payment to the unit's Relation Officer (RO) by email/WhatsApp; the RO verifies payment."
+        },
+        {
+          "id": "Tunggu jadwal dan hasil interview/observasi dari RO melalui email atau telepon.",
+          "en": "Wait for the interview/observation schedule and result from the RO by email or phone."
+        },
+        {
+          "id": "Jika diterima: email otomatis berisi username dan password untuk melengkapi data, lalu bayar DPP melalui virtual account (cek di aplikasi Enrollment SCK/SCB).",
+          "en": "If accepted: an automatic email gives a username and password to complete the data, then pay the DPP via virtual account (check in the Enrollment SCK/SCB app)."
+        },
+        {
+          "id": "Jika tidak lolos observasi/tes: satu kesempatan observasi ulang; bila gagal lagi, ditolak atau dapat mendaftar ulang dari awal.",
+          "en": "If the observation/test is failed: one more chance; if failed again, rejected or may re-apply from the start."
+        }
+      ],
+      "documents": [],
+      "test": {
+        "id": "Interview dan observasi/tes.",
+        "en": "Interview and observation/test."
+      },
+      "notes": {
+        "id": "Alur berlaku untuk portal PSB sekolah (dropdown portal menampilkan PSB 2027/2028 dan 2026/2027); halaman tidak menyebut tahun ajaran dan besaran biaya.",
+        "en": "Flow of the school's PSB portal (the portal dropdown lists PSB 2027/2028 and 2026/2027); the page states neither an academic year nor amounts."
+      },
+      "source": {
+        "title": "Pendaftaran / alur PSB online – Sekolah Citra Kasih (situs resmi)",
+        "url": "https://www.citrakasih.sch.id/pendaftaran/"
+      },
+      "checked": "2026-12-10"
+    }
   ]
 }

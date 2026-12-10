@@ -27,6 +27,87 @@
         "published": "2024-10-10"
       },
       "checked": "2026-11-22"
+    },
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "registrationFee": 350000,
+      "notes": {
+        "id": "Hanya biaya pendaftaran yang tercantum di halaman PPDB resmi; uang pangkal dan SPP tidak dicantumkan (lihat entri tahun sebelumnya).",
+        "en": "Only the registration fee is shown on the official PPDB page; entry fee and tuition are not listed (see the earlier entry)."
+      },
+      "source": {
+        "title": "PPDB Tahun Pelajaran 2027-2028 – SD Al Bayyinah Muhammadiyah (situs resmi)",
+        "url": "https://albayyinahmuhammadiyah.sch.id/ppdb/"
+      },
+      "checked": "2026-12-10"
+    }
+  ],
+  "admission": [
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "period": {
+        "id": "Gelombang I: 2 Maret–31 Agustus 2026; Gelombang 2: 1 September 2026–31 Januari 2027 (sesuai tertulis di situs).",
+        "en": "Wave I: 2 March–31 August 2026; Wave 2: 1 September 2026–31 January 2027 (as printed on the site)."
+      },
+      "steps": [
+        {
+          "id": "Isi pendaftaran melalui Google Form yang ditautkan di halaman PPDB.",
+          "en": "Register through the Google Form linked on the PPDB page."
+        },
+        {
+          "id": "Bayar biaya pendaftaran Rp350.000 melalui transfer bank (rekening tertera di halaman PPDB).",
+          "en": "Pay the Rp350,000 registration fee by bank transfer (account shown on the PPDB page)."
+        },
+        {
+          "id": "Serahkan berkas persyaratan ke sekolah.",
+          "en": "Submit the required documents to the school."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Usia minimal 6 tahun pada Juli 2027",
+          "en": "Minimum age 6 in July 2027"
+        },
+        {
+          "id": "Formulir pendaftaran",
+          "en": "Registration form"
+        },
+        {
+          "id": "Pasfoto 3x4 (2 lembar)",
+          "en": "Passport photo 3x4 (2 copies)"
+        },
+        {
+          "id": "Fotokopi akta lahir (2 lembar)",
+          "en": "Copy of birth certificate (2 copies)"
+        },
+        {
+          "id": "Fotokopi kartu keluarga (2 lembar)",
+          "en": "Copy of family card (2 copies)"
+        },
+        {
+          "id": "Fotokopi Kartu Identitas Anak/KIA (2 lembar)",
+          "en": "Copy of child ID card/KIA (2 copies)"
+        },
+        {
+          "id": "Fotokopi sertifikat imunisasi (2 lembar)",
+          "en": "Copy of immunisation certificate (2 copies)"
+        },
+        {
+          "id": "Fotokopi ijazah TK (2 lembar)",
+          "en": "Copy of kindergarten diploma (2 copies)"
+        }
+      ],
+      "notes": {
+        "id": "Telepon sekolah tertera di situs: 021-7271869.",
+        "en": "School phone shown on the site: 021-7271869."
+      },
+      "source": {
+        "title": "PPDB Tahun Pelajaran 2027-2028 – SD Al Bayyinah Muhammadiyah (situs resmi)",
+        "url": "https://albayyinahmuhammadiyah.sch.id/ppdb/"
+      },
+      "checked": "2026-12-10"
     }
   ]
 }

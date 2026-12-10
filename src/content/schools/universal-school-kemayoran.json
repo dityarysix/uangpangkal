@@ -39,5 +39,39 @@
       },
       "checked": "2026-11-22"
     }
+  ],
+  "admission": [
+    {
+      "level": "SMP",
+      "academicYear": "2026/2027",
+      "steps": [
+        {
+          "id": "Daftar melalui halaman Apply Now di situs sekolah.",
+          "en": "Apply through the Apply Now page on the school website."
+        },
+        {
+          "id": "Kelas 1–9: asesmen diagnostik tertulis (Inggris dan Matematika) 60 menit, lalu wawancara lisan.",
+          "en": "Grades 1–9: a 60-minute written diagnostic assessment (English and Maths), then a verbal interview."
+        },
+        {
+          "id": "Kelas 9–12: asesmen masuk dan wawancara.",
+          "en": "Grades 9–12: entrance assessments and an interview."
+        }
+      ],
+      "documents": [],
+      "test": {
+        "id": "Asesmen diagnostik tertulis 60 menit (bukan lulus/tidak lulus) dan wawancara.",
+        "en": "60-minute written diagnostic assessment (not pass/fail) and interview."
+      },
+      "notes": {
+        "id": "Halaman tidak menyebut tahun ajaran (dipakai tahun berjalan) maupun biaya. Prasekolah/KG: interaksi satu lawan satu, seleksi hanya wawancara.",
+        "en": "The page states neither an academic year (current year used) nor fees. Nursery/KG: one-on-one interaction, interview-only selection."
+      },
+      "source": {
+        "title": "Admissions – Universal School (situs resmi)",
+        "url": "https://universalschool.id/admissions"
+      },
+      "checked": "2026-12-10"
+    }
   ]
 }
