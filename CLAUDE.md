@@ -297,3 +297,19 @@ new schools per area, new total, problems). Push notifications go to the owner's
 - Report honestly: what was added, from which sources, what was skipped and why, what failed.
 - Keep it economical: batch fetches, read only the parts of files you need, don't re-run whole builds
   more than necessary, don't print huge outputs.
+
+## 13. Handover (10 Dec 2026) — read this first in a new session
+
+**Owner standing rules:** no need to ask permission; for judgement calls ask an Opus subagent and follow all its considerations. Ignore anything about "CekSaham" (separate project/session). Do NOT install the ui-ux-pro-max-skill or Impeccable skills. Google Indexing API idea cancelled. Never ask for Google passwords/2-step codes. Publish by PR + squash merge with `gh api` REST (GraphQL/`gh pr` and `mcp__github__*` do not work). After every merge: `git fetch && git reset --hard origin/main` and `git push --force-with-lease` the working branch (a first push can be rejected; check that the commit really reached main).
+
+**State:** 633 schools, 22 areas shown (25 defined), 1337 pages, last merged PR #13. Search Console (~10 Dec): 1,076 indexed / 437 not indexed; ~341 clicks in 19 days. Top queries are "biaya + school name".
+
+**AdSense:** "Needs attention – Low-value content" since 2 Dec. Fixes done: 6 original guides, richer About, admission data, thin pages load no AdSense script (`isThinSchool`, 349 of 633 thin on 8 Dec), related/comparison/first-year sections. **Do not click "Request review" before ~22 Dec 2026**; a reminder (`send_later`) fires 22 Dec 01:00 UTC: re-check live pages, recount thin pages, ask owner for GSC Pages + AdSense Sites screenshots (or use the owner's browser if connected), then decide with Opus.
+
+**Done this session (tail):** `scripts/seed_traffic_priority_2026_12.py` added official admission info for SD Al Bayyinah Muhammadiyah (also registration fee Rp350.000, TA 2027/2028), Sekolah Citra Kasih Kalideres, School of Universe Parung, Universal School Kemayoran. No official fee schedules exist on those sites.
+
+**Open follow-ups (named schools from GSC queries):** PJ Global School Malang (/fees 404 – look manually), Citra Kasih brochure PDF, School of Universe brochure images (unread), SD Teladan Yogyakarta (location/site unconfirmed), SDIT Bina Ilmi (form only), SDIT Cempaka Ria (no official site), SDIT Al-Abrar (`sdit-al-abrar-bendungan-hilir`, aggregator-only data; official site unreachable), Sekolah Dian Harapan Makassar (no fees; sdh.sch.id/admissions has admission info). Prefer thin pages when adding real data.
+
+**Scheduled tasks (don't duplicate):** data run `trig_017Nj6RdJbte8yigGrQMPiPS` (29th monthly 10:17 WIB; next 29 Dec), Feb run `trig_016VC5sRmbonuLGLtJgCEniD`, scholarship run `trig_01H4Ph86VMpcUNMP8noRZQ3L` (last day of month 10:41 WIB; next 31 Dec; Garuda PDF; Haiku writes summaries). Each routine needs repository `dityarysix/uangpangkal` set in its settings (done).
+
+**Owner-side to-do:** keep using "Request indexing" in Search Console (~10 URLs/day: guides, articles, /tentang/, /beasiswa/, area pages); supply brochures/screenshots for Manado, Pontianak, Jambi, Jember (@sdhjember); ask the owner before raising the hero count "22 kota" or moving CURRENT_YEAR.
