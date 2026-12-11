@@ -1,0 +1,477 @@
+{
+  "name": "Sekolah Terpadu Putra 1 Jakarta",
+  "city": "Jakarta Timur",
+  "district": "Duren Sawit",
+  "address": "Jl. Inspeksi Saluran Kalimalang No. 98, Curug, Pondok Kelapa, Duren Sawit, Jakarta Timur",
+  "levels": [
+    "KB",
+    "TK",
+    "SD",
+    "SMP",
+    "SMA"
+  ],
+  "website": "https://terpaduputra1.sch.id/",
+  "phone": "(021) 859-13057",
+  "fees": [
+    {
+      "level": "KB",
+      "academicYear": "2026/2027",
+      "registrationFee": 100000,
+      "entryFee": {
+        "min": 13000000
+      },
+      "tuition": {
+        "amount": 2000000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Tahun ajaran sebelumnya (data lama). Uang Masuk sudah termasuk seragam dan buku tulis. Biaya seleksi Rp100.000.",
+        "en": "Previous academic year (older data). The entry fee already includes uniforms and exercise books. Selection fee Rp100,000."
+      },
+      "source": {
+        "title": "SPMB 2026-2027 – Sekolah Terpadu Putra 1 (berita resmi sekolah)",
+        "url": "https://terpaduputra1.sch.id/index.php/news/105-spmb-2026-2027",
+        "published": "2025-10-26"
+      },
+      "checked": "2026-12-11"
+    },
+    {
+      "level": "KB",
+      "academicYear": "2027/2028",
+      "registrationFee": 200000,
+      "entryFee": {
+        "min": 6000000
+      },
+      "tuition": {
+        "amount": 1500000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Uang Masuk sudah termasuk seragam dan buku tulis. Biaya seleksi Rp200.000. Diskon pelunasan paling lambat 30 April 2027: tidak ada untuk KB. Uang Masuk dapat diangsur 3 kali (40%, 30%, 30% + SPP Juli 2027). SPP tetap sampai lulus; tidak ada biaya daftar ulang.",
+        "en": "The entry fee already includes uniforms and exercise books. Selection fee Rp200,000. Discount for settling by 30 April 2027: none for KB. The entry fee can be paid in 3 instalments (40%, 30%, 30% + July 2027 tuition). Tuition stays fixed until graduation; no re-registration fee."
+      },
+      "source": {
+        "title": "SPMB 2027-2028 – Sekolah Terpadu Putra 1 (berita resmi sekolah)",
+        "url": "https://terpaduputra1.sch.id/index.php/news/110-spmb-2027-2028",
+        "published": "2026-10-19"
+      },
+      "checked": "2026-12-11"
+    },
+    {
+      "level": "TK",
+      "academicYear": "2026/2027",
+      "registrationFee": 100000,
+      "entryFee": {
+        "min": 12000000
+      },
+      "tuition": {
+        "amount": 2000000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Tahun ajaran sebelumnya (data lama). Uang Masuk sudah termasuk seragam dan buku tulis. Biaya seleksi Rp100.000.",
+        "en": "Previous academic year (older data). The entry fee already includes uniforms and exercise books. Selection fee Rp100,000."
+      },
+      "source": {
+        "title": "SPMB 2026-2027 – Sekolah Terpadu Putra 1 (berita resmi sekolah)",
+        "url": "https://terpaduputra1.sch.id/index.php/news/105-spmb-2026-2027",
+        "published": "2025-10-26"
+      },
+      "checked": "2026-12-11"
+    },
+    {
+      "level": "TK",
+      "academicYear": "2027/2028",
+      "registrationFee": 200000,
+      "entryFee": {
+        "min": 12000000
+      },
+      "tuition": {
+        "amount": 2000000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Uang Masuk sudah termasuk seragam dan buku tulis. Biaya seleksi Rp200.000. Diskon pelunasan paling lambat 30 April 2027: Rp1.000.000. Uang Masuk dapat diangsur 3 kali (40%, 30%, 30% + SPP Juli 2027). SPP tetap sampai lulus; tidak ada biaya daftar ulang.",
+        "en": "The entry fee already includes uniforms and exercise books. Selection fee Rp200,000. Discount for settling by 30 April 2027: Rp1,000,000. The entry fee can be paid in 3 instalments (40%, 30%, 30% + July 2027 tuition). Tuition stays fixed until graduation; no re-registration fee."
+      },
+      "source": {
+        "title": "SPMB 2027-2028 – Sekolah Terpadu Putra 1 (berita resmi sekolah)",
+        "url": "https://terpaduputra1.sch.id/index.php/news/110-spmb-2027-2028",
+        "published": "2026-10-19"
+      },
+      "checked": "2026-12-11"
+    },
+    {
+      "level": "SD",
+      "academicYear": "2026/2027",
+      "registrationFee": 100000,
+      "entryFee": {
+        "min": 26000000
+      },
+      "tuition": {
+        "amount": 2400000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Tahun ajaran sebelumnya (data lama). Uang Masuk sudah termasuk seragam, buku tulis, dan buku paket (halaman yang sama juga menyebut murid SD, SMP, SMA dikenai biaya buku paket). Biaya seleksi Rp100.000.",
+        "en": "Previous academic year (older data). The entry fee already includes uniforms, exercise books and textbooks (the same page also says SD, SMP and SMA pupils are charged for textbooks). Selection fee Rp100,000."
+      },
+      "source": {
+        "title": "SPMB 2026-2027 – Sekolah Terpadu Putra 1 (berita resmi sekolah)",
+        "url": "https://terpaduputra1.sch.id/index.php/news/105-spmb-2026-2027",
+        "published": "2025-10-26"
+      },
+      "checked": "2026-12-11"
+    },
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "registrationFee": 200000,
+      "entryFee": {
+        "min": 26150000
+      },
+      "tuition": {
+        "amount": 2500000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Uang Masuk sudah termasuk seragam, buku tulis, dan buku paket (halaman yang sama juga menyebut murid SD, SMP, SMA dikenai biaya buku paket). Biaya seleksi Rp200.000. Diskon pelunasan paling lambat 30 April 2027: Rp2.000.000. Uang Masuk dapat diangsur 3 kali (40%, 30%, 30% + SPP Juli 2027). SPP tetap sampai lulus; tidak ada biaya daftar ulang.",
+        "en": "The entry fee already includes uniforms, exercise books and textbooks (the same page also says SD, SMP and SMA pupils are charged for textbooks). Selection fee Rp200,000. Discount for settling by 30 April 2027: Rp2,000,000. The entry fee can be paid in 3 instalments (40%, 30%, 30% + July 2027 tuition). Tuition stays fixed until graduation; no re-registration fee."
+      },
+      "source": {
+        "title": "SPMB 2027-2028 – Sekolah Terpadu Putra 1 (berita resmi sekolah)",
+        "url": "https://terpaduputra1.sch.id/index.php/news/110-spmb-2027-2028",
+        "published": "2026-10-19"
+      },
+      "checked": "2026-12-11"
+    },
+    {
+      "level": "SMP",
+      "academicYear": "2026/2027",
+      "registrationFee": 100000,
+      "entryFee": {
+        "min": 26500000
+      },
+      "tuition": {
+        "amount": 2300000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Tahun ajaran sebelumnya (data lama). Uang Masuk sudah termasuk seragam, buku tulis, dan buku paket (halaman yang sama juga menyebut murid SD, SMP, SMA dikenai biaya buku paket). Biaya seleksi Rp100.000.",
+        "en": "Previous academic year (older data). The entry fee already includes uniforms, exercise books and textbooks (the same page also says SD, SMP and SMA pupils are charged for textbooks). Selection fee Rp100,000."
+      },
+      "source": {
+        "title": "SPMB 2026-2027 – Sekolah Terpadu Putra 1 (berita resmi sekolah)",
+        "url": "https://terpaduputra1.sch.id/index.php/news/105-spmb-2026-2027",
+        "published": "2025-10-26"
+      },
+      "checked": "2026-12-11"
+    },
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "registrationFee": 200000,
+      "entryFee": {
+        "min": 26500000
+      },
+      "tuition": {
+        "amount": 2400000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Uang Masuk sudah termasuk seragam, buku tulis, dan buku paket (halaman yang sama juga menyebut murid SD, SMP, SMA dikenai biaya buku paket). Biaya seleksi Rp200.000. Diskon pelunasan paling lambat 30 April 2027: Rp2.000.000. Uang Masuk dapat diangsur 3 kali (40%, 30%, 30% + SPP Juli 2027). SPP tetap sampai lulus; tidak ada biaya daftar ulang.",
+        "en": "The entry fee already includes uniforms, exercise books and textbooks (the same page also says SD, SMP and SMA pupils are charged for textbooks). Selection fee Rp200,000. Discount for settling by 30 April 2027: Rp2,000,000. The entry fee can be paid in 3 instalments (40%, 30%, 30% + July 2027 tuition). Tuition stays fixed until graduation; no re-registration fee."
+      },
+      "source": {
+        "title": "SPMB 2027-2028 – Sekolah Terpadu Putra 1 (berita resmi sekolah)",
+        "url": "https://terpaduputra1.sch.id/index.php/news/110-spmb-2027-2028",
+        "published": "2026-10-19"
+      },
+      "checked": "2026-12-11"
+    },
+    {
+      "level": "SMA",
+      "academicYear": "2026/2027",
+      "registrationFee": 100000,
+      "entryFee": {
+        "min": 29500000
+      },
+      "tuition": {
+        "amount": 2500000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Tahun ajaran sebelumnya (data lama). Uang Masuk sudah termasuk seragam, buku tulis, dan buku paket (halaman yang sama juga menyebut murid SD, SMP, SMA dikenai biaya buku paket). Biaya seleksi Rp100.000.",
+        "en": "Previous academic year (older data). The entry fee already includes uniforms, exercise books and textbooks (the same page also says SD, SMP and SMA pupils are charged for textbooks). Selection fee Rp100,000."
+      },
+      "source": {
+        "title": "SPMB 2026-2027 – Sekolah Terpadu Putra 1 (berita resmi sekolah)",
+        "url": "https://terpaduputra1.sch.id/index.php/news/105-spmb-2026-2027",
+        "published": "2025-10-26"
+      },
+      "checked": "2026-12-11"
+    },
+    {
+      "level": "SMA",
+      "academicYear": "2027/2028",
+      "registrationFee": 200000,
+      "entryFee": {
+        "min": 29500000
+      },
+      "tuition": {
+        "amount": 2500000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Uang Masuk sudah termasuk seragam, buku tulis, dan buku paket (halaman yang sama juga menyebut murid SD, SMP, SMA dikenai biaya buku paket). Biaya seleksi Rp200.000. Diskon pelunasan paling lambat 30 April 2027: Rp2.000.000. Uang Masuk dapat diangsur 3 kali (40%, 30%, 30% + SPP Juli 2027). SPP tetap sampai lulus; tidak ada biaya daftar ulang.",
+        "en": "The entry fee already includes uniforms, exercise books and textbooks (the same page also says SD, SMP and SMA pupils are charged for textbooks). Selection fee Rp200,000. Discount for settling by 30 April 2027: Rp2,000,000. The entry fee can be paid in 3 instalments (40%, 30%, 30% + July 2027 tuition). Tuition stays fixed until graduation; no re-registration fee."
+      },
+      "source": {
+        "title": "SPMB 2027-2028 – Sekolah Terpadu Putra 1 (berita resmi sekolah)",
+        "url": "https://terpaduputra1.sch.id/index.php/news/110-spmb-2027-2028",
+        "published": "2026-10-19"
+      },
+      "checked": "2026-12-11"
+    }
+  ],
+  "admission": [
+    {
+      "level": "KB",
+      "academicYear": "2027/2028",
+      "period": {
+        "id": "Tes seleksi setiap Sabtu: 21 Nov 2026, 23 Jan, 20 Feb, 3 Apr dan 8 Mei 2027 (pengumuman hari Selasa berikutnya); setelahnya berdasarkan perjanjian.",
+        "en": "Selection on Saturdays: 21 Nov 2026, 23 Jan, 20 Feb, 3 Apr and 8 May 2027 (results the following Tuesday); afterwards by appointment."
+      },
+      "steps": [
+        {
+          "id": "Isi formulir pendaftaran daring di daftar.terpaduputra1.sch.id (gratis) dan unggah pas foto; buka 24 jam sejak 19 Oktober 2026.",
+          "en": "Fill in the online form at daftar.terpaduputra1.sch.id (free) and upload a photo; open 24 hours a day from 19 October 2026."
+        },
+        {
+          "id": "Bayar biaya seleksi Rp200.000 (transfer; sekolah tidak menerima tunai).",
+          "en": "Pay the Rp200,000 selection fee (bank transfer; the school accepts no cash)."
+        },
+        {
+          "id": "Setelah dikonfirmasi petugas, ikuti seleksi sesuai jenjang.",
+          "en": "After the officer confirms, take the selection for your level."
+        },
+        {
+          "id": "Lihat hasil seleksi di akun pendaftar, lalu bayar Uang Masuk dan SPP Juli 2027 (boleh diangsur 3 kali).",
+          "en": "See the result in the applicant account, then pay the entry fee and July 2027 tuition (3 instalments allowed)."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Pas foto",
+          "en": "Photo"
+        }
+      ],
+      "test": {
+        "id": "Observasi dan tes verbal.",
+        "en": "Observation and a verbal test."
+      },
+      "notes": {
+        "id": "KB: usia 3 tahun.",
+        "en": "KB: age 3."
+      },
+      "source": {
+        "title": "SPMB 2027-2028 – Sekolah Terpadu Putra 1 (berita resmi sekolah)",
+        "url": "https://terpaduputra1.sch.id/index.php/news/110-spmb-2027-2028",
+        "published": "2026-10-19"
+      },
+      "checked": "2026-12-11"
+    },
+    {
+      "level": "TK",
+      "academicYear": "2027/2028",
+      "period": {
+        "id": "Tes seleksi setiap Sabtu: 21 Nov 2026, 23 Jan, 20 Feb, 3 Apr dan 8 Mei 2027 (pengumuman hari Selasa berikutnya); setelahnya berdasarkan perjanjian.",
+        "en": "Selection on Saturdays: 21 Nov 2026, 23 Jan, 20 Feb, 3 Apr and 8 May 2027 (results the following Tuesday); afterwards by appointment."
+      },
+      "steps": [
+        {
+          "id": "Isi formulir pendaftaran daring di daftar.terpaduputra1.sch.id (gratis) dan unggah pas foto; buka 24 jam sejak 19 Oktober 2026.",
+          "en": "Fill in the online form at daftar.terpaduputra1.sch.id (free) and upload a photo; open 24 hours a day from 19 October 2026."
+        },
+        {
+          "id": "Bayar biaya seleksi Rp200.000 (transfer; sekolah tidak menerima tunai).",
+          "en": "Pay the Rp200,000 selection fee (bank transfer; the school accepts no cash)."
+        },
+        {
+          "id": "Setelah dikonfirmasi petugas, ikuti seleksi sesuai jenjang.",
+          "en": "After the officer confirms, take the selection for your level."
+        },
+        {
+          "id": "Lihat hasil seleksi di akun pendaftar, lalu bayar Uang Masuk dan SPP Juli 2027 (boleh diangsur 3 kali).",
+          "en": "See the result in the applicant account, then pay the entry fee and July 2027 tuition (3 instalments allowed)."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Pas foto",
+          "en": "Photo"
+        }
+      ],
+      "test": {
+        "id": "Observasi dan tes verbal.",
+        "en": "Observation and a verbal test."
+      },
+      "notes": {
+        "id": "TK A usia 4 tahun, TK B usia 5 tahun.",
+        "en": "TK A age 4, TK B age 5."
+      },
+      "source": {
+        "title": "SPMB 2027-2028 – Sekolah Terpadu Putra 1 (berita resmi sekolah)",
+        "url": "https://terpaduputra1.sch.id/index.php/news/110-spmb-2027-2028",
+        "published": "2026-10-19"
+      },
+      "checked": "2026-12-11"
+    },
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "period": {
+        "id": "Tes seleksi setiap Sabtu: 21 Nov 2026, 23 Jan, 20 Feb, 3 Apr dan 8 Mei 2027 (pengumuman hari Selasa berikutnya); setelahnya berdasarkan perjanjian.",
+        "en": "Selection on Saturdays: 21 Nov 2026, 23 Jan, 20 Feb, 3 Apr and 8 May 2027 (results the following Tuesday); afterwards by appointment."
+      },
+      "steps": [
+        {
+          "id": "Isi formulir pendaftaran daring di daftar.terpaduputra1.sch.id (gratis) dan unggah pas foto; buka 24 jam sejak 19 Oktober 2026.",
+          "en": "Fill in the online form at daftar.terpaduputra1.sch.id (free) and upload a photo; open 24 hours a day from 19 October 2026."
+        },
+        {
+          "id": "Bayar biaya seleksi Rp200.000 (transfer; sekolah tidak menerima tunai).",
+          "en": "Pay the Rp200,000 selection fee (bank transfer; the school accepts no cash)."
+        },
+        {
+          "id": "Setelah dikonfirmasi petugas, ikuti seleksi sesuai jenjang.",
+          "en": "After the officer confirms, take the selection for your level."
+        },
+        {
+          "id": "Lihat hasil seleksi di akun pendaftar, lalu bayar Uang Masuk dan SPP Juli 2027 (boleh diangsur 3 kali).",
+          "en": "See the result in the applicant account, then pay the entry fee and July 2027 tuition (3 instalments allowed)."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Pas foto",
+          "en": "Photo"
+        }
+      ],
+      "test": {
+        "id": "Observasi dan tes verbal.",
+        "en": "Observation and a verbal test."
+      },
+      "notes": {
+        "id": "SD: usia 6 tahun.",
+        "en": "SD: age 6."
+      },
+      "source": {
+        "title": "SPMB 2027-2028 – Sekolah Terpadu Putra 1 (berita resmi sekolah)",
+        "url": "https://terpaduputra1.sch.id/index.php/news/110-spmb-2027-2028",
+        "published": "2026-10-19"
+      },
+      "checked": "2026-12-11"
+    },
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "period": {
+        "id": "Tes seleksi setiap Sabtu: 21 Nov 2026, 23 Jan, 20 Feb, 3 Apr dan 8 Mei 2027 (pengumuman hari Selasa berikutnya); setelahnya berdasarkan perjanjian.",
+        "en": "Selection on Saturdays: 21 Nov 2026, 23 Jan, 20 Feb, 3 Apr and 8 May 2027 (results the following Tuesday); afterwards by appointment."
+      },
+      "steps": [
+        {
+          "id": "Isi formulir pendaftaran daring di daftar.terpaduputra1.sch.id (gratis) dan unggah pas foto; buka 24 jam sejak 19 Oktober 2026.",
+          "en": "Fill in the online form at daftar.terpaduputra1.sch.id (free) and upload a photo; open 24 hours a day from 19 October 2026."
+        },
+        {
+          "id": "Bayar biaya seleksi Rp200.000 (transfer; sekolah tidak menerima tunai).",
+          "en": "Pay the Rp200,000 selection fee (bank transfer; the school accepts no cash)."
+        },
+        {
+          "id": "Setelah dikonfirmasi petugas, ikuti seleksi sesuai jenjang.",
+          "en": "After the officer confirms, take the selection for your level."
+        },
+        {
+          "id": "Lihat hasil seleksi di akun pendaftar, lalu bayar Uang Masuk dan SPP Juli 2027 (boleh diangsur 3 kali).",
+          "en": "See the result in the applicant account, then pay the entry fee and July 2027 tuition (3 instalments allowed)."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Pas foto",
+          "en": "Photo"
+        },
+        {
+          "id": "Scan rapor kelas VI semester 1 (bila sudah ada)",
+          "en": "Scan of the grade VI semester 1 report card (if available)"
+        }
+      ],
+      "test": {
+        "id": "Tes seleksi masuk.",
+        "en": "Entrance selection test."
+      },
+      "notes": {
+        "id": "SMP: maksimal 14 tahun, tamat SD/MI.",
+        "en": "SMP: at most 14 years old, primary school graduate."
+      },
+      "source": {
+        "title": "SPMB 2027-2028 – Sekolah Terpadu Putra 1 (berita resmi sekolah)",
+        "url": "https://terpaduputra1.sch.id/index.php/news/110-spmb-2027-2028",
+        "published": "2026-10-19"
+      },
+      "checked": "2026-12-11"
+    },
+    {
+      "level": "SMA",
+      "academicYear": "2027/2028",
+      "period": {
+        "id": "Tes seleksi setiap Sabtu: 21 Nov 2026, 23 Jan, 20 Feb, 3 Apr dan 8 Mei 2027 (pengumuman hari Selasa berikutnya); setelahnya berdasarkan perjanjian.",
+        "en": "Selection on Saturdays: 21 Nov 2026, 23 Jan, 20 Feb, 3 Apr and 8 May 2027 (results the following Tuesday); afterwards by appointment."
+      },
+      "steps": [
+        {
+          "id": "Isi formulir pendaftaran daring di daftar.terpaduputra1.sch.id (gratis) dan unggah pas foto; buka 24 jam sejak 19 Oktober 2026.",
+          "en": "Fill in the online form at daftar.terpaduputra1.sch.id (free) and upload a photo; open 24 hours a day from 19 October 2026."
+        },
+        {
+          "id": "Bayar biaya seleksi Rp200.000 (transfer; sekolah tidak menerima tunai).",
+          "en": "Pay the Rp200,000 selection fee (bank transfer; the school accepts no cash)."
+        },
+        {
+          "id": "Setelah dikonfirmasi petugas, ikuti seleksi sesuai jenjang.",
+          "en": "After the officer confirms, take the selection for your level."
+        },
+        {
+          "id": "Lihat hasil seleksi di akun pendaftar, lalu bayar Uang Masuk dan SPP Juli 2027 (boleh diangsur 3 kali).",
+          "en": "See the result in the applicant account, then pay the entry fee and July 2027 tuition (3 instalments allowed)."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Pas foto",
+          "en": "Photo"
+        },
+        {
+          "id": "Scan rapor kelas VII semester 1 sampai kelas IX semester 1 (bila sudah ada)",
+          "en": "Scans of the grade VII semester 1 to grade IX semester 1 report cards (if available)"
+        }
+      ],
+      "test": {
+        "id": "Wawancara.",
+        "en": "Interview."
+      },
+      "notes": {
+        "id": "SMA: maksimal 21 tahun, tamat SMP atau sederajat.",
+        "en": "SMA: at most 21 years old, junior-high graduate."
+      },
+      "source": {
+        "title": "SPMB 2027-2028 – Sekolah Terpadu Putra 1 (berita resmi sekolah)",
+        "url": "https://terpaduputra1.sch.id/index.php/news/110-spmb-2027-2028",
+        "published": "2026-10-19"
+      },
+      "checked": "2026-12-11"
+    }
+  ]
+}
