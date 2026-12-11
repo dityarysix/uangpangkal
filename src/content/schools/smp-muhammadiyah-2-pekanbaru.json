@@ -1,0 +1,71 @@
+{
+  "name": "SMP Muhammadiyah 2 Pekanbaru",
+  "city": "Kota Pekanbaru",
+  "levels": [
+    "SMP"
+  ],
+  "religion": "Islam",
+  "fees": [
+    {
+      "level": "SMP",
+      "academicYear": "2025/2026",
+      "entryFee": {
+        "min": 3800000
+      },
+      "notes": {
+        "id": "Poster menulis \"Biaya masuk\" Rp3.800.000 tanpa rincian komponen; keterangan unggahan menyebut promo potongan uang masuk hingga Rp750.000. SPP tidak dicantumkan. Data lama (TA 2025/2026); tanyakan biaya terbaru ke sekolah.",
+        "en": "The poster prints an \"entry cost\" of Rp3,800,000 without a breakdown; the post caption mentions a promo discount on the entry cost of up to Rp750,000. Tuition is not stated. Older data (2025/2026); ask the school for current fees."
+      },
+      "source": {
+        "title": "PPDB SMP Muhammadiyah 2 Pekanbaru TA 2025/2026 (Instagram resmi @smpmuhammadiyah2_pekanbaru, 30 Apr 2025)",
+        "url": "https://www.instagram.com/p/DJDe0POTALy/",
+        "published": "2025-04-30"
+      },
+      "checked": "2026-12-11"
+    }
+  ],
+  "admission": [
+    {
+      "level": "SMP",
+      "academicYear": "2025/2026",
+      "steps": [
+        {
+          "id": "Daftar dengan mengisi formulir pendaftaran dan menyerahkan berkas persyaratan ke sekolah.",
+          "en": "Register by filling in the registration form and handing in the required documents to the school."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Formulir pendaftaran",
+          "en": "Registration form"
+        },
+        {
+          "id": "Fotokopi akta kelahiran dan kartu keluarga",
+          "en": "Copy of birth certificate and family card"
+        },
+        {
+          "id": "Fotokopi rapor",
+          "en": "Copy of report card"
+        },
+        {
+          "id": "Surat Keterangan Lulus (SKL)",
+          "en": "Certificate of graduation (SKL)"
+        },
+        {
+          "id": "Pas foto 3x4 dan 6",
+          "en": "Passport photos 3x4 and 6"
+        }
+      ],
+      "notes": {
+        "id": "Program unggulan: tahsin dan tahfizh Al-Qur'an, kelas BINSUS (bimbingan khusus), kelas olimpiade. Ekstrakurikuler: Tapak Suci, Hizbul Wathan, Paskibra, futsal, voli, seni. Sekolah terakreditasi A menurut poster. Data lama (TA 2025/2026).",
+        "en": "Flagship programmes: Qur'an tahsin and tahfizh, BINSUS (special guidance) class, olympiad class. Extracurriculars: Tapak Suci, Hizbul Wathan, Paskibra, futsal, volleyball, arts. Accredited A per the poster. Older data (2025/2026)."
+      },
+      "source": {
+        "title": "PPDB SMP Muhammadiyah 2 Pekanbaru TA 2025/2026 (Instagram resmi @smpmuhammadiyah2_pekanbaru, 30 Apr 2025)",
+        "url": "https://www.instagram.com/p/DJDe0POTALy/",
+        "published": "2025-04-30"
+      },
+      "checked": "2026-12-11"
+    }
+  ]
+}
