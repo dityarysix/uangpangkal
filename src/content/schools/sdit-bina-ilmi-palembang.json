@@ -24,6 +24,53 @@
         "published": "2026-04-23"
       },
       "checked": "2026-11-22"
+    },
+    {
+      "level": "SD",
+      "academicYear": "2026/2027",
+      "yearAssumed": true,
+      "registrationFee": 400000,
+      "entryFee": {
+        "min": 11535000,
+        "max": 14935000
+      },
+      "tuition": {
+        "amount": 785000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Uang kegiatan",
+            "en": "Activity fee"
+          },
+          "amount": 2300000
+        },
+        {
+          "label": {
+            "id": "Uang sarpras",
+            "en": "Facilities (sarpras) fee"
+          },
+          "amount": 4900000
+        },
+        {
+          "label": {
+            "id": "Seragam",
+            "en": "Uniforms"
+          },
+          "amount": 1000000
+        }
+      ],
+      "notes": {
+        "id": "Biaya formulir Rp400.000. \"Biaya pendaftaran\" Rp11.535.000–Rp13.035.000 untuk alumni TK Bina Ilmi dan Rp13.435.000–Rp14.935.000 untuk calon dari luar, tergantung gelombang; artikel tidak merinci apakah paket ini sudah termasuk uang kegiatan dan sarpras, jadi tidak dijumlahkan. Uang pembangunan Rp3.150.000–Rp4.650.000 (alumni TK Bina Ilmi) atau Rp3.900.000–Rp5.400.000 (luar). Tahun ajaran diasumsikan dari tanggal terbit artikel (22 Mei 2026); konfirmasi angka ke sekolah.",
+        "en": "Form fee Rp400,000. The \"registration fee\" package is Rp11,535,000–Rp13,035,000 for TK Bina Ilmi alumni and Rp13,435,000–Rp14,935,000 for outside applicants, depending on the registration wave; the article does not say whether it already includes the activity and facilities fees, so they are not summed. Building fee Rp3,150,000–Rp4,650,000 (TK Bina Ilmi alumni) or Rp3,900,000–Rp5,400,000 (outside). The year is assumed from the article's publish date (22 May 2026); confirm the figures with the school."
+      },
+      "source": {
+        "title": "10 Rekomendasi SD Swasta di Palembang Terbaik dan Terbaru (theAsianparent Indonesia)",
+        "url": "https://id.theasianparent.com/sd-swasta-di-palembang-terbaik",
+        "published": "2026-05-22"
+      },
+      "checked": "2026-12-11"
     }
   ],
   "admission": [
