@@ -1,0 +1,343 @@
+{
+  "name": "Perguruan Islam Ar Risalah Padang",
+  "city": "Kota Padang",
+  "levels": [
+    "TK",
+    "SMP",
+    "SMA"
+  ],
+  "religion": "Islam",
+  "website": "https://pmb.arrisalah.sch.id/",
+  "fees": [
+    {
+      "level": "TK",
+      "academicYear": "2027/2028",
+      "registrationFee": 90000,
+      "entryFee": {
+        "min": 1250000
+      },
+      "tuition": {
+        "amount": 275000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Sarana",
+            "en": "Facilities"
+          },
+          "amount": 750000
+        },
+        {
+          "label": {
+            "id": "Seragam 4 stel (putra)",
+            "en": "4 uniform sets (boys)"
+          },
+          "amount": 650000
+        },
+        {
+          "label": {
+            "id": "Kegiatan kesiswaan 1 tahun",
+            "en": "Student activities, 1 year"
+          },
+          "amount": 200000
+        },
+        {
+          "label": {
+            "id": "Konsumsi bulanan (wajib)",
+            "en": "Monthly meals (compulsory)"
+          },
+          "amount": 185000
+        }
+      ],
+      "notes": {
+        "id": "Jenjang RA (Raudhatul Athfal, dicatat sebagai TK), Jl. Ahmad Khatib, RT 1/RW 9, Balai Gadang, Koto Tangah, Kota Padang. Biaya daftar ulang: putra Rp2.850.000, putri Rp2.950.000 (seragam putri Rp750.000). Setiap bulan: SPP Rp275.000 ditambah konsumsi wajib Rp185.000 = Rp460.000. Biaya konsumsi dihitung per bulan.",
+        "en": "RA (Raudhatul Athfal, recorded as kindergarten), Jl. Ahmad Khatib, RT 1/RW 9, Balai Gadang, Koto Tangah, Kota Padang. Re-registration cost: boys Rp2,850,000, girls Rp2,950,000 (girls' uniforms Rp750,000). Monthly: tuition Rp275,000 plus compulsory meals Rp185,000 = Rp460,000. The meal fee is per month."
+      },
+      "source": {
+        "title": "Brosur PMB 2027/2028 Perguruan Islam Ar Risalah – RA (portal resmi PMB)",
+        "url": "https://pmb.arrisalah.sch.id/brosur"
+      },
+      "checked": "2026-12-11"
+    },
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "registrationFee": 300000,
+      "entryFee": {
+        "min": 11000000
+      },
+      "tuition": {
+        "amount": 2100000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Seragam 5 stel (putra)",
+            "en": "5 uniform sets (boys)"
+          },
+          "amount": 1450000
+        },
+        {
+          "label": {
+            "id": "Pemeliharaan sarana dan prasarana",
+            "en": "Facilities maintenance"
+          },
+          "amount": 2100000
+        },
+        {
+          "label": {
+            "id": "Kasur, bantal, dan 2 helai sprei",
+            "en": "Mattress, pillow and 2 bed sheets"
+          },
+          "amount": 1000000
+        },
+        {
+          "label": {
+            "id": "Kegiatan siswa",
+            "en": "Student activities"
+          },
+          "amount": 1700000
+        },
+        {
+          "label": {
+            "id": "Takaful siswa (1 tahun)",
+            "en": "Student takaful insurance (1 year)"
+          },
+          "amount": 370000
+        },
+        {
+          "label": {
+            "id": "Pembukaan rekening tabungan siswa",
+            "en": "Student savings account opening"
+          },
+          "amount": 100000
+        },
+        {
+          "label": {
+            "id": "Kunjungan edukatif",
+            "en": "Educational visit"
+          },
+          "amount": 200000
+        },
+        {
+          "label": {
+            "id": "Cash waqaf (berjangka/abadi)",
+            "en": "Cash waqf (term/perpetual)"
+          },
+          "amount": 2000000
+        }
+      ],
+      "notes": {
+        "id": "Pesantren (asrama). Jumlah biaya pendidikan di brosur: putra Rp17.920.000, putri Rp18.120.000 (seragam putri Rp1.650.000); dengan cash waqaf Rp2.000.000, total Rp19.920.000 (putra) dan Rp20.120.000 (putri). SPP Rp2.100.000 per bulan. Jalur prestasi kategori A (OSN/KSN/KSM nasional, hafalan 20 juz, MHQ nasional): lulus tanpa tes, bebas biaya pendaftaran dan pembangunan (kuota terbatas). Kategori B (tingkat provinsi, hafalan 10 juz): diskon biaya pembangunan Rp5.500.000 (kuota terbatas).",
+        "en": "Boarding school (asrama). Brochure education cost total: boys Rp17,920,000, girls Rp18,120,000 (girls' uniforms Rp1,650,000); with the Rp2,000,000 cash waqf, the total is Rp19,920,000 (boys) and Rp20,120,000 (girls). Tuition Rp2,100,000 per month. Achievement track A (national OSN/KSN/KSM, 20 juz memorisation, national MHQ): admitted without a test, registration and building fees waived (limited quota). Track B (provincial level, 10 juz): Rp5,500,000 discount on the building fee (limited quota)."
+      },
+      "source": {
+        "title": "Brosur PMB 2027/2028 Perguruan Islam Ar Risalah – SMP (portal resmi PMB)",
+        "url": "https://pmb.arrisalah.sch.id/brosur"
+      },
+      "checked": "2026-12-11"
+    },
+    {
+      "level": "SMA",
+      "academicYear": "2027/2028",
+      "registrationFee": 300000,
+      "entryFee": {
+        "min": 11000000
+      },
+      "tuition": {
+        "amount": 2100000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Seragam 5 stel (putra)",
+            "en": "5 uniform sets (boys)"
+          },
+          "amount": 1500000
+        },
+        {
+          "label": {
+            "id": "Pemeliharaan sarana dan prasarana",
+            "en": "Facilities maintenance"
+          },
+          "amount": 2100000
+        },
+        {
+          "label": {
+            "id": "Kasur, bantal, dan 2 helai sprei",
+            "en": "Mattress, pillow and 2 bed sheets"
+          },
+          "amount": 1000000
+        },
+        {
+          "label": {
+            "id": "Kegiatan siswa",
+            "en": "Student activities"
+          },
+          "amount": 1700000
+        },
+        {
+          "label": {
+            "id": "Takaful siswa (1 tahun)",
+            "en": "Student takaful insurance (1 year)"
+          },
+          "amount": 370000
+        },
+        {
+          "label": {
+            "id": "Pembukaan rekening tabungan siswa",
+            "en": "Student savings account opening"
+          },
+          "amount": 100000
+        },
+        {
+          "label": {
+            "id": "Kunjungan edukatif",
+            "en": "Educational visit"
+          },
+          "amount": 200000
+        },
+        {
+          "label": {
+            "id": "Cash waqaf (berjangka/abadi)",
+            "en": "Cash waqf (term/perpetual)"
+          },
+          "amount": 2000000
+        }
+      ],
+      "notes": {
+        "id": "Jenjang MA (Madrasah Aliyah, dicatat sebagai SMA). Jumlah biaya pendidikan di brosur: putra Rp17.970.000, putri Rp18.170.000 (seragam putri Rp1.700.000); dengan cash waqaf Rp2.000.000, total Rp19.970.000 (putra) dan Rp20.170.000 (putri). SPP Rp2.100.000 per bulan. Jalur prestasi: kategori A bebas biaya pendaftaran dan pembangunan (kuota terbatas); kategori B diskon pembangunan Rp5.500.000 (kuota terbatas).",
+        "en": "Madrasah Aliyah (MA) level, recorded as SMA. Brochure education cost total: boys Rp17,970,000, girls Rp18,170,000 (girls' uniforms Rp1,700,000); with the Rp2,000,000 cash waqf, the total is Rp19,970,000 (boys) and Rp20,170,000 (girls). Tuition Rp2,100,000 per month. Achievement tracks: A waives registration and building fees (limited quota); B gives a Rp5,500,000 building-fee discount (limited quota)."
+      },
+      "source": {
+        "title": "Brosur PMB 2027/2028 Perguruan Islam Ar Risalah – MA (portal resmi PMB)",
+        "url": "https://pmb.arrisalah.sch.id/brosur"
+      },
+      "checked": "2026-12-11"
+    }
+  ],
+  "admission": [
+    {
+      "level": "TK",
+      "academicYear": "2027/2028",
+      "period": {
+        "id": "Pendaftaran dibuka mulai November.",
+        "en": "Registration opens in November."
+      },
+      "steps": [
+        {
+          "id": "Isi formulir pendaftaran dan angket orang tua (QR/portal PMB).",
+          "en": "Fill in the registration form and parent questionnaire (QR code/PMB portal)."
+        },
+        {
+          "id": "Siapkan dan unggah dokumen, lalu bayar uang pendaftaran Rp90.000.",
+          "en": "Prepare and upload the documents, then pay the registration fee of Rp90,000."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Scan akta kelahiran dan KK",
+          "en": "Scans of birth certificate and family card"
+        },
+        {
+          "id": "Foto berwarna 3x4 (putri berjilbab)",
+          "en": "Colour 3x4 photo (girls with headscarf)"
+        }
+      ],
+      "notes": {
+        "id": "Usia minimal 4 tahun. Program: tahfiz setengah juz, Iqro', pembiasaan ibadah dan akhlak.",
+        "en": "Minimum age 4. Programmes: half-juz tahfiz, Iqro', worship and character habits."
+      },
+      "source": {
+        "title": "Brosur PMB 2027/2028 Perguruan Islam Ar Risalah – RA (portal resmi PMB)",
+        "url": "https://pmb.arrisalah.sch.id/brosur"
+      },
+      "checked": "2026-12-11"
+    },
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "steps": [
+        {
+          "id": "Isi formulir pendaftaran online di pmb.arrisalah.sch.id (jalur reguler).",
+          "en": "Fill in the online registration form at pmb.arrisalah.sch.id (regular track)."
+        },
+        {
+          "id": "Upload pas foto siswa (putri berjilbab).",
+          "en": "Upload the pupil's passport photo (girls wearing a headscarf)."
+        },
+        {
+          "id": "Bayar uang pendaftaran Rp300.000.",
+          "en": "Pay the registration fee of Rp300,000."
+        },
+        {
+          "id": "Upload rapor kelas 4 dan 5 (semester 1 dan 2).",
+          "en": "Upload the grade 4 and 5 report cards (semesters 1 and 2)."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Pas foto siswa (putri berjilbab)",
+          "en": "Pupil's photo (girls with headscarf)"
+        },
+        {
+          "id": "Rapor",
+          "en": "Report cards"
+        }
+      ],
+      "notes": {
+        "id": "Jalur prestasi tersedia (kategori A dan B) dengan sertifikat OSN/MHQ/tahfizh; lihat catatan biaya.",
+        "en": "An achievement track (categories A and B) with OSN/MHQ/tahfiz certificates is available; see the fee notes."
+      },
+      "source": {
+        "title": "Brosur PMB 2027/2028 Perguruan Islam Ar Risalah – SMP (portal resmi PMB)",
+        "url": "https://pmb.arrisalah.sch.id/brosur"
+      },
+      "checked": "2026-12-11"
+    },
+    {
+      "level": "SMA",
+      "academicYear": "2027/2028",
+      "steps": [
+        {
+          "id": "Isi formulir pendaftaran online di pmb.arrisalah.sch.id (jalur reguler).",
+          "en": "Fill in the online registration form at pmb.arrisalah.sch.id (regular track)."
+        },
+        {
+          "id": "Upload pas foto siswa (putri berjilbab).",
+          "en": "Upload the pupil's passport photo (girls wearing a headscarf)."
+        },
+        {
+          "id": "Bayar uang pendaftaran Rp300.000.",
+          "en": "Pay the registration fee of Rp300,000."
+        },
+        {
+          "id": "Upload rapor kelas VII dan VIII (semester 1 dan 2).",
+          "en": "Upload the grade VII and VIII report cards (semesters 1 and 2)."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Pas foto siswa (putri berjilbab)",
+          "en": "Pupil's photo (girls with headscarf)"
+        },
+        {
+          "id": "Rapor",
+          "en": "Report cards"
+        }
+      ],
+      "notes": {
+        "id": "Jalur prestasi tersedia (kategori A dan B) dengan sertifikat OSN/MHQ/tahfizh; lihat catatan biaya.",
+        "en": "An achievement track (categories A and B) with OSN/MHQ/tahfiz certificates is available; see the fee notes."
+      },
+      "source": {
+        "title": "Brosur PMB 2027/2028 Perguruan Islam Ar Risalah – MA (portal resmi PMB)",
+        "url": "https://pmb.arrisalah.sch.id/brosur"
+      },
+      "checked": "2026-12-11"
+    }
+  ]
+}
