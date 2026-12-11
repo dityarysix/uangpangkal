@@ -313,3 +313,15 @@ new schools per area, new total, problems). Push notifications go to the owner's
 **Scheduled tasks (don't duplicate):** data run `trig_017Nj6RdJbte8yigGrQMPiPS` (29th monthly 10:17 WIB; next 29 Dec), Feb run `trig_016VC5sRmbonuLGLtJgCEniD`, scholarship run `trig_01H4Ph86VMpcUNMP8noRZQ3L` (last day of month 10:41 WIB; next 31 Dec; Garuda PDF; Haiku writes summaries). Each routine needs repository `dityarysix/uangpangkal` set in its settings (done).
 
 **Owner-side to-do:** keep using "Request indexing" in Search Console (~10 URLs/day: guides, articles, /tentang/, /beasiswa/, area pages); supply brochures/screenshots for Manado, Pontianak, Jambi, Jember (@sdhjember); ask the owner before raising the hero count "22 kota" or moving CURRENT_YEAR.
+
+## 14. Handover addendum (11 Des 2026, local Windows session)
+
+**Setup:** the owner's Windows PC now has `gh` (logged in as dityarysix), Git, Python 3.12 and Node 22; the repo is cloned at `D:\UangPangkal`. Run seed scripts with `PYTHONUTF8=1` (seedlib now forces UTF-8/LF itself; before PR #17 it wrote cp1252 on Windows and corrupted one JSON file). Put downloads on drive D (`D:\unduhan-claude`), never C. Git identity is repo-local (noreply address). Claude in Chrome works from this session (Search Console, AdSense, Instagram).
+
+**Merged 11 Des (PRs #16-#20):** official info for PJ Global School Malang (site facts; its /fees page is 404) and SDIT Bina Ilmi Palembang (admission flow from spmb.binailmi.sch.id); SMP Budi Cendekia Islamic School Depok (official PMB portal pmb.ypbic.or.id: flow, documents, form-fee tiers); SDIT Bina Ilmi fees plus 5 updated and 2 new Palembang SD schools from one theAsianparent list (published 2026-05-22; years assumed 2026/2027, Khalifah Annizam 2022/2023 as printed; every entry has a "recycled figures" caution).
+
+**Thin pages (recount 11 Des):** 345 of 633 thin (193 with <3 fee components, 152 with data older than 2026/2027). Most schools publish no fees, so this will not fall much before 22 Des. Do not pad pages with weak data to remove thinness (Opus: AI Overview summaries and unverifiable social posts are not sources).
+
+**Compromised school sites (do not link, tell the school):** binailmi.sch.id and bcischool.sch.id show hidden gambling/casino spam. bcischool.sch.id is still the `website` of `budi-cendekia-islamic-school-depok`; consider replacing it with the PMB portal.
+
+**Skipped, no usable official source:** SD Teladan Yogyakarta (sekolahteladan.sch.id requires Google sign-in), SDIT Cempaka Ria, SDIT Al-Abrar, SDIT Cahaya Quran Depok (form only), Al-Haraki Depok (403), Bandung thin schools (no reachable sites; theAsianparent Bandung list is from 2022). Search Console (11 Des): 10 indexing requests made (/panduan/, 4 /en/area/*, 5 /en/school/*); next: remaining /en/area/* and /en/school/*, inspect first (the "Discovered" examples list can be stale).
