@@ -28,6 +28,29 @@
         "published": "2026-04-23"
       },
       "checked": "2026-11-22"
+    },
+    {
+      "level": "SD",
+      "academicYear": "2026/2027",
+      "yearAssumed": true,
+      "notes": {
+        "id": "Biaya pendaftaran Rp14.920.000 untuk alumni TKIT Az-Zahrah dan Rp17.920.000 untuk non-alumni. Tahun ajaran 2026/2027 diasumsikan dari tanggal terbit artikel (22 Mei 2026); artikel yang sama memakai tahun lama untuk sekolah lain, jadi angka bisa saja daur ulang. Konfirmasi ke sekolah.",
+        "en": "Registration cost Rp14,920,000 for TKIT Az-Zahrah alumni and Rp17,920,000 for non-alumni. The year 2026/2027 is assumed from the article's publish date (22 May 2026); the same article uses an older year for another school, so figures may be recycled. Confirm with the school."
+      },
+      "entryFee": {
+        "min": 14920000,
+        "max": 17920000
+      },
+      "tuition": {
+        "amount": 650000,
+        "period": "month"
+      },
+      "source": {
+        "title": "10 Rekomendasi SD Swasta di Palembang Terbaik dan Terbaru (theAsianparent Indonesia)",
+        "url": "https://id.theasianparent.com/sd-swasta-di-palembang-terbaik",
+        "published": "2026-05-22"
+      },
+      "checked": "2026-12-11"
     }
   ]
 }

@@ -29,6 +29,58 @@
         "published": "2021-10-21"
       },
       "checked": "2026-11-22"
+    },
+    {
+      "level": "SD",
+      "academicYear": "2022/2023",
+      "notes": {
+        "id": "Pendaftaran Rp500.000; uang pembangunan 6 tahun Rp8.000.000; total awal masuk menurut artikel Rp16.360.000. Biaya lain: observasi Rp175.000, asuransi anak Rp85.000, infaq Khalifah Annizam Peduli Rp150.000, daftar ulang per tahun Rp1.500.000. Tahun ajaran sesuai yang tertulis di artikel; konfirmasi ke sekolah.",
+        "en": "Registration Rp500,000; 6-year building fee Rp8,000,000; total initial cost per the article Rp16,360,000. Other: observation Rp175,000, child insurance Rp85,000, Khalifah Annizam Peduli donation Rp150,000, yearly re-registration Rp1,500,000. The year is as printed in the article; confirm with the school."
+      },
+      "registrationFee": 500000,
+      "entryFee": {
+        "min": 8000000
+      },
+      "tuition": {
+        "amount": 800000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Uang kegiatan",
+            "en": "Activity fee"
+          },
+          "amount": 3350000
+        },
+        {
+          "label": {
+            "id": "Seragam",
+            "en": "Uniforms"
+          },
+          "amount": 1800000
+        },
+        {
+          "label": {
+            "id": "Uang buku paket",
+            "en": "Textbooks"
+          },
+          "amount": 1500000
+        },
+        {
+          "label": {
+            "id": "Daftar ulang per tahun",
+            "en": "Annual re-registration"
+          },
+          "amount": 1500000
+        }
+      ],
+      "source": {
+        "title": "10 Rekomendasi SD Swasta di Palembang Terbaik dan Terbaru (theAsianparent Indonesia)",
+        "url": "https://id.theasianparent.com/sd-swasta-di-palembang-terbaik",
+        "published": "2026-05-22"
+      },
+      "checked": "2026-12-11"
     }
   ]
 }

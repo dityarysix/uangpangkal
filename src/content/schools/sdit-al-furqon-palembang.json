@@ -1,0 +1,58 @@
+{
+  "name": "SDIT Al Furqon Palembang",
+  "city": "Kota Palembang",
+  "address": "Jl. R. Sukamto No. 1332, Pipa Reja, Kemuning, Palembang",
+  "levels": [
+    "SD"
+  ],
+  "religion": "Islam",
+  "fees": [
+    {
+      "level": "SD",
+      "academicYear": "2026/2027",
+      "yearAssumed": true,
+      "notes": {
+        "id": "Biaya pendaftaran Rp350.000 untuk alumni TKIT Al Furqon dan Rp500.000 untuk luar TK (nilai yang ditampilkan: luar TK). Uang pangkal Rp10.725.000 (alumni) atau Rp13.000.000 (luar); total uang masuk Rp16.820.000 (alumni) atau Rp19.095.000 (luar), sudah termasuk seragam, kegiatan, dan buku menurut artikel. Tahun ajaran 2026/2027 diasumsikan dari tanggal terbit artikel (22 Mei 2026); artikel yang sama memakai tahun lama untuk sekolah lain, jadi angka bisa saja daur ulang. Konfirmasi ke sekolah.",
+        "en": "Registration fee Rp350,000 for TKIT Al Furqon alumni and Rp500,000 for outside applicants (the value shown is the outside rate). Entry fee Rp10,725,000 (alumni) or Rp13,000,000 (outside); total entry cost Rp16,820,000 (alumni) or Rp19,095,000 (outside), which the article presents as including uniform, activities and books. The year 2026/2027 is assumed from the article's publish date (22 May 2026); the same article uses an older year for another school, so figures may be recycled. Confirm with the school."
+      },
+      "registrationFee": 500000,
+      "entryFee": {
+        "min": 10725000,
+        "max": 13000000
+      },
+      "tuition": {
+        "amount": 1100000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Seragam",
+            "en": "Uniforms"
+          },
+          "amount": 1850000
+        },
+        {
+          "label": {
+            "id": "Uang kegiatan (per tahun)",
+            "en": "Activity fee (per year)"
+          },
+          "amount": 1495000
+        },
+        {
+          "label": {
+            "id": "Uang buku",
+            "en": "Books"
+          },
+          "amount": 1650000
+        }
+      ],
+      "source": {
+        "title": "10 Rekomendasi SD Swasta di Palembang Terbaik dan Terbaru (theAsianparent Indonesia)",
+        "url": "https://id.theasianparent.com/sd-swasta-di-palembang-terbaik",
+        "published": "2026-05-22"
+      },
+      "checked": "2026-12-11"
+    }
+  ]
+}
