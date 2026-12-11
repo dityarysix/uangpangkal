@@ -5,6 +5,10 @@
   "levels": [
     "SMP"
   ],
+  "curriculum": [
+    "Cambridge",
+    "Nasional"
+  ],
   "religion": "Islam",
   "website": "https://bcischool.sch.id",
   "fees": [
@@ -42,6 +46,88 @@
         "published": "2024-12-08"
       },
       "checked": "2026-11-22"
+    },
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "yearAssumed": true,
+      "registrationFee": 850000,
+      "notes": {
+        "id": "Biaya formulir pendaftaran menurut asal sekolah: Rp850.000 untuk calon murid dari SD luar/umum, Rp500.000 dari SD GLABS, gratis dari SD Al Azhar 46. Angka Rp850.000 yang ditampilkan adalah tarif umum. Tahun ajaran dibaca dari halaman portal (TA 2027/2028); gambar flyer tidak mencantumkan tahun. Uang pangkal dan SPP tidak dipublikasikan di portal.",
+        "en": "Registration form fee by school of origin: Rp850,000 for applicants from outside/public primary schools, Rp500,000 from SD GLABS, free from SD Al Azhar 46. The Rp850,000 shown is the general rate. The year is read from the portal page (2027/2028); the flyer image does not print a year. Entry fee and tuition are not published on the portal."
+      },
+      "source": {
+        "title": "PMB Unit SMP – Budi Cendekia Islamic School, TA 2027/2028 (portal resmi YPBIC)",
+        "url": "https://pmb.ypbic.or.id/unit/SMP"
+      },
+      "checked": "2026-12-11"
+    }
+  ],
+  "admission": [
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "steps": [
+        {
+          "id": "Buka portal PMB (pmb.ypbic.or.id) dan pilih unit SMP Budi Cendekia Islamic School.",
+          "en": "Open the PMB portal (pmb.ypbic.or.id) and choose the SMP Budi Cendekia Islamic School unit."
+        },
+        {
+          "id": "Isi formulir online: data calon murid, data orang tua, dan alamat.",
+          "en": "Fill in the online form: applicant, parents and address details."
+        },
+        {
+          "id": "Bayar biaya formulir lewat transfer ke rekening Yayasan Pendidikan Budi Insan Cendekia (nomor rekening tertera di flyer resmi) dan konfirmasi lewat WhatsApp ke nomor PMB.",
+          "en": "Pay the form fee by transfer to the Yayasan Pendidikan Budi Insan Cendekia account (the account number is on the official flyer) and confirm via WhatsApp to the PMB number."
+        },
+        {
+          "id": "Lengkapi formulir di Students Site, unggah dokumen dan bukti transfer, lalu masuk ke grup WhatsApp PMB.",
+          "en": "Complete the form on the Students Site, upload the documents and proof of transfer, and join the PMB WhatsApp group."
+        },
+        {
+          "id": "Cek jadwal dan ikuti tes seleksi.",
+          "en": "Check the schedule and take the selection test."
+        },
+        {
+          "id": "Cek pengumuman hasil.",
+          "en": "Check the announcement of results."
+        },
+        {
+          "id": "Lanjutkan pembayaran lewat virtual account.",
+          "en": "Continue the payment through the virtual account."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Surat Pernyataan Komitmen Pendidikan",
+          "en": "Education commitment statement"
+        },
+        {
+          "id": "Akta kelahiran",
+          "en": "Birth certificate"
+        },
+        {
+          "id": "Kartu keluarga",
+          "en": "Family card"
+        },
+        {
+          "id": "Rapor kelas 5 semester 2",
+          "en": "Grade 5 semester 2 report card"
+        }
+      ],
+      "test": {
+        "id": "Tes seleksi; jadwal diumumkan lewat portal dan grup WhatsApp PMB.",
+        "en": "Selection test; the schedule is announced through the portal and the PMB WhatsApp group."
+      },
+      "notes": {
+        "id": "Brosur resmi: terakreditasi A (nilai 95, SK 555/BAN-SM/SK/2023), Kurikulum Merdeka dengan integrasi Kurikulum Cambridge untuk English, Math, dan Science, serta pola SKS dengan International Class (4 atau 6 semester).",
+        "en": "Official brochure: accredited A (score 95, SK 555/BAN-SM/SK/2023), Kurikulum Merdeka integrated with the Cambridge curriculum for English, Math and Science, and a credit-semester (SKS) model with an International Class (4 or 6 semesters)."
+      },
+      "source": {
+        "title": "PMB Unit SMP – Budi Cendekia Islamic School, TA 2027/2028 (portal resmi YPBIC)",
+        "url": "https://pmb.ypbic.or.id/unit/SMP"
+      },
+      "checked": "2026-12-11"
     }
   ]
 }
