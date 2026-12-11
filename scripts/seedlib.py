@@ -32,26 +32,26 @@ def ensure_school(slug, *, name, city, levels, **fields):
     """Create/update a school record without adding fees (e.g. admission info only)."""
     OUT.mkdir(parents=True, exist_ok=True)
     path = OUT / f"{slug}.json"
-    doc = json.loads(path.read_text()) if path.exists() else {"fees": []}
+    doc = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"fees": []}
     doc.update({"name": name, "city": city, **{k: v for k, v in fields.items() if v is not None}})
     lv = set(doc.get("levels", [])) | set(levels)
     doc["levels"] = [l for l in LEVEL_ORDER if l in lv]
     order = ["name", "city", "district", "address", "npsn", "levels", "curriculum", "religion", "website", "phone", "fees", "admission"]
     doc = {k: doc[k] for k in order if k in doc}
-    path.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n")
+    path.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
 def add_admission(slug, entry):
     """Add/replace an admission entry (matched on level + academic year + source URL)."""
     path = OUT / f"{slug}.json"
-    doc = json.loads(path.read_text())
+    doc = json.loads(path.read_text(encoding="utf-8"))
     adm = [a for a in doc.get("admission", [])
            if not (a.get("level") == entry.get("level") and a["academicYear"] == entry["academicYear"]
                    and a["source"]["url"] == entry["source"]["url"])]
     adm.append(entry)
     adm.sort(key=lambda a: (LEVEL_ORDER.index(a["level"]) if a.get("level") else -1, a["academicYear"]))
     doc["admission"] = adm
-    path.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n")
+    path.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
 def upsert(slug, *, name, city, area=None, level, source, checked, year,
@@ -59,7 +59,7 @@ def upsert(slug, *, name, city, area=None, level, source, checked, year,
            curriculum=None, **fee_fields):
     OUT.mkdir(parents=True, exist_ok=True)
     path = OUT / f"{slug}.json"
-    doc = json.loads(path.read_text()) if path.exists() else {}
+    doc = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     doc["name"] = name
     doc.pop("area", None)  # area is derived from city on the site
     doc["city"] = city
@@ -80,5 +80,5 @@ def upsert(slug, *, name, city, area=None, level, source, checked, year,
     order = ["name", "city", "district", "address", "npsn", "levels", "curriculum", "religion",
              "website", "phone", "fees", "admission"]
     doc = {k: doc[k] for k in order if k in doc}
-    path.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n")
+    path.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     return path
