@@ -1,9 +1,20 @@
 {
   "name": "PJ Global School Malang",
   "city": "Kota Malang",
+  "district": "Sukun",
+  "address": "Jl. Bukit Dieng No.T-12, Pisang Candi, Kec. Sukun, Kota Malang 65146 (kampus Bukit Dieng; kampus lain: Suhat dan Araya)",
   "levels": [
-    "SD"
+    "TK",
+    "SD",
+    "SMP",
+    "SMA"
   ],
+  "curriculum": [
+    "Cambridge",
+    "Nasional"
+  ],
+  "website": "https://www.pjglobalschool.sch.id/",
+  "phone": "(0341) 405655",
   "fees": [
     {
       "level": "SD",
