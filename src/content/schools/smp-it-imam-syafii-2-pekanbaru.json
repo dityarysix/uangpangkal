@@ -1,0 +1,65 @@
+{
+  "name": "SMP IT Imam Syafii 2 Pekanbaru",
+  "city": "Kota Pekanbaru",
+  "district": "Marpoyan Damai",
+  "address": "Jl. Soekarno-Hatta No.2, Maharatu, Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28283",
+  "levels": [
+    "SMP"
+  ],
+  "religion": "Islam",
+  "website": "https://smpitimsya2pku.sch.id/",
+  "phone": "0821-2123-8838",
+  "fees": [
+    {
+      "level": "SMP",
+      "academicYear": "2026/2027",
+      "entryFee": {
+        "min": 8000000,
+        "max": 9000000
+      },
+      "tuition": {
+        "amount": 1100000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Seragam",
+            "en": "Uniforms"
+          },
+          "amount": 1800000
+        },
+        {
+          "label": {
+            "id": "Buku paket kelas 7 (umum dan diniyah)",
+            "en": "Class 7 textbooks (general and diniyah)"
+          },
+          "amount": 2100000
+        },
+        {
+          "label": {
+            "id": "Biaya tahunan (pengembangan), dibayar setiap kenaikan kelas",
+            "en": "Annual (development) fee, paid at each grade promotion"
+          },
+          "amount": 1500000
+        },
+        {
+          "label": {
+            "id": "Biaya ekstrakurikuler",
+            "en": "Extracurricular fee"
+          },
+          "amount": 600000
+        }
+      ],
+      "notes": {
+        "id": "Nilai utama: program Fullday Ikhwan (putra): uang pangkal Rp8.000.000, SPP Rp1.100.000/bulan; total yang tertera di brosur Rp15.100.000. Fullday Akhwat (putri): sama, tetapi seragam Rp1.900.000 (total Rp15.200.000). Boarding: uang pangkal Rp9.000.000, seragam Rp1.800.000, buku Rp2.100.000, biaya tahunan Rp3.000.000, SPP Rp2.150.000/bulan, ekstrakurikuler dan kegiatan boarding Rp1.000.000 (total Rp19.050.000). Biaya yang sudah dibayar tidak dapat dikembalikan; diskon Rp1.000.000 hanya untuk 50 pendaftar ulang pertama (lunas), menurut catatan brosur.",
+        "en": "Main values: Fullday Ikhwan (boys) programme: entry fee Rp8,000,000, tuition Rp1,100,000/month; the brochure total is Rp15,100,000. Fullday Akhwat (girls): the same except uniforms Rp1,900,000 (total Rp15,200,000). Boarding: entry fee Rp9,000,000, uniforms Rp1,800,000, books Rp2,100,000, annual fee Rp3,000,000, tuition Rp2,150,000/month, extracurricular and boarding activities Rp1,000,000 (total Rp19,050,000). Fees already paid are non-refundable; a Rp1,000,000 discount applies only to the first 50 pupils who re-register and pay in full, per the brochure notes."
+      },
+      "source": {
+        "title": "Rincian Biaya Pendidikan SMP IT Imam Syafii 2 Pekanbaru TP 2026-2027 (brosur resmi sekolah)",
+        "url": "https://smpitimsya2pku.sch.id/"
+      },
+      "checked": "2026-12-11"
+    }
+  ]
+}
