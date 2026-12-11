@@ -27,6 +27,37 @@
         "published": "2026-04-23"
       },
       "checked": "2026-11-22"
+    },
+    {
+      "level": "SD",
+      "academicYear": "2026/2027",
+      "yearAssumed": true,
+      "notes": {
+        "id": "Uang pembangunan Rp13.500.000; biaya pendaftaran tidak disebut. Tahun ajaran 2026/2027 diasumsikan dari tanggal terbit artikel (22 Mei 2026); artikel yang sama memakai tahun lama untuk sekolah lain, jadi angka bisa saja daur ulang. Konfirmasi ke sekolah.",
+        "en": "Building fee Rp13,500,000; no registration fee is stated. The year 2026/2027 is assumed from the article's publish date (22 May 2026); the same article uses an older year for another school, so figures may be recycled. Confirm with the school."
+      },
+      "entryFee": {
+        "min": 13500000
+      },
+      "tuition": {
+        "amount": 1400000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Seragam",
+            "en": "Uniforms"
+          },
+          "amount": 2100000
+        }
+      ],
+      "source": {
+        "title": "10 Rekomendasi SD Swasta di Palembang Terbaik dan Terbaru (theAsianparent Indonesia)",
+        "url": "https://id.theasianparent.com/sd-swasta-di-palembang-terbaik",
+        "published": "2026-05-22"
+      },
+      "checked": "2026-12-11"
     }
   ]
 }
