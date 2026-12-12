@@ -16,6 +16,14 @@
     {
       "level": "TK",
       "academicYear": "2027/2028",
+      "tuition": {
+        "amount": 1750000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Dana pengembangan (uang pangkal) dan dana pendidikan dibayar satu kali selama di jenjang tersebut; dana pendidikan termasuk sarana dan bahan ajar tahun pertama. SPP dibayar mulai Juli dan belum termasuk katering dan antar jemput.  PG/TK A: dana pengembangan Rp9.000.000, dana pendidikan Rp9.000.000. TK B: Rp6.000.000 dan Rp8.000.000. Biaya pendaftaran: Rp500.000 (dari luar Nurul Fikri). Rp400.000 (dari Nurul Fikri). Rp250.000 (anak pegawai). SPP tahun 1: Rp1.750.000 per bulan (PG/TK A naik menjadi Rp1.850.000 di tahun 2; PG tahun 3 Rp1.950.000). Dana tahunan Rp2.000.000 mulai tahun 2 (PG dan TK A). Potongan dana pengembangan bila daftar ulang lunas: s.d. 31 Des 2026 Rp2.000.000 (tenggat 31 Okt Rp4.000.000 dan 30 Nov Rp3.000.000 sudah lewat saat diperiksa). Potongan khusus (tidak dapat digabung): saudara kandung 5%/10%, asal Nurul Fikri/NFBS Bogor 10%, prestasi nasional 50%, hafalan Al-Qur'an 15% atau 50%. Pengembalian daftar ulang bila mundur: 80% (s.d. 30 Nov 2026), 50% (s.d. 31 Mar 2027), 0% sesudahnya.",
+        "en": "The development fund (entry fee) and education fund are paid once per school level; the education fund covers first-year facilities and learning materials. Tuition starts in July and excludes catering and transport.  Playgroup/TK A: development fund Rp9,000,000, education fund Rp9,000,000. TK B: Rp6,000,000 and Rp8,000,000. Registration: Rp500,000 (external), Rp400,000 (from Nurul Fikri), Rp250,000 (staff children). Year 1 tuition: Rp1,750,000 per month (playgroup/TK A rises to Rp1,850,000 in year 2; playgroup year 3 Rp1,950,000). Annual fee Rp2,000,000 from year 2 (playgroup and TK A). Development-fund discount if re-registration is paid in full: by 31 Dec 2026 Rp2,000,000 (the 31 Oct Rp4,000,000 and 30 Nov Rp3,000,000 deadlines had passed when checked). Special discounts (not combinable): sibling 5%/10%, from Nurul Fikri/NFBS Bogor 10%, national achievement 50%, Qur'an memorisation 15% or 50%. Re-registration refund on withdrawal: 80% (by 30 Nov 2026), 50% (by 31 Mar 2027), 0% after."
+      },
       "registrationFee": 500000,
       "entryFee": {
         "min": 6000000,
@@ -44,15 +52,11 @@
           "amount": 1700000
         }
       ],
-      "notes": {
-        "id": "Dana pengembangan (uang pangkal) dan dana pendidikan dibayar satu kali selama di jenjang tersebut; dana pendidikan termasuk sarana dan bahan ajar tahun pertama. SPP dibayar mulai Juli dan belum termasuk katering dan antar jemput; besaran SPP tidak dicantumkan di situs. PG/TK A: dana pengembangan Rp9.000.000, dana pendidikan Rp9.000.000. TK B: Rp6.000.000 dan Rp8.000.000. Biaya pendaftaran: Rp500.000 (dari luar Nurul Fikri). Rp400.000 (dari Nurul Fikri). Rp250.000 (anak pegawai).",
-        "en": "The development fund (entry fee) and education fund are paid once per school level; the education fund covers first-year facilities and learning materials. Tuition starts in July and excludes catering and transport; the tuition amount is not published on the site. Playgroup/TK A: development fund Rp9,000,000, education fund Rp9,000,000. TK B: Rp6,000,000 and Rp8,000,000. Registration: Rp500,000 (external), Rp400,000 (from Nurul Fikri), Rp250,000 (staff children)."
-      },
       "source": {
         "title": "Biaya Pendidikan TA 2027/2028 — PPDB Nurul Fikri Islamic School (situs resmi)",
         "url": "https://ppdb.nurulfikri.sch.id/biaya"
       },
-      "checked": "2026-11-22"
+      "checked": "2026-12-12"
     },
     {
       "level": "SD",
@@ -105,6 +109,14 @@
     {
       "level": "SD",
       "academicYear": "2027/2028",
+      "tuition": {
+        "amount": 2400000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Dana pengembangan (uang pangkal) dan dana pendidikan dibayar satu kali selama di jenjang tersebut; dana pendidikan termasuk sarana dan bahan ajar tahun pertama. SPP dibayar mulai Juli dan belum termasuk katering dan antar jemput.  Biaya pendaftaran: Rp650.000 (dari luar Nurul Fikri). Rp500.000 (dari Nurul Fikri). Rp325.000 (anak pegawai). SPP per bulan: tahun 1 Rp2.400.000, lalu Rp2.500.000, Rp2.600.000, Rp2.700.000, Rp2.800.000, Rp2.850.000 (tahun 2-6). Dana tahunan tahun 2-6: Rp4.500.000, Rp5.000.000, Rp5.200.000, Rp5.400.000, Rp5.600.000. Potongan dana pengembangan bila daftar ulang lunas: s.d. 31 Des 2026 Rp1.500.000 (tenggat 31 Okt Rp4.000.000 dan 30 Nov Rp2.000.000 sudah lewat saat diperiksa). Potongan khusus (tidak dapat digabung): saudara kandung 5%/10%, asal Nurul Fikri/NFBS Bogor 10%, prestasi nasional 50%, hafalan Al-Qur'an 15% atau 50%. Pengembalian daftar ulang bila mundur: 80% (s.d. 30 Nov 2026), 50% (s.d. 31 Mar 2027), 0% sesudahnya.",
+        "en": "The development fund (entry fee) and education fund are paid once per school level; the education fund covers first-year facilities and learning materials. Tuition starts in July and excludes catering and transport.  Registration: Rp650,000 (external), Rp500,000 (from Nurul Fikri), Rp325,000 (staff children). Monthly tuition: year 1 Rp2,400,000, then Rp2,500,000, Rp2,600,000, Rp2,700,000, Rp2,800,000, Rp2,850,000 (years 2-6). Annual fee years 2-6: Rp4,500,000, Rp5,000,000, Rp5,200,000, Rp5,400,000, Rp5,600,000. Development-fund discount if re-registration is paid in full: by 31 Dec 2026 Rp1,500,000 (the 31 Oct Rp4,000,000 and 30 Nov Rp2,000,000 deadlines had passed when checked). Special discounts (not combinable): sibling 5%/10%, from Nurul Fikri/NFBS Bogor 10%, national achievement 50%, Qur'an memorisation 15% or 50%. Re-registration refund on withdrawal: 80% (by 30 Nov 2026), 50% (by 31 Mar 2027), 0% after."
+      },
       "registrationFee": 650000,
       "entryFee": {
         "min": 22500000
@@ -132,19 +144,23 @@
           "amount": 2600000
         }
       ],
-      "notes": {
-        "id": "Dana pengembangan (uang pangkal) dan dana pendidikan dibayar satu kali selama di jenjang tersebut; dana pendidikan termasuk sarana dan bahan ajar tahun pertama. SPP dibayar mulai Juli dan belum termasuk katering dan antar jemput; besaran SPP tidak dicantumkan di situs. Biaya pendaftaran: Rp650.000 (dari luar Nurul Fikri). Rp500.000 (dari Nurul Fikri). Rp325.000 (anak pegawai).",
-        "en": "The development fund (entry fee) and education fund are paid once per school level; the education fund covers first-year facilities and learning materials. Tuition starts in July and excludes catering and transport; the tuition amount is not published on the site. Registration: Rp650,000 (external), Rp500,000 (from Nurul Fikri), Rp325,000 (staff children)."
-      },
       "source": {
         "title": "Biaya Pendidikan TA 2027/2028 — PPDB Nurul Fikri Islamic School (situs resmi)",
         "url": "https://ppdb.nurulfikri.sch.id/biaya"
       },
-      "checked": "2026-11-22"
+      "checked": "2026-12-12"
     },
     {
       "level": "SMP",
       "academicYear": "2027/2028",
+      "tuition": {
+        "amount": 2500000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Dana pengembangan (uang pangkal) dan dana pendidikan dibayar satu kali selama di jenjang tersebut; dana pendidikan termasuk sarana dan bahan ajar tahun pertama. SPP dibayar mulai Juli dan belum termasuk katering dan antar jemput.  Biaya pendaftaran: Rp850.000 (dari luar Nurul Fikri). Rp550.000 (dari Nurul Fikri). Rp425.000 (anak pegawai). SPP per bulan: Rp2.500.000 (tahun 1), Rp2.600.000 (tahun 2), Rp2.650.000 (tahun 3). Dana tahunan Rp5.000.000 (tahun 2) dan Rp5.500.000 (tahun 3). Potongan dana pengembangan bila daftar ulang lunas: s.d. 31 Des 2026 Rp1.500.000 (tenggat 31 Okt Rp4.000.000 dan 30 Nov Rp2.000.000 sudah lewat saat diperiksa). Potongan khusus (tidak dapat digabung): saudara kandung 5%/10%, asal Nurul Fikri/NFBS Bogor 10%, prestasi nasional 50%, hafalan Al-Qur'an 15% atau 50%. Pengembalian daftar ulang bila mundur: 80% (s.d. 30 Nov 2026), 50% (s.d. 31 Mar 2027), 0% sesudahnya.",
+        "en": "The development fund (entry fee) and education fund are paid once per school level; the education fund covers first-year facilities and learning materials. Tuition starts in July and excludes catering and transport.  Registration: Rp850,000 (external), Rp550,000 (from Nurul Fikri), Rp425,000 (staff children). Monthly tuition: Rp2,500,000 (year 1), Rp2,600,000 (year 2), Rp2,650,000 (year 3). Annual fee Rp5,000,000 (year 2) and Rp5,500,000 (year 3). Development-fund discount if re-registration is paid in full: by 31 Dec 2026 Rp1,500,000 (the 31 Oct Rp4,000,000 and 30 Nov Rp2,000,000 deadlines had passed when checked). Special discounts (not combinable): sibling 5%/10%, from Nurul Fikri/NFBS Bogor 10%, national achievement 50%, Qur'an memorisation 15% or 50%. Re-registration refund on withdrawal: 80% (by 30 Nov 2026), 50% (by 31 Mar 2027), 0% after."
+      },
       "registrationFee": 850000,
       "entryFee": {
         "min": 22500000
@@ -172,19 +188,23 @@
           "amount": 3000000
         }
       ],
-      "notes": {
-        "id": "Dana pengembangan (uang pangkal) dan dana pendidikan dibayar satu kali selama di jenjang tersebut; dana pendidikan termasuk sarana dan bahan ajar tahun pertama. SPP dibayar mulai Juli dan belum termasuk katering dan antar jemput; besaran SPP tidak dicantumkan di situs. Biaya pendaftaran: Rp850.000 (dari luar Nurul Fikri). Rp550.000 (dari Nurul Fikri). Rp425.000 (anak pegawai).",
-        "en": "The development fund (entry fee) and education fund are paid once per school level; the education fund covers first-year facilities and learning materials. Tuition starts in July and excludes catering and transport; the tuition amount is not published on the site. Registration: Rp850,000 (external), Rp550,000 (from Nurul Fikri), Rp425,000 (staff children)."
-      },
       "source": {
         "title": "Biaya Pendidikan TA 2027/2028 — PPDB Nurul Fikri Islamic School (situs resmi)",
         "url": "https://ppdb.nurulfikri.sch.id/biaya"
       },
-      "checked": "2026-11-22"
+      "checked": "2026-12-12"
     },
     {
       "level": "SMA",
       "academicYear": "2027/2028",
+      "tuition": {
+        "amount": 2500000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Dana pengembangan (uang pangkal) dan dana pendidikan dibayar satu kali selama di jenjang tersebut; dana pendidikan termasuk sarana dan bahan ajar tahun pertama. SPP dibayar mulai Juli dan belum termasuk katering dan antar jemput.  Biaya pendaftaran: Rp900.000 (dari luar Nurul Fikri). Rp550.000 (dari Nurul Fikri). Rp450.000 (anak pegawai). SPP per bulan: Rp2.500.000 (tahun 1), Rp2.600.000 (tahun 2), Rp2.650.000 (tahun 3). Dana tahunan Rp5.750.000 (tahun 2) dan Rp6.250.000 (tahun 3). Potongan dana pengembangan bila daftar ulang lunas: s.d. 31 Des 2026 Rp1.500.000 (tenggat 31 Okt Rp4.000.000 dan 30 Nov Rp2.000.000 sudah lewat saat diperiksa). Potongan khusus (tidak dapat digabung): saudara kandung 5%/10%, asal Nurul Fikri/NFBS Bogor 10%, prestasi nasional 50%, hafalan Al-Qur'an 15% atau 50%. Pengembalian daftar ulang bila mundur: 80% (s.d. 30 Nov 2026), 50% (s.d. 31 Mar 2027), 0% sesudahnya.",
+        "en": "The development fund (entry fee) and education fund are paid once per school level; the education fund covers first-year facilities and learning materials. Tuition starts in July and excludes catering and transport.  Registration: Rp900,000 (external), Rp550,000 (from Nurul Fikri), Rp450,000 (staff children). Monthly tuition: Rp2,500,000 (year 1), Rp2,600,000 (year 2), Rp2,650,000 (year 3). Annual fee Rp5,750,000 (year 2) and Rp6,250,000 (year 3). Development-fund discount if re-registration is paid in full: by 31 Dec 2026 Rp1,500,000 (the 31 Oct Rp4,000,000 and 30 Nov Rp2,000,000 deadlines had passed when checked). Special discounts (not combinable): sibling 5%/10%, from Nurul Fikri/NFBS Bogor 10%, national achievement 50%, Qur'an memorisation 15% or 50%. Re-registration refund on withdrawal: 80% (by 30 Nov 2026), 50% (by 31 Mar 2027), 0% after."
+      },
       "registrationFee": 900000,
       "entryFee": {
         "min": 22500000
@@ -212,15 +232,11 @@
           "amount": 3000000
         }
       ],
-      "notes": {
-        "id": "Dana pengembangan (uang pangkal) dan dana pendidikan dibayar satu kali selama di jenjang tersebut; dana pendidikan termasuk sarana dan bahan ajar tahun pertama. SPP dibayar mulai Juli dan belum termasuk katering dan antar jemput; besaran SPP tidak dicantumkan di situs. Biaya pendaftaran: Rp900.000 (dari luar Nurul Fikri). Rp550.000 (dari Nurul Fikri). Rp450.000 (anak pegawai).",
-        "en": "The development fund (entry fee) and education fund are paid once per school level; the education fund covers first-year facilities and learning materials. Tuition starts in July and excludes catering and transport; the tuition amount is not published on the site. Registration: Rp900,000 (external), Rp550,000 (from Nurul Fikri), Rp450,000 (staff children)."
-      },
       "source": {
         "title": "Biaya Pendidikan TA 2027/2028 — PPDB Nurul Fikri Islamic School (situs resmi)",
         "url": "https://ppdb.nurulfikri.sch.id/biaya"
       },
-      "checked": "2026-11-22"
+      "checked": "2026-12-12"
     }
   ],
   "admission": [
