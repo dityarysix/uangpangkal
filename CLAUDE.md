@@ -325,3 +325,15 @@ new schools per area, new total, problems). Push notifications go to the owner's
 **Compromised school sites (do not link, tell the school):** binailmi.sch.id and bcischool.sch.id show hidden gambling/casino spam. bcischool.sch.id is still the `website` of `budi-cendekia-islamic-school-depok`; consider replacing it with the PMB portal.
 
 **Skipped, no usable official source:** SD Teladan Yogyakarta (sekolahteladan.sch.id requires Google sign-in), SDIT Cempaka Ria, SDIT Al-Abrar, SDIT Cahaya Quran Depok (form only), Al-Haraki Depok (403), Bandung thin schools (no reachable sites; theAsianparent Bandung list is from 2022). Search Console (11 Des): 10 indexing requests made (/panduan/, 4 /en/area/*, 5 /en/school/*); next: remaining /en/area/* and /en/school/*, inspect first (the "Discovered" examples list can be stale).
+
+## 15. Handover addendum (12 Des 2026)
+
+**Merged after §14 (PRs #22-#25):** new records SMP IT Imam Syafii 2 Pekanbaru (official brochure 2026/2027), SMP Muhammadiyah 2 Pekanbaru (official Instagram post, 2025/2026), Perguruan Islam Ar Risalah Padang (official PMB brochures RA/SMP/MA 2027/2028; SD-Qu brochure not available), Sekolah Terpadu Putra 1 Jakarta (official news posts 2027/2028 + 2026/2027, KB-SMA). `budi-cendekia-islamic-school-depok` now links the PMB portal instead of the compromised bcischool.sch.id.
+
+**Local tools:** downloads and helper scripts live in `D:\UangPangkal-Arsip` (`unduhan/`, `alat/txt.py`, `alat/lk.py`, `hasil/`) — this replaces `D:\unduhan-claude` in §14. PyMuPDF is in `D:\pylibs` (`PYTHONPATH=D:/pylibs`, `import pymupdf`) for image-only PDF brochures; npm cache is `D:\npm-cache`.
+
+**Checked, nothing to add:** SIT Al Auliya Balikpapan and Nurul Fikri Depok (official data already present; Nurul Fikri's tiered registration fee and discounts are not yet in the notes). SMP Patra Dharma 2 Balikpapan post has only an expired discount, no fee amounts.
+
+**Scheduled tasks verified 12 Des:** 22 Des AdSense reminder `trig_01PQdutZXY8oLVaZF63ivj9c`, monthly data (next 29 Des), scholarship (next 28 Des, acts 31), February run — all enabled.
+
+**Search Console (12 Des):** 402 clicks, 1,076 indexed / 437 not. 10 indexing requests: the 6 newest school pages (ID) and the EN pages of Terpadu Putra 1, Ar Risalah, Imam Syafii 2, Al Furqon. /en/area/jakarta, bandung-raya, palembang-raya are already indexed. Next: EN pages of SMP Muhammadiyah 2 Pekanbaru and Sekolah Alam Indonesia Palembang, then remaining /en/school/*.
