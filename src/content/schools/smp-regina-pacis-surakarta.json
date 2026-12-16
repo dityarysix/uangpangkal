@@ -1,0 +1,113 @@
+{
+  "name": "SMP Regina Pacis Surakarta",
+  "city": "Surakarta (Solo)",
+  "district": "Laweyan",
+  "address": "Jl. Adi Sucipto No. 45, Kerten, Laweyan, Surakarta 57143",
+  "levels": [
+    "SMP"
+  ],
+  "religion": "Katolik",
+  "website": "https://smp-reginapacis-slo.sch.id/",
+  "fees": [
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "registrationFee": 110000,
+      "entryFee": {
+        "min": 7500000
+      },
+      "tuition": {
+        "amount": 650000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Uang kegiatan 1 tahun",
+            "en": "Activity fee for 1 year"
+          },
+          "amount": 2300000
+        },
+        {
+          "label": {
+            "id": "Seragam (jadi)",
+            "en": "Uniforms (ready-made)"
+          },
+          "amount": 1350000
+        }
+      ],
+      "notes": {
+        "id": "Uang pangkal = 'Dana Pendidikan' Gelombang 1 (hanya gelombang 1 yang tercantum). SPP dibayar mulai Juli/Agustus 2027. Ada beasiswa prestasi (mis. juara 1 nilai tertinggi: potongan 50% dana pendidikan). Asrama putri Ursulin dengan biaya terpisah (uang pangkal asrama Rp4.000.000, Rp1.500.000/bulan) tidak dihitung di sini.",
+        "en": "Entry fee = 'Dana Pendidikan' wave 1 (only wave 1 is listed). Tuition is payable from July/August 2027. Achievement scholarships exist (e.g. top score: 50% off the education fund). The Ursulin girls' dormitory has separate fees (dorm entry Rp4,000,000, Rp1,500,000/month) not included here."
+      },
+      "source": {
+        "title": "SPMB 2027/2028 – SMP Regina Pacis Surakarta (situs resmi)",
+        "url": "https://smp-reginapacis-slo.sch.id/ppdb-2/"
+      },
+      "checked": "2026-12-16"
+    }
+  ],
+  "admission": [
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "period": {
+        "id": "Gelombang 1: pendaftaran 1 Okt–6 Nov 2026; tes 28 Nov; pengumuman 16 Des; pembayaran 4–8 Jan 2027; ukur seragam 11–15 Jan 2027",
+        "en": "Wave 1: registration 1 Oct–6 Nov 2026; test 28 Nov; announcement 16 Dec; payment 4–8 Jan 2027; uniform fitting 11–15 Jan 2027"
+      },
+      "steps": [
+        {
+          "id": "Daftar dan kumpulkan berkas (1 Okt–6 Nov 2026)",
+          "en": "Register and submit documents (1 Oct–6 Nov 2026)"
+        },
+        {
+          "id": "Ikuti tes tertulis dan wawancara (28 Nov 2026)",
+          "en": "Take the written test and interview (28 Nov 2026)"
+        },
+        {
+          "id": "Pengumuman (16 Des 2026)",
+          "en": "Announcement (16 Dec 2026)"
+        },
+        {
+          "id": "Pembayaran (4–8 Jan 2027) dan pengukuran seragam",
+          "en": "Payment (4–8 Jan 2027) and uniform fitting"
+        }
+      ],
+      "documents": [
+        {
+          "id": "Lembar NISN",
+          "en": "NISN sheet"
+        },
+        {
+          "id": "Fotokopi halaman identitas rapor (dilegalisir)",
+          "en": "Copy of report-card identity page (legalised)"
+        },
+        {
+          "id": "Fotokopi rapor kelas 4 dan 5 (dilegalisir)",
+          "en": "Copy of grade 4 and 5 report cards (legalised)"
+        },
+        {
+          "id": "Fotokopi akta kelahiran, Kartu Keluarga, KTP orang tua",
+          "en": "Copies of birth certificate, family card, parent ID"
+        },
+        {
+          "id": "Fotokopi surat baptis (bagi yang beragama Katolik)",
+          "en": "Copy of baptism certificate (for Catholic applicants)"
+        },
+        {
+          "id": "Sertifikat lomba/prestasi SD (bila ada)",
+          "en": "Primary-school competition/achievement certificates (if any)"
+        }
+      ],
+      "test": {
+        "id": "Tes tertulis dan wawancara",
+        "en": "Written test and interview"
+      },
+      "source": {
+        "title": "SPMB 2027/2028 – SMP Regina Pacis Surakarta (situs resmi)",
+        "url": "https://smp-reginapacis-slo.sch.id/ppdb-2/"
+      },
+      "checked": "2026-12-16"
+    }
+  ]
+}

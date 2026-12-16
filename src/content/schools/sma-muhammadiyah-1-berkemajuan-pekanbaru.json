@@ -1,0 +1,51 @@
+{
+  "name": "SMA Muhammadiyah 1 Berkemajuan Pekanbaru",
+  "city": "Kota Pekanbaru",
+  "district": "Sukajadi",
+  "address": "Jl. KH. Ahmad Dahlan No. 90, Kp. Melayu, Sukajadi, Pekanbaru",
+  "levels": [
+    "SMA"
+  ],
+  "religion": "Islam",
+  "website": "https://smamsapku.sch.id/",
+  "fees": [
+    {
+      "level": "SMA",
+      "academicYear": "2027/2028",
+      "yearAssumed": true,
+      "entryFee": {
+        "min": 4000000,
+        "max": 6500000
+      },
+      "tuition": {
+        "amount": 750000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Pakaian seragam",
+            "en": "Uniforms"
+          },
+          "amount": 2500000
+        },
+        {
+          "label": {
+            "id": "Asrama putri (sesuai halaman)",
+            "en": "Girls' dormitory (as listed)"
+          },
+          "amount": 900000
+        }
+      ],
+      "notes": {
+        "id": "Tahun tidak tertulis; gelombang berjalan Nov 2026–Agu 2027 sehingga dibaca 2027/2028 (asumsi). Halaman tidak memberi label pada angka gelombang; dibaca sebagai uang masuk: Gel. I (Nov–Des 2026) Rp4.000.000, II (Jan–Mar 2027) Rp5.000.000, III (Apr–Jun 2027) Rp6.000.000, IV umum (Jul–Agu 2027) Rp6.500.000. Biaya asrama putri tidak dijelaskan periodenya.",
+        "en": "Year not printed; waves run Nov 2026–Aug 2027, so read as 2027/2028 (assumed). The page does not label the wave amounts; read as entry fee: wave I (Nov–Dec 2026) Rp4,000,000, II (Jan–Mar 2027) Rp5,000,000, III (Apr–Jun 2027) Rp6,000,000, IV general (Jul–Aug 2027) Rp6,500,000. The dormitory fee period is not stated."
+      },
+      "source": {
+        "title": "SPMB SMAMSA Berkemajuan – Biaya (situs resmi)",
+        "url": "https://smamsapku.sch.id/ppdb-i-biaya"
+      },
+      "checked": "2026-12-16"
+    }
+  ]
+}

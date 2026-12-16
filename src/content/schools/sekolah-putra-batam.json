@@ -1,0 +1,108 @@
+{
+  "name": "Sekolah Putra Batam",
+  "city": "Kota Batam",
+  "address": "Jl. R. Soeprapto, Muka Kuning Indah, Batu Aji",
+  "levels": [
+    "SD",
+    "SMP"
+  ],
+  "website": "https://www.putrabatam.sch.id/",
+  "fees": [
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "registrationFee": 250000,
+      "tuition": {
+        "amount": 650000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Biaya registrasi (cicilan 1)",
+            "en": "Registration fee (instalment 1)"
+          },
+          "amount": 1950000
+        },
+        {
+          "label": {
+            "id": "Administrasi dan pemeliharaan per tahun (cicilan 2)",
+            "en": "Administration and maintenance per year (instalment 2)"
+          },
+          "amount": 1500000
+        },
+        {
+          "label": {
+            "id": "Uang buku per tahun (cicilan 3)",
+            "en": "Books per year (instalment 3)"
+          },
+          "amount": 1800000
+        },
+        {
+          "label": {
+            "id": "Uang seragam (cicilan 4)",
+            "en": "Uniforms (instalment 4)"
+          },
+          "amount": 1300000
+        }
+      ],
+      "notes": {
+        "id": "Angka untuk gelombang ke-5 (pendaftaran 1–31 Des 2026, daftar ulang hingga 31 Jan 2027). Tuition = Biaya Operasional Pendidikan (BOP) per bulan. Pembayaran wajib lewat BPR/VA BCA/VA BNI, tidak menerima tunai. Gelombang sebelumnya memiliki jadwal cicilan lebih awal.",
+        "en": "Figures are for wave 5 (registration 1–31 Dec 2026, re-registration until 31 Jan 2027). Tuition = monthly Biaya Operasional Pendidikan (BOP). Payment only via BPR/BCA VA/BNI VA, no cash. Earlier waves have earlier instalment dates."
+      },
+      "source": {
+        "title": "Penerimaan Siswa SD Putra Batam 2027/2028 (situs resmi)",
+        "url": "https://www.putrabatam.sch.id/info_sd"
+      },
+      "checked": "2026-12-16"
+    },
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "registrationFee": 250000,
+      "tuition": {
+        "amount": 660000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Biaya registrasi (cicilan 1)",
+            "en": "Registration fee (instalment 1)"
+          },
+          "amount": 2050000
+        },
+        {
+          "label": {
+            "id": "Administrasi dan pemeliharaan per tahun (cicilan 2)",
+            "en": "Administration and maintenance per year (instalment 2)"
+          },
+          "amount": 1500000
+        },
+        {
+          "label": {
+            "id": "Uang buku per tahun (cicilan 3)",
+            "en": "Books per year (instalment 3)"
+          },
+          "amount": 2100000
+        },
+        {
+          "label": {
+            "id": "Uang seragam (cicilan 4)",
+            "en": "Uniforms (instalment 4)"
+          },
+          "amount": 1300000
+        }
+      ],
+      "notes": {
+        "id": "Angka untuk gelombang ke-5 (pendaftaran 1–31 Des 2026, daftar ulang hingga 31 Jan 2027). Tuition = Biaya Operasional Pendidikan (BOP) per bulan. Pembayaran wajib lewat BPR/VA BCA/VA BNI, tidak menerima tunai. Gelombang sebelumnya memiliki jadwal cicilan lebih awal.",
+        "en": "Figures are for wave 5 (registration 1–31 Dec 2026, re-registration until 31 Jan 2027). Tuition = monthly Biaya Operasional Pendidikan (BOP). Payment only via BPR/BCA VA/BNI VA, no cash. Earlier waves have earlier instalment dates."
+      },
+      "source": {
+        "title": "Penerimaan Siswa SMP Putra Batam 2027/2028 (situs resmi)",
+        "url": "https://www.putrabatam.sch.id/info_smp"
+      },
+      "checked": "2026-12-16"
+    }
+  ]
+}

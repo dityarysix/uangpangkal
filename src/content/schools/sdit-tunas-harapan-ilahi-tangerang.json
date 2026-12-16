@@ -61,6 +61,135 @@
         "published": "2022-07-07"
       },
       "checked": "2026-11-22"
+    },
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "registrationFee": 500000,
+      "entryFee": {
+        "min": 18330000
+      },
+      "tuition": {
+        "amount": 1525000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Komite sekolah per bulan",
+            "en": "School committee per month"
+          },
+          "amount": 25000
+        },
+        {
+          "label": {
+            "id": "Kegiatan siswa per bulan",
+            "en": "Student activities per month"
+          },
+          "amount": 190000
+        },
+        {
+          "label": {
+            "id": "Buku paket per tahun",
+            "en": "Textbooks per year"
+          },
+          "amount": 1500000
+        },
+        {
+          "label": {
+            "id": "Perlengkapan siswa (seragam, rapor, foto)",
+            "en": "Student kit (uniform, report, photo)"
+          },
+          "amount": 2330000
+        },
+        {
+          "label": {
+            "id": "Tabungan Amal Shalih (dikembalikan saat lulus)",
+            "en": "Amal Shalih savings (refunded at graduation)"
+          },
+          "amount": 1000000
+        }
+      ],
+      "notes": {
+        "id": "Uang pangkal = Dana Pengembangan Pendidikan (DPP). Situs menyebut total biaya pendidikan awal Rp24.900.000 (termasuk SPP, komite, kegiatan Juli 2027 dan tabungan); Beasiswa Alumni TKIT Rp2.000.000 (menjadi Rp22.900.000). Buku paket menyesuaikan di Juli 2027. Ditetapkan SK Yayasan 14 Sep 2026.",
+        "en": "Entry fee = Dana Pengembangan Pendidikan (DPP). The site states a first total of Rp24,900,000 (incl. July 2027 tuition, committee, activities and savings); TKIT alumni scholarship Rp2,000,000 (total Rp22,900,000). Textbook cost adjusted in July 2027. Set by foundation decree of 14 Sep 2026."
+      },
+      "source": {
+        "title": "SPMB 2027 – SDIT Tunas Harapan Ilahi (situs resmi)",
+        "url": "https://sdit.thi.or.id/spmb/"
+      },
+      "checked": "2026-12-16"
+    }
+  ],
+  "admission": [
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "steps": [
+        {
+          "id": "Pasang aplikasi MyTHI (Android/iPhone)",
+          "en": "Install the MyTHI app (Android/iPhone)"
+        },
+        {
+          "id": "Buat akun dengan nomor WhatsApp dan email aktif",
+          "en": "Create an account with an active WhatsApp number and email"
+        },
+        {
+          "id": "Isi formulir pendaftaran dan pilih unit SDIT THI",
+          "en": "Fill in the registration form and choose the SDIT THI unit"
+        },
+        {
+          "id": "Bayar formulir",
+          "en": "Pay the registration form"
+        },
+        {
+          "id": "Lengkapi biodata calon murid dan orang tua beserta berkas",
+          "en": "Complete the student and parent data and upload documents"
+        },
+        {
+          "id": "Terima link Pra Wawancara dan Surat Kesepakatan Kerja Sama dari panitia",
+          "en": "Receive the pre-interview link and cooperation agreement letter from the committee"
+        },
+        {
+          "id": "Terima tiket dan jadwal wawancara, lalu hadir sesuai jadwal",
+          "en": "Receive the interview ticket and schedule, then attend"
+        },
+        {
+          "id": "Pengumuman penerimaan di aplikasi MyTHI",
+          "en": "Admission announcement in the MyTHI app"
+        }
+      ],
+      "documents": [
+        {
+          "id": "Kartu Keluarga",
+          "en": "Family card (Kartu Keluarga)"
+        },
+        {
+          "id": "Akta kelahiran calon murid",
+          "en": "Child's birth certificate"
+        },
+        {
+          "id": "Pas foto terbaru",
+          "en": "Recent photo"
+        },
+        {
+          "id": "Rapor TK (bila ada)",
+          "en": "Kindergarten report (if any)"
+        }
+      ],
+      "test": {
+        "id": "Pra wawancara dan wawancara",
+        "en": "Pre-interview and interview"
+      },
+      "notes": {
+        "id": "Semua pendaftaran lewat aplikasi MyTHI. Halaman tidak mencantumkan tanggal jadwal.",
+        "en": "All registration is through the MyTHI app. The page gives no dated schedule."
+      },
+      "source": {
+        "title": "SPMB 2027 – SDIT Tunas Harapan Ilahi (situs resmi)",
+        "url": "https://sdit.thi.or.id/spmb/"
+      },
+      "checked": "2026-12-16"
     }
   ]
 }

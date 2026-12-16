@@ -1,0 +1,85 @@
+{
+  "name": "Alexandria Islamic School Bekasi",
+  "city": "Kota Bekasi",
+  "district": "Bekasi Timur",
+  "address": "Jl. Pengasinan Raya No. 50, Rawa Lumbu, Bekasi Timur",
+  "levels": [
+    "SD",
+    "SMP",
+    "SMA"
+  ],
+  "curriculum": [
+    "Cambridge",
+    "Nasional"
+  ],
+  "religion": "Islam",
+  "website": "https://alexandriaschool.sch.id/",
+  "fees": [
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "registrationFee": 550000,
+      "entryFee": {
+        "min": 20000000,
+        "max": 40000000
+      },
+      "tuition": {
+        "amount": 3000000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Uang gedung normal Rp40.000.000; promo gelombang I Rp20.000.000 'berlaku sampai 31 Juli 2026 atau sesuai kuota' (sudah lewat; tidak jelas apakah masih berlaku). Biaya pendaftaran termasuk psikotes Rp550.000 di halaman PPDB (FAQ beranda menyebut Rp500.000). SD Fullday SPP Rp3.000.000/bulan, SMP/SMA Boarding Rp7.000.000/bulan. Situs menyebut rincian terbaru lewat WhatsApp.",
+        "en": "Normal building fee Rp40,000,000; wave I promo Rp20,000,000 'valid until 31 July 2026 or while quota lasts' (already past; unclear if still applied). Registration incl. psychological test Rp550,000 on the PPDB page (home FAQ says Rp500,000). SD Fullday tuition Rp3,000,000/month, SMP/SMA Boarding Rp7,000,000/month. The site says to ask for the latest breakdown via WhatsApp."
+      },
+      "source": {
+        "title": "PPDB 2027/2028 – Alexandria Islamic School (situs resmi)",
+        "url": "https://alexandriaschool.sch.id/ppdb"
+      },
+      "checked": "2026-12-16"
+    },
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "registrationFee": 550000,
+      "entryFee": {
+        "min": 20000000,
+        "max": 40000000
+      },
+      "tuition": {
+        "amount": 7000000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Uang gedung normal Rp40.000.000; promo gelombang I Rp20.000.000 'berlaku sampai 31 Juli 2026 atau sesuai kuota' (sudah lewat; tidak jelas apakah masih berlaku). Biaya pendaftaran termasuk psikotes Rp550.000 di halaman PPDB (FAQ beranda menyebut Rp500.000). SD Fullday SPP Rp3.000.000/bulan, SMP/SMA Boarding Rp7.000.000/bulan. Situs menyebut rincian terbaru lewat WhatsApp.",
+        "en": "Normal building fee Rp40,000,000; wave I promo Rp20,000,000 'valid until 31 July 2026 or while quota lasts' (already past; unclear if still applied). Registration incl. psychological test Rp550,000 on the PPDB page (home FAQ says Rp500,000). SD Fullday tuition Rp3,000,000/month, SMP/SMA Boarding Rp7,000,000/month. The site says to ask for the latest breakdown via WhatsApp."
+      },
+      "source": {
+        "title": "PPDB 2027/2028 – Alexandria Islamic School (situs resmi)",
+        "url": "https://alexandriaschool.sch.id/ppdb"
+      },
+      "checked": "2026-12-16"
+    },
+    {
+      "level": "SMA",
+      "academicYear": "2027/2028",
+      "registrationFee": 550000,
+      "entryFee": {
+        "min": 20000000,
+        "max": 40000000
+      },
+      "tuition": {
+        "amount": 7000000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Uang gedung normal Rp40.000.000; promo gelombang I Rp20.000.000 'berlaku sampai 31 Juli 2026 atau sesuai kuota' (sudah lewat; tidak jelas apakah masih berlaku). Biaya pendaftaran termasuk psikotes Rp550.000 di halaman PPDB (FAQ beranda menyebut Rp500.000). SD Fullday SPP Rp3.000.000/bulan, SMP/SMA Boarding Rp7.000.000/bulan. Situs menyebut rincian terbaru lewat WhatsApp.",
+        "en": "Normal building fee Rp40,000,000; wave I promo Rp20,000,000 'valid until 31 July 2026 or while quota lasts' (already past; unclear if still applied). Registration incl. psychological test Rp550,000 on the PPDB page (home FAQ says Rp500,000). SD Fullday tuition Rp3,000,000/month, SMP/SMA Boarding Rp7,000,000/month. The site says to ask for the latest breakdown via WhatsApp."
+      },
+      "source": {
+        "title": "PPDB 2027/2028 – Alexandria Islamic School (situs resmi)",
+        "url": "https://alexandriaschool.sch.id/ppdb"
+      },
+      "checked": "2026-12-16"
+    }
+  ]
+}

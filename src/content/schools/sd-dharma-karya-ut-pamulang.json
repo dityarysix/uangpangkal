@@ -1,0 +1,128 @@
+{
+  "name": "SD Dharma Karya UT",
+  "city": "Tangerang Selatan",
+  "district": "Pamulang",
+  "address": "Jl. Talas II No. 30, Pondok Cabe Ilir, Pamulang",
+  "levels": [
+    "SD"
+  ],
+  "website": "https://sddkut.sch.id/",
+  "fees": [
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "registrationFee": 300000,
+      "entryFee": {
+        "min": 13400000
+      },
+      "tuition": {
+        "amount": 900000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Seragam",
+            "en": "Uniforms"
+          },
+          "amount": 1675000
+        },
+        {
+          "label": {
+            "id": "Buku paket kelas 1",
+            "en": "Grade 1 textbooks"
+          },
+          "amount": 1500000
+        },
+        {
+          "label": {
+            "id": "Uang kegiatan kelas 1",
+            "en": "Grade 1 activity fee"
+          },
+          "amount": 2475000
+        },
+        {
+          "label": {
+            "id": "Uang komite kelas 1",
+            "en": "Grade 1 committee fee"
+          },
+          "amount": 150000
+        },
+        {
+          "label": {
+            "id": "Perlengkapan KBM",
+            "en": "Learning supplies"
+          },
+          "amount": 300000
+        },
+        {
+          "label": {
+            "id": "Tes IQ",
+            "en": "IQ test"
+          },
+          "amount": 250000
+        }
+      ],
+      "notes": {
+        "id": "'Perkiraan biaya daftar ulang' Rp20.650.000 (jumlah di situs, termasuk SPP Juli 2027). Biaya registrasi SPMB Rp300.000. Konfirmasi perubahan lewat WhatsApp admin.",
+        "en": "'Estimated re-registration cost' Rp20,650,000 (total on the site, incl. July 2027 tuition). SPMB registration fee Rp300,000. Confirm changes via the admin's WhatsApp."
+      },
+      "source": {
+        "title": "SPMB 2027/2028 – SD Dharma Karya UT (situs resmi)",
+        "url": "https://sddkut.sch.id/spmb/"
+      },
+      "checked": "2026-12-16"
+    }
+  ],
+  "admission": [
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "period": {
+        "id": "Pendaftaran 17 Sep–17 Des 2026; observasi 19 Des; pengumuman 4 Jan 2027; daftar ulang 4 Jan–6 Mar; mulai tahun ajaran 12 Jul 2027",
+        "en": "Registration 17 Sep–17 Dec 2026; observation 19 Dec; announcement 4 Jan 2027; re-registration 4 Jan–6 Mar; school year starts 12 Jul 2027"
+      },
+      "steps": [
+        {
+          "id": "Bayar biaya registrasi Rp300.000 ke rekening resmi dan simpan bukti transfer",
+          "en": "Pay the Rp300,000 registration fee to the official account and keep the proof"
+        },
+        {
+          "id": "Isi formulir online dan unggah bukti bayar",
+          "en": "Fill in the online form and upload the proof of payment"
+        },
+        {
+          "id": "Observasi kesiapan belajar (19 Des 2026)",
+          "en": "Learning-readiness observation (19 Dec 2026)"
+        },
+        {
+          "id": "Pengumuman hasil (4 Jan 2027) dan daftar ulang (4 Jan–6 Mar)",
+          "en": "Result announcement (4 Jan 2027) and re-registration (4 Jan–6 Mar)"
+        },
+        {
+          "id": "Pengukuran seragam 8–29 Mei; sosialisasi program 3 Jul; pembagian buku 3–10 Jul 2027",
+          "en": "Uniform fitting 8–29 May; programme briefing 3 Jul; book distribution 3–10 Jul 2027"
+        }
+      ],
+      "documents": [
+        {
+          "id": "Data calon siswa dan pas foto",
+          "en": "Applicant data and photo"
+        },
+        {
+          "id": "Bukti pembayaran registrasi",
+          "en": "Proof of registration payment"
+        }
+      ],
+      "test": {
+        "id": "Observasi kesiapan belajar",
+        "en": "Learning-readiness observation"
+      },
+      "source": {
+        "title": "SPMB 2027/2028 – SD Dharma Karya UT (situs resmi)",
+        "url": "https://sddkut.sch.id/spmb/"
+      },
+      "checked": "2026-12-16"
+    }
+  ]
+}
