@@ -1,0 +1,70 @@
+{
+  "name": "Lycée Français de Bali",
+  "city": "Badung",
+  "district": "Kerobokan",
+  "address": "Jalan Umalas Kauh No. 76, Kerobokan, Bali 80361",
+  "levels": [
+    "TK",
+    "SD",
+    "SMP",
+    "SMA"
+  ],
+  "curriculum": [
+    "Internasional"
+  ],
+  "religion": "Umum",
+  "website": "https://lfbali.com/",
+  "fees": [
+    {
+      "level": "SD",
+      "academicYear": "2025/2026",
+      "entryFee": {
+        "min": 15700000,
+        "max": 15700000
+      },
+      "notes": {
+        "id": "Biaya pendaftaran pertama (first registration fee, sekali bayar) menurut tingkat kelas: MS–CM2 Rp15,7 juta; 6e–3e Rp12,5 juta; 2e–Terminale Rp8,4 juta; tidak berlaku untuk TPS/PS. Uang sekolah tahunan ada di dokumen tetapi tidak dimasukkan karena pemetaan kelasnya tidak terbaca jelas. Dokumen berlaku TA 2025-2026.",
+        "en": "One-off first registration fee by grade: MS–CM2 Rp15.7m; 6e–3e Rp12.5m; 2e–Terminale Rp8.4m; not applicable to TPS/PS. Annual tuition tables exist in the document but are not entered because the grade mapping could not be read reliably. Document covers 2025-2026."
+      },
+      "source": {
+        "title": "Financial regulations 2025 - 2026 (Lycée Français de Bali, dokumen resmi)",
+        "url": "https://lfbali.com/Financial-regulations-2025-26.pdf"
+      },
+      "checked": "2026-12-16"
+    },
+    {
+      "level": "SMP",
+      "academicYear": "2025/2026",
+      "entryFee": {
+        "min": 12500000,
+        "max": 12500000
+      },
+      "notes": {
+        "id": "Biaya pendaftaran pertama (first registration fee, sekali bayar) menurut tingkat kelas: MS–CM2 Rp15,7 juta; 6e–3e Rp12,5 juta; 2e–Terminale Rp8,4 juta; tidak berlaku untuk TPS/PS. Uang sekolah tahunan ada di dokumen tetapi tidak dimasukkan karena pemetaan kelasnya tidak terbaca jelas. Dokumen berlaku TA 2025-2026.",
+        "en": "One-off first registration fee by grade: MS–CM2 Rp15.7m; 6e–3e Rp12.5m; 2e–Terminale Rp8.4m; not applicable to TPS/PS. Annual tuition tables exist in the document but are not entered because the grade mapping could not be read reliably. Document covers 2025-2026."
+      },
+      "source": {
+        "title": "Financial regulations 2025 - 2026 (Lycée Français de Bali, dokumen resmi)",
+        "url": "https://lfbali.com/Financial-regulations-2025-26.pdf"
+      },
+      "checked": "2026-12-16"
+    },
+    {
+      "level": "SMA",
+      "academicYear": "2025/2026",
+      "entryFee": {
+        "min": 8400000,
+        "max": 8400000
+      },
+      "notes": {
+        "id": "Biaya pendaftaran pertama (first registration fee, sekali bayar) menurut tingkat kelas: MS–CM2 Rp15,7 juta; 6e–3e Rp12,5 juta; 2e–Terminale Rp8,4 juta; tidak berlaku untuk TPS/PS. Uang sekolah tahunan ada di dokumen tetapi tidak dimasukkan karena pemetaan kelasnya tidak terbaca jelas. Dokumen berlaku TA 2025-2026.",
+        "en": "One-off first registration fee by grade: MS–CM2 Rp15.7m; 6e–3e Rp12.5m; 2e–Terminale Rp8.4m; not applicable to TPS/PS. Annual tuition tables exist in the document but are not entered because the grade mapping could not be read reliably. Document covers 2025-2026."
+      },
+      "source": {
+        "title": "Financial regulations 2025 - 2026 (Lycée Français de Bali, dokumen resmi)",
+        "url": "https://lfbali.com/Financial-regulations-2025-26.pdf"
+      },
+      "checked": "2026-12-16"
+    }
+  ]
+}

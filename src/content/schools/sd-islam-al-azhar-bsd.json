@@ -6,6 +6,7 @@
     "SD"
   ],
   "religion": "Islam",
+  "website": "https://www.alazhar-bsd.sch.id/",
   "fees": [
     {
       "level": "SD",
@@ -37,6 +38,87 @@
         "published": "2022-07-07"
       },
       "checked": "2026-11-22"
+    },
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "registrationFee": 400000,
+      "notes": {
+        "id": "Hanya uang pendaftaran yang tercantum di portal. Uang masuk, uang kegiatan siswa dan SPP Juli 2027 disebut pada daftar ulang tetapi tanpa nominal.",
+        "en": "Only the registration fee is printed on the portal. Entry fee, student activity fee and July 2027 tuition are mentioned at re-registration but without amounts."
+      },
+      "source": {
+        "title": "SPMB Al-Azhar BSD – Persyaratan SD, Prosedur, Jadwal 2027-2028 (portal resmi)",
+        "url": "https://spmb.alazhar-bsd.sch.id/beranda/persyaratan_sd"
+      },
+      "checked": "2026-12-16"
+    }
+  ],
+  "admission": [
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "period": {
+        "id": "Pendaftaran 26 Sep – 23 Okt 2026; tes 24 Okt; pengumuman 26 Okt; daftar ulang 26–31 Okt 2026",
+        "en": "Registration 26 Sep – 23 Oct 2026; test 24 Oct; announcement 26 Oct; re-registration 26–31 Oct 2026"
+      },
+      "steps": [
+        {
+          "id": "Lihat informasi di spmb.alazhar-bsd.sch.id dan buat akun SPMB",
+          "en": "Read the information at spmb.alazhar-bsd.sch.id and create an SPMB account"
+        },
+        {
+          "id": "Bayar uang pendaftaran lewat teller bank Muamalat atau transfer; akun aktif otomatis",
+          "en": "Pay the registration fee at a Bank Muamalat teller or by transfer; the account activates automatically"
+        },
+        {
+          "id": "Isi formulir dan unggah dokumen",
+          "en": "Fill in the form and upload documents"
+        },
+        {
+          "id": "Panitia memverifikasi berkas",
+          "en": "The committee verifies the documents"
+        },
+        {
+          "id": "Ikuti tes seleksi sesuai jadwal",
+          "en": "Take the selection test as scheduled"
+        },
+        {
+          "id": "Lihat hasil tes di menu Hasil Tes",
+          "en": "See the result in the Test Results menu"
+        },
+        {
+          "id": "Daftar ulang: surat pernyataan pembayaran dan unggah bukti transfer (uang masuk, uang kegiatan, SPP Juli 2027, paling lambat 7 hari kerja setelah pengumuman)",
+          "en": "Re-registration: payment statement and proof of transfer (entry fee, activity fee, July 2027 tuition, within 7 working days of the announcement)"
+        }
+      ],
+      "documents": [
+        {
+          "id": "Akta Kelahiran",
+          "en": "Birth certificate"
+        },
+        {
+          "id": "Kartu Keluarga",
+          "en": "Family card (Kartu Keluarga)"
+        },
+        {
+          "id": "Pas foto",
+          "en": "Photo"
+        }
+      ],
+      "test": {
+        "id": "Tes seleksi/penelusuran 24 Oktober 2026",
+        "en": "Selection test 24 October 2026"
+      },
+      "notes": {
+        "id": "Syarat: lulusan atau masih di TK B; usia minimal 5,10 tahun pada Juli 2027; mengikuti kegiatan penyesuaian lingkungan. Uang pendaftaran Rp400.000. Jadwal ini berlaku bersama untuk SD, SMP dan SMA.",
+        "en": "Requirements: kindergarten B graduate or current student; minimum age 5.10 years in July 2027; attend the orientation activity. Registration fee Rp400,000. The same schedule row covers SD, SMP and SMA."
+      },
+      "source": {
+        "title": "SPMB Al-Azhar BSD – Persyaratan SD, Prosedur, Jadwal 2027-2028 (portal resmi)",
+        "url": "https://spmb.alazhar-bsd.sch.id/beranda/persyaratan_sd"
+      },
+      "checked": "2026-12-16"
     }
   ]
 }
