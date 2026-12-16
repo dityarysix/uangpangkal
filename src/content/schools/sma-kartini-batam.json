@@ -1,0 +1,53 @@
+{
+  "name": "SMA Kartini Batam",
+  "city": "Kota Batam",
+  "levels": [
+    "SMA"
+  ],
+  "website": "https://smakartinibatam.sch.id/",
+  "phone": "0778-453731",
+  "fees": [
+    {
+      "level": "SMA",
+      "academicYear": "2027/2028",
+      "registrationFee": 200000,
+      "entryFee": {
+        "min": 6500000,
+        "max": 7500000
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Seragam",
+            "en": "Uniforms"
+          },
+          "amount": 1375000
+        },
+        {
+          "label": {
+            "id": "Iuran pendidikan (buku, SPP, komite, OSIS)",
+            "en": "Education dues (books, tuition, committee, student council)"
+          },
+          "amount": 970000
+        },
+        {
+          "label": {
+            "id": "Buku",
+            "en": "Books"
+          },
+          "amount": 1155000
+        }
+      ],
+      "notes": {
+        "id": "Uang pangkal = Sumbangan Uang Pendidikan (SUPP): gelombang 1 (Nov 2026–Feb 2027) Rp6.500.000, gelombang 2 (Mar–Mei 2027) Rp7.000.000, gelombang 3 (Jun–Jul 2027) Rp7.500.000. Total perkiraan per gelombang Rp10.200.000 / 10.700.000 / 11.200.000. Iuran pendidikan Rp970.000 mencakup buku, SPP, komite dan OSIS (periode tidak dinyatakan). Belum termasuk buku Cambridge/Mandarin. Alamat tidak dicantumkan di halaman; Batam dari nama dan kode telepon 0778.",
+        "en": "Entry fee = Sumbangan Uang Pendidikan (SUPP): wave 1 (Nov 2026–Feb 2027) Rp6,500,000, wave 2 (Mar–May 2027) Rp7,000,000, wave 3 (Jun–Jul 2027) Rp7,500,000. Estimated totals per wave Rp10,200,000 / 10,700,000 / 11,200,000. Education dues Rp970,000 cover books, tuition, committee and student council (period not stated). Excludes Cambridge/Mandarin books. The page prints no address; Batam is taken from the school name and the 0778 phone code."
+      },
+      "source": {
+        "title": "Pengumuman Pembukaan SPMB SMA Kartini Batam TP 2027/2028 (situs resmi)",
+        "url": "https://smakartinibatam.sch.id/read/1037/pengumuman-pembukaan-spmb-sma-kartini-batam-tahun-pelajaran-20272028",
+        "published": "2026-11-18"
+      },
+      "checked": "2026-12-16"
+    }
+  ]
+}

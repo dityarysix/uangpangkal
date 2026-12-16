@@ -80,3 +80,105 @@ for lvl, lo, hi in (("SD", 15700000, 15700000), ("SMP", 12500000, 12500000), ("S
            entryFee={"min": lo, "max": hi},
            notes=L("Biaya pendaftaran pertama (first registration fee, sekali bayar) menurut tingkat kelas: MS–CM2 Rp15,7 juta; 6e–3e Rp12,5 juta; 2e–Terminale Rp8,4 juta; tidak berlaku untuk TPS/PS. Uang sekolah tahunan ada di dokumen tetapi tidak dimasukkan karena pemetaan kelasnya tidak terbaca jelas. Dokumen berlaku TA 2025-2026.",
                    "One-off first registration fee by grade: MS–CM2 Rp15.7m; 6e–3e Rp12.5m; 2e–Terminale Rp8.4m; not applicable to TPS/PS. Annual tuition tables exist in the document but are not entered because the grade mapping could not be read reliably. Document covers 2025-2026."))
+
+# ---------------------------------------------------------------
+# Part 2 (same run). Further official pages read 2026-12-16:
+# 4. SMP Regina Pacis Surakarta - https://smp-reginapacis-slo.sch.id/ppdb-2/ ("Tahun Pelajaran 2027/2028"; no publish date).
+#    The page also lists boarding (Asrama Putri Ursulin) figures separately; only noted, not mixed in.
+# 5. SMA Muhammadiyah 1 Berkemajuan Pekanbaru - https://smamsapku.sch.id/ppdb-i-biaya (no year printed; waves run
+#    Nov 2026-Aug 2027, so 2027/2028 is assumed). The page does not label the wave amounts; read as entry fee.
+# 6. SD Dharma Karya UT, Pamulang - https://sddkut.sch.id/spmb/ ("SPMB 2027/2028"; no publish date).
+# 7. Alexandria Islamic School Bekasi - https://alexandriaschool.sch.id/ppdb ("PPDB 2027/2028"; no publish date; promo ended 31 Jul 2026).
+# 8. SMA Kartini Batam - announcement dated 18/11/2026, https://smakartinibatam.sch.id/read/1037/pengumuman-pembukaan-spmb-sma-kartini-batam-tahun-pelajaran-20272028
+#    (year printed 2027/2028; address not printed - Batam from school name and 0778 phone code).
+# 9. Sekolah Putra Batam (SD, SMP) - https://www.putrabatam.sch.id/info_sd and /info_smp ("tahun ajaran 2027/2028", wave 5; no publish date).
+# ---------------------------------------------------------------
+ID, EN = 0, 1
+
+# 4
+S = {"title": "SPMB 2027/2028 – SMP Regina Pacis Surakarta (situs resmi)", "url": "https://smp-reginapacis-slo.sch.id/ppdb-2/"}
+upsert("smp-regina-pacis-surakarta", name="SMP Regina Pacis Surakarta", city="Surakarta (Solo)", level="SMP", year="2027/2028",
+       source=S, checked=CHK, district="Laweyan", address="Jl. Adi Sucipto No. 45, Kerten, Laweyan, Surakarta 57143",
+       religion="Katolik", website="https://smp-reginapacis-slo.sch.id/",
+       registrationFee=110000, entryFee={"min": 7500000}, tuition={"amount": 650000, "period": "month"},
+       otherFees=[fee("Uang kegiatan 1 tahun", "Activity fee for 1 year", 2300000), fee("Seragam (jadi)", "Uniforms (ready-made)", 1350000)],
+       notes=L("Uang pangkal = 'Dana Pendidikan' Gelombang 1 (hanya gelombang 1 yang tercantum). SPP dibayar mulai Juli/Agustus 2027. Ada beasiswa prestasi (mis. juara 1 nilai tertinggi: potongan 50% dana pendidikan). Asrama putri Ursulin dengan biaya terpisah (uang pangkal asrama Rp4.000.000, Rp1.500.000/bulan) tidak dihitung di sini.",
+               "Entry fee = 'Dana Pendidikan' wave 1 (only wave 1 is listed). Tuition is payable from July/August 2027. Achievement scholarships exist (e.g. top score: 50% off the education fund). The Ursulin girls' dormitory has separate fees (dorm entry Rp4,000,000, Rp1,500,000/month) not included here."))
+add_admission("smp-regina-pacis-surakarta", {"level": "SMP", "academicYear": "2027/2028",
+    "period": L("Gelombang 1: pendaftaran 1 Okt–6 Nov 2026; tes 28 Nov; pengumuman 16 Des; pembayaran 4–8 Jan 2027; ukur seragam 11–15 Jan 2027",
+                "Wave 1: registration 1 Oct–6 Nov 2026; test 28 Nov; announcement 16 Dec; payment 4–8 Jan 2027; uniform fitting 11–15 Jan 2027"),
+    "steps": [L("Daftar dan kumpulkan berkas (1 Okt–6 Nov 2026)", "Register and submit documents (1 Oct–6 Nov 2026)"),
+              L("Ikuti tes tertulis dan wawancara (28 Nov 2026)", "Take the written test and interview (28 Nov 2026)"),
+              L("Pengumuman (16 Des 2026)", "Announcement (16 Dec 2026)"),
+              L("Pembayaran (4–8 Jan 2027) dan pengukuran seragam", "Payment (4–8 Jan 2027) and uniform fitting")],
+    "documents": [L("Lembar NISN", "NISN sheet"), L("Fotokopi halaman identitas rapor (dilegalisir)", "Copy of report-card identity page (legalised)"),
+                  L("Fotokopi rapor kelas 4 dan 5 (dilegalisir)", "Copy of grade 4 and 5 report cards (legalised)"),
+                  L("Fotokopi akta kelahiran, Kartu Keluarga, KTP orang tua", "Copies of birth certificate, family card, parent ID"),
+                  L("Fotokopi surat baptis (bagi yang beragama Katolik)", "Copy of baptism certificate (for Catholic applicants)"),
+                  L("Sertifikat lomba/prestasi SD (bila ada)", "Primary-school competition/achievement certificates (if any)")],
+    "test": L("Tes tertulis dan wawancara", "Written test and interview"), "source": S, "checked": CHK})
+
+# 5
+S = {"title": "SPMB SMAMSA Berkemajuan – Biaya (situs resmi)", "url": "https://smamsapku.sch.id/ppdb-i-biaya"}
+upsert("sma-muhammadiyah-1-berkemajuan-pekanbaru", name="SMA Muhammadiyah 1 Berkemajuan Pekanbaru", city="Kota Pekanbaru", level="SMA",
+       year="2027/2028", yearAssumed=True, source=S, checked=CHK, district="Sukajadi",
+       address="Jl. KH. Ahmad Dahlan No. 90, Kp. Melayu, Sukajadi, Pekanbaru", religion="Islam", website="https://smamsapku.sch.id/",
+       entryFee={"min": 4000000, "max": 6500000}, tuition={"amount": 750000, "period": "month"},
+       otherFees=[fee("Pakaian seragam", "Uniforms", 2500000), fee("Asrama putri (sesuai halaman)", "Girls' dormitory (as listed)", 900000)],
+       notes=L("Tahun tidak tertulis; gelombang berjalan Nov 2026–Agu 2027 sehingga dibaca 2027/2028 (asumsi). Halaman tidak memberi label pada angka gelombang; dibaca sebagai uang masuk: Gel. I (Nov–Des 2026) Rp4.000.000, II (Jan–Mar 2027) Rp5.000.000, III (Apr–Jun 2027) Rp6.000.000, IV umum (Jul–Agu 2027) Rp6.500.000. Biaya asrama putri tidak dijelaskan periodenya.",
+               "Year not printed; waves run Nov 2026–Aug 2027, so read as 2027/2028 (assumed). The page does not label the wave amounts; read as entry fee: wave I (Nov–Dec 2026) Rp4,000,000, II (Jan–Mar 2027) Rp5,000,000, III (Apr–Jun 2027) Rp6,000,000, IV general (Jul–Aug 2027) Rp6,500,000. The dormitory fee period is not stated."))
+
+# 6
+S = {"title": "SPMB 2027/2028 – SD Dharma Karya UT (situs resmi)", "url": "https://sddkut.sch.id/spmb/"}
+upsert("sd-dharma-karya-ut-pamulang", name="SD Dharma Karya UT", city="Tangerang Selatan", level="SD", year="2027/2028",
+       source=S, checked=CHK, district="Pamulang", address="Jl. Talas II No. 30, Pondok Cabe Ilir, Pamulang", website="https://sddkut.sch.id/",
+       registrationFee=300000, entryFee={"min": 13400000}, tuition={"amount": 900000, "period": "month"},
+       otherFees=[fee("Seragam", "Uniforms", 1675000), fee("Buku paket kelas 1", "Grade 1 textbooks", 1500000),
+                  fee("Uang kegiatan kelas 1", "Grade 1 activity fee", 2475000), fee("Uang komite kelas 1", "Grade 1 committee fee", 150000),
+                  fee("Perlengkapan KBM", "Learning supplies", 300000), fee("Tes IQ", "IQ test", 250000)],
+       notes=L("'Perkiraan biaya daftar ulang' Rp20.650.000 (jumlah di situs, termasuk SPP Juli 2027). Biaya registrasi SPMB Rp300.000. Konfirmasi perubahan lewat WhatsApp admin.",
+               "'Estimated re-registration cost' Rp20,650,000 (total on the site, incl. July 2027 tuition). SPMB registration fee Rp300,000. Confirm changes via the admin's WhatsApp."))
+add_admission("sd-dharma-karya-ut-pamulang", {"level": "SD", "academicYear": "2027/2028",
+    "period": L("Pendaftaran 17 Sep–17 Des 2026; observasi 19 Des; pengumuman 4 Jan 2027; daftar ulang 4 Jan–6 Mar; mulai tahun ajaran 12 Jul 2027",
+                "Registration 17 Sep–17 Dec 2026; observation 19 Dec; announcement 4 Jan 2027; re-registration 4 Jan–6 Mar; school year starts 12 Jul 2027"),
+    "steps": [L("Bayar biaya registrasi Rp300.000 ke rekening resmi dan simpan bukti transfer", "Pay the Rp300,000 registration fee to the official account and keep the proof"),
+              L("Isi formulir online dan unggah bukti bayar", "Fill in the online form and upload the proof of payment"),
+              L("Observasi kesiapan belajar (19 Des 2026)", "Learning-readiness observation (19 Dec 2026)"),
+              L("Pengumuman hasil (4 Jan 2027) dan daftar ulang (4 Jan–6 Mar)", "Result announcement (4 Jan 2027) and re-registration (4 Jan–6 Mar)"),
+              L("Pengukuran seragam 8–29 Mei; sosialisasi program 3 Jul; pembagian buku 3–10 Jul 2027", "Uniform fitting 8–29 May; programme briefing 3 Jul; book distribution 3–10 Jul 2027")],
+    "documents": [L("Data calon siswa dan pas foto", "Applicant data and photo"), L("Bukti pembayaran registrasi", "Proof of registration payment")],
+    "test": L("Observasi kesiapan belajar", "Learning-readiness observation"), "source": S, "checked": CHK})
+
+# 7
+S = {"title": "PPDB 2027/2028 – Alexandria Islamic School (situs resmi)", "url": "https://alexandriaschool.sch.id/ppdb"}
+note7 = L("Uang gedung normal Rp40.000.000; promo gelombang I Rp20.000.000 'berlaku sampai 31 Juli 2026 atau sesuai kuota' (sudah lewat; tidak jelas apakah masih berlaku). Biaya pendaftaran termasuk psikotes Rp550.000 di halaman PPDB (FAQ beranda menyebut Rp500.000). SD Fullday SPP Rp3.000.000/bulan, SMP/SMA Boarding Rp7.000.000/bulan. Situs menyebut rincian terbaru lewat WhatsApp.",
+          "Normal building fee Rp40,000,000; wave I promo Rp20,000,000 'valid until 31 July 2026 or while quota lasts' (already past; unclear if still applied). Registration incl. psychological test Rp550,000 on the PPDB page (home FAQ says Rp500,000). SD Fullday tuition Rp3,000,000/month, SMP/SMA Boarding Rp7,000,000/month. The site says to ask for the latest breakdown via WhatsApp.")
+for lvl, spp in (("SD", 3000000), ("SMP", 7000000), ("SMA", 7000000)):
+    upsert("alexandria-islamic-school-bekasi", name="Alexandria Islamic School Bekasi", city="Kota Bekasi", level=lvl, year="2027/2028",
+           source=S, checked=CHK, district="Bekasi Timur", address="Jl. Pengasinan Raya No. 50, Rawa Lumbu, Bekasi Timur",
+           website="https://alexandriaschool.sch.id/", religion="Islam", curriculum=["Nasional", "Cambridge"],
+           registrationFee=550000, entryFee={"min": 20000000, "max": 40000000}, tuition={"amount": spp, "period": "month"}, notes=note7)
+
+# 8
+S = {"title": "Pengumuman Pembukaan SPMB SMA Kartini Batam TP 2027/2028 (situs resmi)", "url": "https://smakartinibatam.sch.id/read/1037/pengumuman-pembukaan-spmb-sma-kartini-batam-tahun-pelajaran-20272028",
+     "published": "2026-11-18"}
+upsert("sma-kartini-batam", name="SMA Kartini Batam", city="Kota Batam", level="SMA", year="2027/2028", source=S, checked=CHK,
+       website="https://smakartinibatam.sch.id/", phone="0778-453731",
+       registrationFee=200000, entryFee={"min": 6500000, "max": 7500000},
+       otherFees=[fee("Seragam", "Uniforms", 1375000), fee("Iuran pendidikan (buku, SPP, komite, OSIS)", "Education dues (books, tuition, committee, student council)", 970000),
+                  fee("Buku", "Books", 1155000)],
+       notes=L("Uang pangkal = Sumbangan Uang Pendidikan (SUPP): gelombang 1 (Nov 2026–Feb 2027) Rp6.500.000, gelombang 2 (Mar–Mei 2027) Rp7.000.000, gelombang 3 (Jun–Jul 2027) Rp7.500.000. Total perkiraan per gelombang Rp10.200.000 / 10.700.000 / 11.200.000. Iuran pendidikan Rp970.000 mencakup buku, SPP, komite dan OSIS (periode tidak dinyatakan). Belum termasuk buku Cambridge/Mandarin. Alamat tidak dicantumkan di halaman; Batam dari nama dan kode telepon 0778.",
+               "Entry fee = Sumbangan Uang Pendidikan (SUPP): wave 1 (Nov 2026–Feb 2027) Rp6,500,000, wave 2 (Mar–May 2027) Rp7,000,000, wave 3 (Jun–Jul 2027) Rp7,500,000. Estimated totals per wave Rp10,200,000 / 10,700,000 / 11,200,000. Education dues Rp970,000 cover books, tuition, committee and student council (period not stated). Excludes Cambridge/Mandarin books. The page prints no address; Batam is taken from the school name and the 0778 phone code."))
+
+# 9
+for lvl, path, reg, ang, buku, bop in (("SD", "info_sd", 1950000, 1800000, 1800000, 650000), ("SMP", "info_smp", 2050000, 2100000, 2100000, 660000)):
+    S = {"title": f"Penerimaan Siswa {lvl} Putra Batam 2027/2028 (situs resmi)", "url": f"https://www.putrabatam.sch.id/{path}"}
+    upsert("sekolah-putra-batam", name="Sekolah Putra Batam", city="Kota Batam", level=lvl, year="2027/2028", source=S, checked=CHK,
+           address="Jl. R. Soeprapto, Muka Kuning Indah, Batu Aji", website="https://www.putrabatam.sch.id/",
+           registrationFee=250000, tuition={"amount": bop, "period": "month"},
+           otherFees=[fee("Biaya registrasi (cicilan 1)", "Registration fee (instalment 1)", reg),
+                      fee("Administrasi dan pemeliharaan per tahun (cicilan 2)", "Administration and maintenance per year (instalment 2)", 1500000),
+                      fee("Uang buku per tahun (cicilan 3)", "Books per year (instalment 3)", buku),
+                      fee("Uang seragam (cicilan 4)", "Uniforms (instalment 4)", 1300000)],
+           notes=L("Angka untuk gelombang ke-5 (pendaftaran 1–31 Des 2026, daftar ulang hingga 31 Jan 2027). Tuition = Biaya Operasional Pendidikan (BOP) per bulan. Pembayaran wajib lewat BPR/VA BCA/VA BNI, tidak menerima tunai. Gelombang sebelumnya memiliki jadwal cicilan lebih awal.",
+                   "Figures are for wave 5 (registration 1–31 Dec 2026, re-registration until 31 Jan 2027). Tuition = monthly Biaya Operasional Pendidikan (BOP). Payment only via BPR/BCA VA/BNI VA, no cash. Earlier waves have earlier instalment dates."))
