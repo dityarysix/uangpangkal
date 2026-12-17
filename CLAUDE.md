@@ -337,3 +337,17 @@ new schools per area, new total, problems). Push notifications go to the owner's
 **Scheduled tasks verified 12 Des:** 22 Des AdSense reminder `trig_01PQdutZXY8oLVaZF63ivj9c`, monthly data (next 29 Des), scholarship (next 28 Des, acts 31), February run — all enabled.
 
 **Search Console (12 Des):** 402 clicks, 1,076 indexed / 437 not. 10 indexing requests: the 6 newest school pages (ID) and the EN pages of Terpadu Putra 1, Ar Risalah, Imam Syafii 2, Al Furqon. /en/area/jakarta, bandung-raya, palembang-raya are already indexed. Next: EN pages of SMP Muhammadiyah 2 Pekanbaru and Sekolah Alam Indonesia Palembang, then remaining /en/school/*.
+
+## 16. Handover addendum (17 Des 2026)
+
+**Merged after §15:** PR #27 (Nurul Fikri Depok: SPP TK 1.75M, SD 2.4M, SMP/SMA 2.5M, annual fees, discounts, refund terms, 2027/2028) and PR #28 (cloud test run of the monthly update, 16 Des: `scripts/seed_monthly_2026_12.py`; 646 schools; new: SMA Kartini Batam, Sekolah Putra Batam, Lycée Français de Bali, SMP Regina Pacis Surakarta, SMA Muhammadiyah 1 Berkemajuan Pekanbaru, SD Dharma Karya UT Pamulang, Alexandria Islamic School Bekasi; updated: SDIT Tunas Harapan Ilahi Tangerang, SD Islam Al-Azhar BSD). Figures were re-checked against the official pages on 16 Des.
+
+**Monthly data run:** the test run on 16 Des finished in 12 minutes with only 9 schools (target 30 refreshed + 20 new): it used generic searches instead of working through thin schools. On 16 Des the routine `trig_017Nj6RdJbte8yigGrQMPiPS` was rewritten: a fixed checklist of 23 thin schools that have a website (each needs a recorded result), then at least 30 more thin schools, then up to 20 new schools; the script name now carries the date (`seed_monthly_YYYY_MM_DD.py`). Untested. After the 29 Des run, check the PR, spot-check figures against the sources, and replace the checklist with new thin schools. Thin schools: 337 of 646 (16 Des).
+
+**Owner away 23-31 Des (PC off):** the cloud routines run without the PC (29 Des data; scholarship fires 28-31 and acts on 31). Nothing needing Chrome (Search Console, AdSense, indexing requests) can run then.
+
+**Search Console / AdSense (17 Des):** Pages report (data of 14 Des) 1.12k indexed / 412 not; 3-month performance 513 clicks, 28.4k impressions, position 11.1. AdSense: uangpangkal.com still "Needs attention - Low-value content" (updated 2 Dec), ads.txt column "Not found" although /ads.txt is live and correct. Request review NOT clicked; assess with Opus around 22 Des (reminder `trig_01PQdutZXY8oLVaZF63ivj9c`).
+
+**Indexing requests (about 10 per rolling 24 h; check `date -u` before starting, quota errors otherwise):** 13 Des 1; 14 Des 10; 15 Des 10; 16 Des 10 (EN pages of sd-bias-yogyakarta-ii, sd-budi-mulia-dua-pandeansari, sd-budi-mulia-jakarta, sd-bunda-hati-kudus-jakarta, sd-darul-hikam-bandung, sd-emiisc-jakarta, sd-gandhi-ancol, sd-harapan-1-medan, sd-islam-al-azhar-2-pasar-minggu, sd-anak-saleh-malang); 17 Des 10 (ID pages of the 8 new/updated schools from PR #28 plus EN sma-kartini-batam and smp-regina-pacis-surakarta; sdit-tunas-harapan-ilahi-tangerang was already indexed). Next: EN pages of sekolah-putra-batam, sma-muhammadiyah-1-berkemajuan-pekanbaru, sd-dharma-karya-ut-pamulang, alexandria-islamic-school-bekasi, lycee-francais-de-bali, then remaining /en/school/*.
+
+**Local tools:** `D:\UangPangkal-Arsip` (downloads in `unduhan/`, 16 Des source checks in `unduhan/cek-16des`). Note `python -I` ignores PYTHONUTF8: use `python -I -X utf8` for research helpers on Windows.
