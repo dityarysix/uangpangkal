@@ -209,3 +209,189 @@ add_admission("global-prestasi-school-bandung", {"level": "SD", "academicYear": 
     "test": L("Observasi kesiapan sekolah.", "Readiness observation."),
     "notes": noyear("Biaya tidak dipublikasikan.", "Fees are not published."),
     "source": {"title": "Elementary School – Global Prestasi School (situs resmi)", "url": "https://globalprestasi.sch.id/elementary-school/"}, "checked": CHK})
+
+# --- Second batch (thin schools found after the checklist)
+# Sources: https://cahayaquran.sch.id (and /ppdb/register), https://adventmenteng.sch.id/spmb-2027-2028/ (poster image,
+# published 2026-10-01), https://www.providentia.sch.id/index.php/pendaftaran/ (no academic year stated) and
+# https://spmb.surauminang.sch.id (SMPIT requirements; address as printed there).
+CQ = {"title": "PPDB 2027/2028 SD Cahaya Qur'an (situs resmi)", "url": "https://cahayaquran.sch.id"}
+add_admission("sdit-cahaya-quran-depok", {"level": "SD", "academicYear": "2027/2028",
+    "period": L("Dibuka mulai 1 Agustus 2026; gelombang berjalan 10 Agustus–10 November 2026.",
+                "Open from 1 August 2026; the listed wave ran 10 August–10 November 2026."),
+    "steps": steps(("Isi data calon siswa di situs sekolah.", "Enter the child's data on the school website."),
+                   ("Unggah bukti pembayaran pendaftaran.", "Upload the proof of payment."),
+                   ("Cek status pendaftaran dengan kode PSB.", "Check the application status with the PSB code.")),
+    "documents": [], "notes": L("Besaran biaya tidak dipublikasikan di situs.", "Fee amounts are not published on the site."),
+    "source": CQ, "checked": CHK})
+
+AD = {"title": "SPMB 2027/2028 – Perguruan Advent Menteng (situs resmi)", "url": "https://adventmenteng.sch.id/spmb-2027-2028/", "published": "2026-10-01"}
+add_admission("perguruan-advent-menteng", {"level": "SMP", "academicYear": "2027/2028",
+    "period": L("Pendaftaran mulai Agustus 2026.", "Registration from August 2026."),
+    "steps": steps(("Daftar lewat tautan formulir daring yang ada di halaman SPMB.", "Register through the online form linked on the SPMB page.")),
+    "documents": [], "notes": L("Berlaku untuk murid baru dan pindahan TK–SMP. Biaya tidak dicantumkan.", "Applies to new and transfer students, TK–SMP. Fees are not listed."),
+    "source": AD, "checked": CHK})
+
+PV = {"title": "Pendaftaran – Sekolah Providentia (situs resmi)", "url": "https://www.providentia.sch.id/index.php/pendaftaran/"}
+add_admission("sekolah-providentia-jakarta", {"level": "SD", "academicYear": "2026/2027",
+    "steps": steps(("Beli formulir pendaftaran.", "Buy the registration form."), ("Kembalikan formulir beserta persyaratan.", "Return it with the requirements."),
+                   ("Pengamatan dan wawancara.", "Observation and interview."), ("Lakukan pembayaran.", "Pay."),
+                   ("Beli seragam dan buku.", "Buy uniforms and books.")),
+    "documents": steps(("Fotokopi akta lahir", "Copy of birth certificate"), ("Fotokopi kartu keluarga", "Copy of family card"),
+                       ("Fotokopi KTP orang tua", "Copy of parents' ID cards"), ("Fotokopi surat permandian (khusus Katolik)", "Copy of baptism certificate (Catholic applicants)"),
+                       ("Surat pindah dan surat mutasi (khusus pindahan)", "Transfer letters (transfer students)")),
+    "test": L("Pengamatan dan wawancara.", "Observation and interview."), "notes": noyear(), "source": PV, "checked": CHK})
+
+add_admission("smpit-surau-minang-padang", {"level": "SMP", "academicYear": "2027/2028",
+    "period": L("Pembukaan 11 November 2026. Gelombang 1: Nov 2026–Jan 2027; gelombang 2: Feb–Apr 2027; gelombang 3: Mei–Juli 2027.",
+                "Opens 11 November 2026. Wave 1: Nov 2026–Jan 2027; wave 2: Feb–Apr 2027; wave 3: May–July 2027."),
+    "steps": [],
+    "documents": steps(("Ijazah SD/MI (bisa menyusul)", "SD/MI certificate (may follow)"), ("Fotokopi akta lahir", "Copy of birth certificate"),
+                       ("Fotokopi kartu keluarga", "Copy of family card"), ("Pasfoto 3x4 (4 lembar)", "Four 3x4 photos")),
+    "source": PAD, "checked": CHK})
+ensure_school("smpit-surau-minang-padang", name="SMPIT Surau Minang Padang", city="Kota Padang", levels=["SMP"],
+              address="Komplek Yayasan Pendidikan Surau Minang, Kampung Lalang (belakang Kantor Pos Kuranji), Kel. Pasar Ambacang, Kec. Kuranji, Kota Padang",
+              website="https://spmb.surauminang.sch.id")
+
+# --- Third batch: new schools and two updates, all 2027/2028, from the schools' own sites
+# - SDIA Al-Azhar 32 Padang: https://pmb.sdia32padang.sch.id/
+# - SDIT Salsabila Bekasi: https://spmb.salsabila.sch.id/assets/uploads/sd/setting/1788532904827.pdf
+# - Semen Padang Schools: https://semenpadangschools.id/pendaftaran-spmb-semen-padang-schools-tahun-2027-2028-telah-dibuka/
+#   (published 2026-10-07) and the TK, SD and SMK brochure images on https://spmb.semenpadangschools.id/testimonials/
+# - SD Islam Sultan Agung 3 Semarang: https://sd03.sula.sch.id/informasi-spmb/
+# - Al Bashirah Makassar: https://al-bashirah.sch.id/spmb
+# - SMP Muhammadiyah 9 Surabaya: https://smpmuhammadiyah9.sch.id/wp-content/uploads/2026/08/BROSUR-SMPM9-2027-2028.pdf
+# - SDIT Istiqomah Lembang: https://sditistiqomahlembang.sch.id/page/informasi-spmb-tahun-ajaran-20272028
+# - Sekolah Bunyan Indonesia: https://pmb.bunyan.co.id/assets/panduan-spmb.pdf (district from the Kemendikdasmen school list)
+# - SMP IT Cordova Samarinda: https://smpitcordova.org/spmb/
+Y = "2027/2028"
+
+
+def add(slug, name, city, level, source, **kw):
+    upsert(slug, name=name, city=city, level=level, year=Y, source=source, checked=CHK, **kw)
+
+
+M = "month"
+P32 = {"title": "PMB SDIA 32 Padang TP 2027/2028 (situs resmi)", "url": "https://pmb.sdia32padang.sch.id/"}
+add("sd-islam-al-azhar-32-padang", "SD Islam Al-Azhar 32 Padang", "Kota Padang", "SD", P32, website="https://pmb.sdia32padang.sch.id/",
+    registrationFee=350000, entryFee={"min": 16500000, "max": 17500000}, tuition={"amount": 1250000, "period": M},
+    otherFees=[fee("Jam'iyyah/komite (per tahun)", "Association/committee (per year)", 250000), fee("Uang mahar TPQ", "TPQ entry fee", 300000)],
+    notes=L("Uang mahar Rp16,5 juta (dari TK Al-Azhar) atau Rp17,5 juta (TK lain). SPP reguler Rp1,25 juta; bilingual/tahfizh/digital Rp1,375 juta. Buku dan seragam menyusul. Pendaftaran sudah ditutup saat dicek.",
+            "Entry (\"mahar\") fee Rp16.5M (from an Al-Azhar kindergarten) or Rp17.5M (others). Regular tuition Rp1.25M; bilingual/tahfizh/digital Rp1.375M. Books and uniforms to be announced. Registration was closed when checked."))
+
+SAL = {"title": "Rincian Biaya SDIT Salsabila 2027/2028 (situs resmi, PDF)", "url": "https://spmb.salsabila.sch.id/assets/uploads/sd/setting/1788532904827.pdf"}
+add("salsabila-islamic-school-bekasi", "Salsabila Islamic School Bekasi", "Kota Bekasi", "SD", SAL,
+    registrationFee=800000, entryFee={"min": 18000000}, tuition={"amount": 1300000, "period": M},
+    otherFees=[fee("Administrasi pendidikan (1 tahun)", "Education administration (1 year)", 7200000), fee("Komite (1 tahun)", "Committee (1 year)", 250000),
+               fee("Infaq pendidikan", "Education infaq", 500000)],
+    notes=L("Total awal Rp27,25 juta termasuk SPP Juli 2027. Diskon bersyarat (mis. Rp4 juta untuk pendaftar eksternal yang melunasi s.d. 31 Desember 2026). Snack/katering wajib Rp30.000 per hari belajar.",
+            "Initial total Rp27.25M including July 2027 tuition. Conditional discounts (e.g. Rp4M for external applicants paying in full by 31 December 2026). Compulsory snack/catering Rp30,000 per school day."))
+
+SP = {"title": "Pendaftaran SPMB Semen Padang Schools 2027/2028 (situs resmi)", "url": "https://semenpadangschools.id/pendaftaran-spmb-semen-padang-schools-tahun-2027-2028-telah-dibuka/", "published": "2026-10-07"}
+SPB = {"title": "Brosur SPMB 2027/2028 Semen Padang Schools (situs SPMB resmi)", "url": "https://spmb.semenpadangschools.id/testimonials/"}
+SPA = dict(address="Komplek Social Center PT Semen Padang, Indarung, Padang", website="https://spmb.semenpadangschools.id/")
+NAME_SP, SPS = "Semen Padang Schools", "semen-padang-schools"
+add(SPS, NAME_SP, "Kota Padang", "TK", SPB, **SPA, registrationFee=150000, entryFee={"min": 1500000}, tuition={"amount": 420000, "period": M},
+    notes=L("Uang partisipasi Tahap I Rp1,5 juta. Belum termasuk perlengkapan.", "Participation fee, stage I: Rp1.5M. Supplies not included."))
+add(SPS, NAME_SP, "Kota Padang", "SD", SPB, registrationFee=150000, entryFee={"min": 4000000}, tuition={"amount": 450000, "period": M},
+    notes=L("Uang partisipasi Tahap 1 (12 Agustus–31 Desember 2026) Rp4 juta; tahap berikutnya tidak tercantum di brosur SD.",
+            "Participation fee for stage 1 (12 August–31 December 2026): Rp4M; later stages are not on the SD brochure."))
+add(SPS, NAME_SP, "Kota Padang", "SMP", SP, registrationFee=150000, tuition={"amount": 430000, "period": M},
+    notes=L("Uang partisipasi tidak dicantumkan.", "The participation (entry) fee is not listed."))
+add(SPS, NAME_SP, "Kota Padang", "SMA", SP, registrationFee=150000, tuition={"amount": 500000, "period": M},
+    notes=L("Uang partisipasi tidak dicantumkan.", "The participation (entry) fee is not listed."))
+add(SPS, NAME_SP, "Kota Padang", "SMK", SPB, registrationFee=150000, entryFee={"min": 2400000, "max": 4500000}, tuition={"amount": 450000, "period": M},
+    notes=L("Uang investasi pendidikan menurut tahap: Rp2,4 juta (s.d. 31 Des 2026), Rp3,1 juta (Jan–Apr 2027), Rp4,1 juta (Mei–Jun 2027), Rp4,5 juta (mulai Juli 2027). Belum termasuk perlengkapan.",
+            "Education investment fee by stage: Rp2.4M (to 31 Dec 2026), Rp3.1M (Jan–Apr 2027), Rp4.1M (May–Jun 2027), Rp4.5M (from July 2027). Supplies not included."))
+
+SA3 = {"title": "Informasi SPMB SD Islam Sultan Agung 3 2027/2028 (situs resmi)", "url": "https://sd03.sula.sch.id/informasi-spmb/"}
+add("sd-islam-sultan-agung-3-semarang", "SD Islam Sultan Agung 3 Semarang", "Kota Semarang", "SD", SA3, district="Tembalang",
+    address="Jl. Perum Bumi Wanamukti Blok N 2.15, Sambiroto, Tembalang, Kota Semarang", website="https://sd03.sula.sch.id/", religion="Islam",
+    registrationFee=100000, entryFee={"min": 12000000, "max": 16000000}, tuition={"amount": 900000, "period": M},
+    otherFees=[fee("Paket seragam", "Uniform package", 1800000)],
+    notes=L("DPI menurut gelombang: Rp12 juta (April–Agustus 2026), Rp14 juta (September–Desember 2026), Rp16 juta (Januari–Juli 2027).",
+            "Development fee (DPI) by wave: Rp12M (April–August 2026), Rp14M (September–December 2026), Rp16M (January–July 2027)."))
+
+AB = {"title": "SPMB Al Bashirah 2027/2028 (situs resmi)", "url": "https://al-bashirah.sch.id/spmb"}
+NAME_AB, ABS = "Madrasah & SMAS IT Al-Bashirah Makassar", "al-bashirah-makassar"
+ABA = dict(address="Jl. Inspeksi PAM Manggala, Kota Makassar", website="https://al-bashirah.sch.id/", religion="Islam")
+add(ABS, NAME_AB, "Kota Makassar", "SD", AB, **ABA, registrationFee=175000, entryFee={"min": 5970000}, tuition={"amount": 370000, "period": M},
+    otherFees=[fee("Buku paket", "Textbooks", 788000), fee("Map rapor", "Report folder", 125000)],
+    notes=L("MIS. Infaq bulanan Rp370.000; seragam gratis; diskon hingga Rp2 juta untuk gelombang I (1 Des 2026–28 Feb 2027).",
+            "MIS (Islamic primary). Monthly infaq Rp370,000; free uniforms; up to Rp2M off in wave I (1 Dec 2026–28 Feb 2027)."))
+add(ABS, NAME_AB, "Kota Makassar", "SMP", AB, entryFee={"min": 5000000}, tuition={"amount": 350000, "period": M},
+    otherFees=[fee("Seragam 4 set (putra)", "Uniforms, 4 sets (boys)", 780000), fee("Seragam 4 set (putri)", "Uniforms, 4 sets (girls)", 1200000),
+               fee("Buku umum & agama", "General and religious books", 1550000), fee("Penunjang pelajaran", "Learning support", 155000),
+               fee("Komite (1 tahun)", "Committee (1 year)", 120000), fee("Rapor MTs", "Report book", 125000)],
+    notes=L("MTs. Diskon hingga Rp2 juta untuk gelombang I.", "MTs (Islamic junior secondary). Up to Rp2M off in wave I."))
+add(ABS, NAME_AB, "Kota Makassar", "SMA", AB, registrationFee=150000, entryFee={"min": 4000000}, tuition={"amount": 300000, "period": M},
+    otherFees=[fee("Buku", "Books", 1000000), fee("Seragam putra", "Uniforms (boys)", 800000), fee("Seragam putri", "Uniforms (girls)", 1270000),
+               fee("Map rapor", "Report folder", 100000), fee("Dana Pos (1 tahun)", "Pos fund (1 year)", 120000), fee("Kartu siswa", "Student card", 30000)],
+    notes=L("SMAS IT. Uang pangkal = sarana prasarana; potongan hingga Rp2 juta untuk gelombang I.",
+            "SMAS IT. Entry fee = facilities fee; up to Rp2M off in wave I."))
+ensure_school(ABS, name=NAME_AB, city="Kota Makassar", levels=["TK", "SD", "SMP", "SMA"])
+
+M9 = {"title": "Brosur SPMB SMP Muhammadiyah 9 Surabaya 2027/2028 (situs resmi, PDF)", "url": "https://smpmuhammadiyah9.sch.id/wp-content/uploads/2026/08/BROSUR-SMPM9-2027-2028.pdf"}
+add("smp-muhammadiyah-9-surabaya", "SMP Muhammadiyah 9 Surabaya", "Surabaya", "SMP", M9, address="Jl. Jojoran I No. 50, Surabaya",
+    website="https://smpmuhammadiyah9.sch.id/", religion="Islam", registrationFee=400000, entryFee={"min": 8000000},
+    tuition={"amount": 495000, "period": M},
+    otherFees=[fee("Kegiatan (setahun)", "Activities (one year)", 3600000), fee("Seragam putra", "Uniforms (boys)", 2550000), fee("Seragam putri", "Uniforms (girls)", 2700000)],
+    notes=L("Uang pangkal = uang gedung Rp5 juta + pengembangan sarpras Rp3 juta. Diskon untuk keduanya: 75% jalur inden (Agustus–Oktober 2026), 50% jalur prestasi, mitra warga Muhammadiyah dan zonasi.",
+            "Entry fee = building fee Rp5M + facilities development Rp3M. Discounts on both: 75% early reservation (August–October 2026), 50% achievement, Muhammadiyah-partner and zoning tracks."))
+add_admission("smp-muhammadiyah-9-surabaya", {"level": "SMP", "academicYear": Y,
+    "period": L("Inden Agustus–Oktober 2026; jalur prestasi/mitra/zonasi Januari–April 2027; reguler Mei–Juli 2027.",
+                "Early reservation August–October 2026; achievement/partner/zoning January–April 2027; regular May–July 2027."),
+    "steps": steps(("Daftar di sekolah atau online lewat situs.", "Register at the school or online."), ("Ikuti tes wawancara, akademik dan non-akademik.", "Take the interview, academic and non-academic tests."),
+                   ("Lihat pengumuman lalu daftar ulang.", "Check the results, then re-register.")),
+    "documents": steps(("Akta kelahiran", "Birth certificate"), ("Kartu keluarga", "Family card"), ("NISN", "National student number (NISN)"), ("SKL (jalur reguler)", "Graduation letter (regular track)")),
+    "test": L("Wawancara, tes akademik dan non-akademik.", "Interview, academic and non-academic tests."), "source": M9, "checked": CHK})
+
+IQ = {"title": "Informasi SPMB SDIT Istiqomah Lembang 2027/2028 (situs resmi)", "url": "https://sditistiqomahlembang.sch.id/page/informasi-spmb-tahun-ajaran-20272028"}
+add("sdit-istiqomah-lembang", "SDIT Istiqomah Lembang", "Kabupaten Bandung Barat", "SD", IQ, district="Lembang",
+    address="Jl. Kayu Ambon No. 36, Lembang, Kabupaten Bandung Barat", website="https://sditistiqomahlembang.sch.id/", religion="Islam",
+    registrationFee=450000, entryFee={"min": 12350000, "max": 12455000}, tuition={"amount": 450000, "period": M},
+    notes=L("Biaya masuk Rp12,35 juta (putra) / Rp12,455 juta (putri), sudah termasuk SPP Juli 2027.",
+            "Entry package Rp12.35M (boys) / Rp12.455M (girls), including July 2027 tuition."))
+add_admission("sdit-istiqomah-lembang", {"level": "SD", "academicYear": Y,
+    "period": L("Pendaftaran 1 Januari–28 Februari 2027; observasi 6 Maret; hasil 13 Maret; daftar ulang 15–31 Maret 2027.",
+                "Registration 1 January–28 February 2027; observation 6 March; results 13 March; re-registration 15–31 March 2027."),
+    "steps": steps(("Isi formulir dan bayar biaya pendaftaran dan observasi Rp450.000.", "Fill in the form and pay the Rp450,000 registration and observation fee."),
+                   ("Ikuti observasi kematangan.", "Attend the readiness observation."),
+                   ("Daftar ulang: minimal 50% dalam 10 hari setelah diterima.", "Re-register: at least 50% within 10 days of acceptance.")),
+    "documents": steps(("Usia minimal 6 tahun pada Juli 2027", "At least 6 years old in July 2027")),
+    "test": L("Observasi kematangan.", "Readiness observation."), "source": IQ, "checked": CHK})
+
+BY = {"title": "Panduan SPMB Sekolah Bunyan Indonesia 2027/2028 (situs resmi, PDF)", "url": "https://pmb.bunyan.co.id/assets/panduan-spmb.pdf"}
+NAME_BY, BYS = "Sekolah Bunyan Indonesia Telajung Bekasi", "sekolah-bunyan-indonesia-telajung-bekasi"
+add(BYS, NAME_BY, "Kabupaten Bekasi", "TK", BY, district="Cikarang Barat", address="Telajung, Cikarang Barat, Kabupaten Bekasi",
+    website="https://pmb.bunyan.co.id/", religion="Islam", registrationFee=300000, entryFee={"min": 2500000}, tuition={"amount": 275000, "period": M},
+    otherFees=[fee("Seragam", "Uniforms", 650000), fee("Program 1 tahun (TK A; TK B Rp2,3 juta)", "One-year programme (TK A; TK B Rp2.3M)", 2050000),
+               fee("Kesehatan", "Health", 125000), fee("Media/buku pelajaran", "Media and books", 700000), fee("Pemeliharaan inventaris", "Inventory maintenance", 50000)],
+    notes=L("Total TK A Rp6,65 juta, TK B Rp6,9 juta. Sumber menulis SPP 'Rp275.00' (dibaca Rp275.000).",
+            "Total TK A Rp6.65M, TK B Rp6.9M. The source prints tuition as 'Rp275.00' (read as Rp275,000)."))
+add(BYS, NAME_BY, "Kabupaten Bekasi", "SD", BY, registrationFee=500000, entryFee={"min": 6000000}, tuition={"amount": 500000, "period": M},
+    otherFees=[fee("Seragam", "Uniforms", 1000000), fee("Program 1 tahun", "One-year programme", 1700000), fee("Kesehatan", "Health", 130000),
+               fee("Media/buku pelajaran", "Media and books", 850000), fee("Pemeliharaan inventaris", "Inventory maintenance", 100000)],
+    notes=L("SDIT Bunyan Indonesia Telajung. Total dana awal tahun Rp10,78 juta termasuk SPP Juli. Ada potongan uang pangkal menurut jalur.",
+            "SDIT Bunyan Indonesia Telajung. First-year initial total Rp10.78M including July tuition. Entry-fee discounts apply for some tracks."))
+for lv, program, total_id, total_en in (("SMP", 3100000, "Rp17,825 juta (ikhwan) / Rp18,025 juta (akhwat)", "Rp17.825M (boys) / Rp18.025M (girls)"),
+                                        ("SMA", 3300000, "Rp18,025 juta (ikhwan) / Rp18,225 juta (akhwat)", "Rp18.025M (boys) / Rp18.225M (girls)")):
+    add(BYS, NAME_BY, "Kabupaten Bekasi", lv, BY, registrationFee=500000, entryFee={"min": 7000000}, tuition={"amount": 1500000, "period": M},
+        otherFees=[fee("Keasramaan (dibayar di awal)", "Boarding (paid on entry)", 3000000), fee("Program 1 tahun", "One-year programme", program),
+                   fee("Seragam putra", "Uniforms (boys)", 1650000), fee("Seragam putri", "Uniforms (girls)", 1850000),
+                   fee("Kesehatan", "Health", 225000), fee("Media/buku pelajaran", "Media and books", 850000)],
+        notes=L(f"Unit berasrama (IT). Total awal {total_id} termasuk SPP Juli. Sumber menulis uang pangkal akhwat 'Rp7.000.0000' (dibaca Rp7 juta).",
+                f"Boarding unit. Initial total {total_en} including July tuition. The source prints the girls' entry fee as 'Rp7.000.0000' (read as Rp7M)."))
+
+CD = {"title": "SPMB 2027/2028 SMP IT Cordova Samarinda (situs SPMB resmi)", "url": "https://smpitcordova.org/spmb/"}
+add("smp-it-cordova-samarinda", "SMP IT Cordova Samarinda", "Kota Samarinda", "SMP", CD, district="Samarinda Ulu",
+    address="Komplek Perum Kehutanan, Jl. Drs. H. Anang Hasyim RT 20, Air Hitam, Samarinda Ulu, Samarinda", website="https://cordovasmr.sch.id/",
+    religion="Islam", registrationFee=200000,
+    notes=L("Hanya biaya pendaftaran yang diumumkan; uang pangkal dan SPP tidak dicantumkan.", "Only the registration fee is published; entry fee and tuition are not listed."))
+add_admission("smp-it-cordova-samarinda", {"level": "SMP", "academicYear": Y,
+    "period": L("Pendaftaran 2 November–9 Desember 2026; tes gelombang 1: 27–28 November; gelombang 2: 11 Desember 2026.",
+                "Registration 2 November–9 December 2026; wave 1 test 27–28 November; wave 2 test 11 December 2026."),
+    "steps": steps(("Pilih jalur (reguler, alumni SDIT Cordova, prestasi, atau takhasus).", "Choose a track (regular, SDIT Cordova alumni, achievement or takhasus)."),
+                   ("Isi formulir di situs SPMB dan bayar Rp200.000.", "Fill in the SPMB form and pay Rp200,000."), ("Ikuti tes seleksi.", "Take the selection test.")),
+    "documents": steps(("Akta kelahiran (JPG/PDF)", "Birth certificate (JPG/PDF)"), ("Kartu keluarga (JPG/PDF)", "Family card (JPG/PDF)"),
+                       ("Foto calon siswa", "Child's photo"), ("Sertifikat prestasi (jika ada)", "Achievement certificates (if any)")),
+    "source": CD, "checked": CHK})

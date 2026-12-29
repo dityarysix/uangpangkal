@@ -1,0 +1,74 @@
+{
+  "name": "SMP IT Cordova Samarinda",
+  "city": "Kota Samarinda",
+  "district": "Samarinda Ulu",
+  "address": "Komplek Perum Kehutanan, Jl. Drs. H. Anang Hasyim RT 20, Air Hitam, Samarinda Ulu, Samarinda",
+  "levels": [
+    "SMP"
+  ],
+  "religion": "Islam",
+  "website": "https://cordovasmr.sch.id/",
+  "fees": [
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "registrationFee": 200000,
+      "notes": {
+        "id": "Hanya biaya pendaftaran yang diumumkan; uang pangkal dan SPP tidak dicantumkan.",
+        "en": "Only the registration fee is published; entry fee and tuition are not listed."
+      },
+      "source": {
+        "title": "SPMB 2027/2028 SMP IT Cordova Samarinda (situs SPMB resmi)",
+        "url": "https://smpitcordova.org/spmb/"
+      },
+      "checked": "2026-12-29"
+    }
+  ],
+  "admission": [
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "period": {
+        "id": "Pendaftaran 2 November–9 Desember 2026; tes gelombang 1: 27–28 November; gelombang 2: 11 Desember 2026.",
+        "en": "Registration 2 November–9 December 2026; wave 1 test 27–28 November; wave 2 test 11 December 2026."
+      },
+      "steps": [
+        {
+          "id": "Pilih jalur (reguler, alumni SDIT Cordova, prestasi, atau takhasus).",
+          "en": "Choose a track (regular, SDIT Cordova alumni, achievement or takhasus)."
+        },
+        {
+          "id": "Isi formulir di situs SPMB dan bayar Rp200.000.",
+          "en": "Fill in the SPMB form and pay Rp200,000."
+        },
+        {
+          "id": "Ikuti tes seleksi.",
+          "en": "Take the selection test."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Akta kelahiran (JPG/PDF)",
+          "en": "Birth certificate (JPG/PDF)"
+        },
+        {
+          "id": "Kartu keluarga (JPG/PDF)",
+          "en": "Family card (JPG/PDF)"
+        },
+        {
+          "id": "Foto calon siswa",
+          "en": "Child's photo"
+        },
+        {
+          "id": "Sertifikat prestasi (jika ada)",
+          "en": "Achievement certificates (if any)"
+        }
+      ],
+      "source": {
+        "title": "SPMB 2027/2028 SMP IT Cordova Samarinda (situs SPMB resmi)",
+        "url": "https://smpitcordova.org/spmb/"
+      },
+      "checked": "2026-12-29"
+    }
+  ]
+}

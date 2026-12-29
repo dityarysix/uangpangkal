@@ -1,0 +1,107 @@
+{
+  "name": "SMP Muhammadiyah 9 Surabaya",
+  "city": "Surabaya",
+  "address": "Jl. Jojoran I No. 50, Surabaya",
+  "levels": [
+    "SMP"
+  ],
+  "religion": "Islam",
+  "website": "https://smpmuhammadiyah9.sch.id/",
+  "fees": [
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "registrationFee": 400000,
+      "entryFee": {
+        "min": 8000000
+      },
+      "tuition": {
+        "amount": 495000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Kegiatan (setahun)",
+            "en": "Activities (one year)"
+          },
+          "amount": 3600000
+        },
+        {
+          "label": {
+            "id": "Seragam putra",
+            "en": "Uniforms (boys)"
+          },
+          "amount": 2550000
+        },
+        {
+          "label": {
+            "id": "Seragam putri",
+            "en": "Uniforms (girls)"
+          },
+          "amount": 2700000
+        }
+      ],
+      "notes": {
+        "id": "Uang pangkal = uang gedung Rp5 juta + pengembangan sarpras Rp3 juta. Diskon untuk keduanya: 75% jalur inden (Agustus–Oktober 2026), 50% jalur prestasi, mitra warga Muhammadiyah dan zonasi.",
+        "en": "Entry fee = building fee Rp5M + facilities development Rp3M. Discounts on both: 75% early reservation (August–October 2026), 50% achievement, Muhammadiyah-partner and zoning tracks."
+      },
+      "source": {
+        "title": "Brosur SPMB SMP Muhammadiyah 9 Surabaya 2027/2028 (situs resmi, PDF)",
+        "url": "https://smpmuhammadiyah9.sch.id/wp-content/uploads/2026/08/BROSUR-SMPM9-2027-2028.pdf"
+      },
+      "checked": "2026-12-29"
+    }
+  ],
+  "admission": [
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "period": {
+        "id": "Inden Agustus–Oktober 2026; jalur prestasi/mitra/zonasi Januari–April 2027; reguler Mei–Juli 2027.",
+        "en": "Early reservation August–October 2026; achievement/partner/zoning January–April 2027; regular May–July 2027."
+      },
+      "steps": [
+        {
+          "id": "Daftar di sekolah atau online lewat situs.",
+          "en": "Register at the school or online."
+        },
+        {
+          "id": "Ikuti tes wawancara, akademik dan non-akademik.",
+          "en": "Take the interview, academic and non-academic tests."
+        },
+        {
+          "id": "Lihat pengumuman lalu daftar ulang.",
+          "en": "Check the results, then re-register."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Akta kelahiran",
+          "en": "Birth certificate"
+        },
+        {
+          "id": "Kartu keluarga",
+          "en": "Family card"
+        },
+        {
+          "id": "NISN",
+          "en": "National student number (NISN)"
+        },
+        {
+          "id": "SKL (jalur reguler)",
+          "en": "Graduation letter (regular track)"
+        }
+      ],
+      "test": {
+        "id": "Wawancara, tes akademik dan non-akademik.",
+        "en": "Interview, academic and non-academic tests."
+      },
+      "source": {
+        "title": "Brosur SPMB SMP Muhammadiyah 9 Surabaya 2027/2028 (situs resmi, PDF)",
+        "url": "https://smpmuhammadiyah9.sch.id/wp-content/uploads/2026/08/BROSUR-SMPM9-2027-2028.pdf"
+      },
+      "checked": "2026-12-29"
+    }
+  ]
+}

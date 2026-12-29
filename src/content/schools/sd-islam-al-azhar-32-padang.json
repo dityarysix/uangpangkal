@@ -6,6 +6,7 @@
     "SD"
   ],
   "religion": "Islam",
+  "website": "https://pmb.sdia32padang.sch.id/",
   "fees": [
     {
       "level": "SD",
@@ -38,6 +39,44 @@
         "published": "2026-10-12"
       },
       "checked": "2026-11-22"
+    },
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "registrationFee": 350000,
+      "entryFee": {
+        "min": 16500000,
+        "max": 17500000
+      },
+      "tuition": {
+        "amount": 1250000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Jam'iyyah/komite (per tahun)",
+            "en": "Association/committee (per year)"
+          },
+          "amount": 250000
+        },
+        {
+          "label": {
+            "id": "Uang mahar TPQ",
+            "en": "TPQ entry fee"
+          },
+          "amount": 300000
+        }
+      ],
+      "notes": {
+        "id": "Uang mahar Rp16,5 juta (dari TK Al-Azhar) atau Rp17,5 juta (TK lain). SPP reguler Rp1,25 juta; bilingual/tahfizh/digital Rp1,375 juta. Buku dan seragam menyusul. Pendaftaran sudah ditutup saat dicek.",
+        "en": "Entry (\"mahar\") fee Rp16.5M (from an Al-Azhar kindergarten) or Rp17.5M (others). Regular tuition Rp1.25M; bilingual/tahfizh/digital Rp1.375M. Books and uniforms to be announced. Registration was closed when checked."
+      },
+      "source": {
+        "title": "PMB SDIA 32 Padang TP 2027/2028 (situs resmi)",
+        "url": "https://pmb.sdia32padang.sch.id/"
+      },
+      "checked": "2026-12-29"
     }
   ]
 }
