@@ -26,5 +26,35 @@
       },
       "checked": "2026-11-22"
     }
+  ],
+  "admission": [
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "steps": [
+        {
+          "id": "Klik Daftar Sekarang di portal SPMB.",
+          "en": "Click 'Register now' on the SPMB portal."
+        },
+        {
+          "id": "Isi biodata.",
+          "en": "Fill in the personal data."
+        },
+        {
+          "id": "Submit dan cetak kartu pendaftaran.",
+          "en": "Submit and print the registration card."
+        },
+        {
+          "id": "Bayar lewat transfer atau tunai di kantor TU sekolah.",
+          "en": "Pay by transfer or in cash at the school office."
+        }
+      ],
+      "documents": [],
+      "source": {
+        "title": "SPMB SMP SIG (Semen Gresik) 2027/2028 (situs resmi)",
+        "url": "https://ppdb.smpsemengresik.sch.id/"
+      },
+      "checked": "2026-12-29"
+    }
   ]
 }

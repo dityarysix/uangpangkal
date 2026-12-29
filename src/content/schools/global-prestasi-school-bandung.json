@@ -56,5 +56,48 @@
       },
       "checked": "2026-11-22"
     }
+  ],
+  "admission": [
+    {
+      "level": "SD",
+      "academicYear": "2026/2027",
+      "steps": [
+        {
+          "id": "Beli formulir pendaftaran.",
+          "en": "Buy the registration form."
+        },
+        {
+          "id": "Lengkapi dokumen pendaftaran.",
+          "en": "Complete the registration documents."
+        },
+        {
+          "id": "Jadwalkan observasi dengan konselor sekolah.",
+          "en": "Schedule an observation with the school counsellor."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Usia minimal 6 tahun pada bulan Juli",
+          "en": "At least 6 years old by July"
+        },
+        {
+          "id": "Sertifikat TK (minimal 1 tahun)",
+          "en": "Kindergarten certificate (at least 1 year)"
+        }
+      ],
+      "test": {
+        "id": "Observasi kesiapan sekolah.",
+        "en": "Readiness observation."
+      },
+      "notes": {
+        "id": "Halaman resmi tidak menyebut tahun ajaran; dicatat sebagai 2026/2027 (asumsi saat dicek). Konfirmasi ke sekolah. Biaya tidak dipublikasikan.",
+        "en": "The official page states no academic year; recorded as 2026/2027 (assumed at the time of checking). Confirm with the school. Fees are not published."
+      },
+      "source": {
+        "title": "Elementary School – Global Prestasi School (situs resmi)",
+        "url": "https://globalprestasi.sch.id/elementary-school/"
+      },
+      "checked": "2026-12-29"
+    }
   ]
 }

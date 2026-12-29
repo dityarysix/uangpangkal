@@ -1,6 +1,7 @@
 {
   "name": "SD Muhammadiyah 4 Pucang Surabaya",
   "city": "Surabaya",
+  "address": "Jl. Pucang Anom 93, Surabaya",
   "levels": [
     "SD"
   ],
@@ -54,6 +55,115 @@
         "published": "2024-10-31"
       },
       "checked": "2026-11-22"
+    },
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "yearAssumed": true,
+      "registrationFee": 700000,
+      "entryFee": {
+        "min": 17500000,
+        "max": 18000000
+      },
+      "tuition": {
+        "amount": 1550000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "BKS (program reguler)",
+            "en": "BKS fee (regular programme)"
+          },
+          "amount": 4742000
+        },
+        {
+          "label": {
+            "id": "Seragam putra",
+            "en": "Uniforms (boys)"
+          },
+          "amount": 3690000
+        },
+        {
+          "label": {
+            "id": "Seragam putri",
+            "en": "Uniforms (girls)"
+          },
+          "amount": 4660000
+        }
+      ],
+      "notes": {
+        "id": "DPP: reguler dan tahfidz Rp17,5 juta, CIP (Cambridge) Rp18 juta. SPP: reguler Rp1,55 juta, tahfidz Rp1,7 juta, CIP Rp1,85 juta. BKS: reguler Rp4,742 juta, tahfidz Rp5,392 juta, CIP Rp5,417 juta. Subsidi DPP untuk lulusan TK ABA/mitra/umum: gelombang 1 Rp3/2,5/2 juta, gelombang 2 Rp2/1,5/1 juta. Tahun ajaran disimpulkan dari portal SPMB 2027/2028 (batas usia per 1 Juli 2027).",
+        "en": "Development fee (DPP): regular and tahfidz Rp17.5M, CIP (Cambridge) Rp18M. Tuition: regular Rp1.55M, tahfidz Rp1.7M, CIP Rp1.85M per month. BKS: regular Rp4.742M, tahfidz Rp5.392M, CIP Rp5.417M. DPP discount for ABA/partner/other kindergarten leavers: wave 1 Rp3M/2.5M/2M, wave 2 Rp2M/1.5M/1M. Academic year inferred from the 2027/2028 SPMB portal (age cut-off 1 July 2027)."
+      },
+      "source": {
+        "title": "SPMB MUDIPAT Assistant – SD Muhammadiyah 4 Pucang (situs resmi)",
+        "url": "https://mudipat.sch.id/spmb/chat"
+      },
+      "checked": "2026-12-29"
+    }
+  ],
+  "admission": [
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "period": {
+        "id": "Gelombang 1: daftar September–Oktober 2026, pemetaan dan pengumuman November 2026. Gelombang 2: daftar November–Desember 2026, pemetaan dan pengumuman Januari 2027.",
+        "en": "Wave 1: register September–October 2026, assessment and results November 2026. Wave 2: register November–December 2026, assessment and results January 2027."
+      },
+      "steps": [
+        {
+          "id": "Masukkan nomor WA, nama dan tanggal lahir anak pada aplikasi SPMB.",
+          "en": "Enter your WhatsApp number and the child's name and birth date in the SPMB app."
+        },
+        {
+          "id": "Terima nomor virtual account lewat WA dan bayar formulir.",
+          "en": "Receive a virtual account number by WhatsApp and pay the form fee."
+        },
+        {
+          "id": "Login, isi data siswa dan unggah berkas.",
+          "en": "Log in, fill in the student data and upload the documents."
+        },
+        {
+          "id": "Ikuti pemetaan/observasi.",
+          "en": "Attend the assessment/observation."
+        },
+        {
+          "id": "Lihat pengumuman dan informasi daftar ulang di grup WA.",
+          "en": "Get the results and re-registration details in the WhatsApp group."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Usia minimal 5 tahun 10 bulan per 1 Juli 2027",
+          "en": "Minimum age 5 years 10 months on 1 July 2027"
+        },
+        {
+          "id": "Foto",
+          "en": "Photo"
+        },
+        {
+          "id": "Akta lahir",
+          "en": "Birth certificate"
+        },
+        {
+          "id": "Kartu keluarga",
+          "en": "Family card"
+        },
+        {
+          "id": "Surat keterangan TK",
+          "en": "Kindergarten letter"
+        }
+      ],
+      "test": {
+        "id": "Pemetaan/observasi.",
+        "en": "Assessment/observation."
+      },
+      "source": {
+        "title": "SPMB MUDIPAT Assistant – SD Muhammadiyah 4 Pucang (situs resmi)",
+        "url": "https://mudipat.sch.id/spmb/chat"
+      },
+      "checked": "2026-12-29"
     }
   ]
 }

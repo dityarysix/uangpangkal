@@ -25,5 +25,47 @@
       },
       "checked": "2026-11-22"
     }
+  ],
+  "admission": [
+    {
+      "level": "SMA",
+      "academicYear": "2027/2028",
+      "steps": [
+        {
+          "id": "Masukkan email, nomor telepon, dan nama di portal SPMB.",
+          "en": "Enter your email, phone number and name on the SPMB portal."
+        },
+        {
+          "id": "Klik tautan verifikasi yang dikirim ke email.",
+          "en": "Click the verification link sent by email."
+        },
+        {
+          "id": "Unggah foto (jpg) dan isi data singkat.",
+          "en": "Upload a photo (jpg) and fill in brief data."
+        },
+        {
+          "id": "Lakukan pembayaran.",
+          "en": "Pay."
+        },
+        {
+          "id": "Setelah pembayaran dikonfirmasi, lengkapi data diri dan unggah dokumen.",
+          "en": "Once payment is confirmed, complete your data and upload documents."
+        },
+        {
+          "id": "Tunggu pengumuman penerimaan.",
+          "en": "Wait for the admission result."
+        }
+      ],
+      "documents": [],
+      "notes": {
+        "id": "Panduan tidak mencantumkan jumlah biaya, jadwal, atau tes. Alamat kampus: Jl. Merdeka No. 24, Bandung.",
+        "en": "The guide gives no amounts, dates or test. Campus address: Jl. Merdeka No. 24, Bandung."
+      },
+      "source": {
+        "title": "Panduan SPMB Online TA 2027/2028 – Kampus St. Angela (resmi)",
+        "url": "https://client.mycampus.id/PSB/APP/03_Data/SMA-ANGELA/PSB/Source/PANDUAN_SPMB_ONLINE_2027-2028.pdf"
+      },
+      "checked": "2026-12-29"
+    }
   ]
 }

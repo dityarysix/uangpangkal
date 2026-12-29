@@ -1,6 +1,7 @@
 {
   "name": "Islamic Brilliant School (IBS) Batu",
   "city": "Kota Batu",
+  "address": "Jl. Sutan Hasan Halim No. 100, Sisir, Kota Batu",
   "levels": [
     "TK"
   ],
@@ -15,14 +16,106 @@
         "period": "month"
       },
       "notes": {
-        "id": "Besaran uang pangkal tidak dicantumkan. Diskon uang pangkal 30% untuk pendaftaran s.d. Desember 2026 dan 20% s.d. Maret 2027; diskon khusus 10% (keluarga pengurus/staf) dan 7% (jamaah pengajian Nurul Qolby). Inden cukup uang pendaftaran + 20% uang pangkal; uang pangkal bisa diangsur. Katering dan antar-jemput opsional.",
-        "en": "The entry fee amount is not published. 30% off the entry fee for registration by December 2026, 20% by March 2027; special 10% (foundation/staff families) and 7% (Nurul Qolby congregation) discounts. Reserve a place with the registration fee + 20% of the entry fee; the entry fee can be paid in instalments. Catering and transport optional."
+        "id": "Entri dari halaman depan situs; rincian lengkap termasuk uang pangkal ada pada entri rincian biaya 2027/2028.",
+        "en": "Entry from the home page; the full breakdown, including the entry fee, is in the 2027/2028 fee-schedule entry."
       },
       "source": {
         "title": "Penerimaan Murid Baru TK Islamic Brilliant School 2027/2028 (situs resmi)",
         "url": "https://islamicbrilliant.sch.id/"
       },
-      "checked": "2026-11-22"
+      "checked": "2026-12-29"
+    },
+    {
+      "level": "TK",
+      "academicYear": "2027/2028",
+      "registrationFee": 250000,
+      "entryFee": {
+        "min": 4500000
+      },
+      "tuition": {
+        "amount": 300000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Seragam & atribut",
+            "en": "Uniforms & accessories"
+          },
+          "amount": 1200000
+        },
+        {
+          "label": {
+            "id": "Buku paket tematik & modul (per tahun)",
+            "en": "Textbooks & modules (per year)"
+          },
+          "amount": 750000
+        },
+        {
+          "label": {
+            "id": "Alat peraga & bahan belajar (per tahun)",
+            "en": "Teaching aids & materials (per year)"
+          },
+          "amount": 400000
+        },
+        {
+          "label": {
+            "id": "Kegiatan siswa (per tahun)",
+            "en": "Student activities (per year)"
+          },
+          "amount": 700000
+        },
+        {
+          "label": {
+            "id": "Asuransi & UKS (per tahun)",
+            "en": "Insurance & school health (per year)"
+          },
+          "amount": 150000
+        }
+      ],
+      "notes": {
+        "id": "Uang pangkal (sarana & prasarana) Rp4,5 juta, bisa dicicil 2 kali. Diskon uang pangkal 30% (daftar s.d. Desember 2026) atau 20% (s.d. Maret 2027; PDF menulis 'Maret 2026', dibaca 2027 sesuai halaman PMB). Diskon 10%/7% untuk keluarga pengurus/staf/jamaah. Opsional: katering Rp300.000/bulan, antar-jemput sekitar Rp350.000/bulan.",
+        "en": "Entry fee (facilities) Rp4.5M, payable in 2 instalments. 30% off the entry fee (register by December 2026) or 20% (by March 2027; the PDF says 'March 2026', read as 2027 per the admission page). 10%/7% discounts for foundation/staff/congregation families. Optional: catering Rp300,000/month, shuttle about Rp350,000/month."
+      },
+      "source": {
+        "title": "PMB TK IBS 2027/2028 dan Rincian Biaya Pendidikan (situs resmi)",
+        "url": "https://islamicbrilliant.sch.id/kegiatan/pmb-tk-ibs-2027-2028/"
+      },
+      "checked": "2026-12-29"
+    }
+  ],
+  "admission": [
+    {
+      "level": "TK",
+      "academicYear": "2027/2028",
+      "steps": [
+        {
+          "id": "Konsultasi dan tanya jawab dengan admin (WhatsApp) atau kunjungan sekolah.",
+          "en": "Consult the admin (WhatsApp) or visit the school."
+        },
+        {
+          "id": "Isi formulir pendaftaran dan pilih skema pembayaran.",
+          "en": "Fill in the registration form and choose a payment scheme."
+        },
+        {
+          "id": "Observasi dan asesmen kesiapan belajar anak.",
+          "en": "Observation and school-readiness assessment."
+        },
+        {
+          "id": "Daftar ulang dan pengambilan seragam.",
+          "en": "Re-registration and uniform collection."
+        }
+      ],
+      "documents": [],
+      "test": {
+        "id": "Observasi dan asesmen dalam suasana bermain.",
+        "en": "Play-based observation and assessment."
+      },
+      "source": {
+        "title": "PMB TK IBS 2027/2028 dan Rincian Biaya Pendidikan (situs resmi)",
+        "url": "https://islamicbrilliant.sch.id/kegiatan/pmb-tk-ibs-2027-2028/"
+      },
+      "checked": "2026-12-29"
     }
   ]
 }

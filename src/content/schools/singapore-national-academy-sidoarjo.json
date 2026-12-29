@@ -31,5 +31,80 @@
       },
       "checked": "2026-11-22"
     }
+  ],
+  "admission": [
+    {
+      "level": "SD",
+      "academicYear": "2026/2027",
+      "steps": [
+        {
+          "id": "Tanyakan informasi; bisa minta kelas percobaan gratis 2 hari.",
+          "en": "Inquire; a free 2-day trial class can be arranged."
+        },
+        {
+          "id": "Kelas percobaan dan tes masuk (umumnya tidak diwajibkan untuk ELC sampai Year 1).",
+          "en": "Trial class and admission test (generally not required for ELC to Year 1)."
+        },
+        {
+          "id": "Isi formulir aplikasi dan serahkan dokumen.",
+          "en": "Submit the application form and documents."
+        },
+        {
+          "id": "Keputusan penerimaan oleh Kepala Sekolah.",
+          "en": "The Principal makes the admission decision."
+        },
+        {
+          "id": "Bayar lewat Maspion Virtual Account.",
+          "en": "Pay via Maspion Virtual Account."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Formulir aplikasi",
+          "en": "Application form"
+        },
+        {
+          "id": "Fotokopi KTP kedua orang tua",
+          "en": "Copies of both parents' ID cards"
+        },
+        {
+          "id": "Fotokopi kartu keluarga",
+          "en": "Copy of family card"
+        },
+        {
+          "id": "Fotokopi akta nikah orang tua",
+          "en": "Copy of parents' marriage certificate"
+        },
+        {
+          "id": "Fotokopi akta lahir anak",
+          "en": "Copy of birth certificate"
+        },
+        {
+          "id": "Fotokopi rapor (dilegalisasi)",
+          "en": "Certified copy of report book"
+        },
+        {
+          "id": "Pasfoto berwarna 3x4 (8 lembar)",
+          "en": "Eight colour 3x4 photos"
+        },
+        {
+          "id": "Surat mutasi dari sekolah sebelumnya",
+          "en": "Transfer letter from previous school"
+        }
+      ],
+      "test": {
+        "id": "Tes Bahasa Inggris, Matematika, dan Sains.",
+        "en": "English, Mathematics and Science."
+      },
+      "notes": {
+        "id": "Halaman resmi tidak menyebut tahun ajaran; dicatat sebagai 2026/2027 (asumsi saat dicek). Konfirmasi ke sekolah. Sekolah mencantumkan SPP semua jenjang berkisar Rp38 juta (ELC) sampai Rp130 juta (Year 12) per tahun, belum termasuk pendaftaran, seragam, dll.",
+        "en": "The official page states no academic year; recorded as 2026/2027 (assumed at the time of checking). Confirm with the school. The school gives annual fees from IDR 38M (ELC) to IDR 130M (Year 12), excluding registration, uniforms etc."
+      },
+      "source": {
+        "title": "Enrolment – Singapore National Academy (situs resmi)",
+        "url": "https://sna.sch.id/enrolment"
+      },
+      "checked": "2026-12-29"
+    }
   ]
 }

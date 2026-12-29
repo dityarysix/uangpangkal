@@ -30,5 +30,43 @@
       },
       "checked": "2026-11-22"
     }
+  ],
+  "admission": [
+    {
+      "level": "SD",
+      "academicYear": "2026/2027",
+      "steps": [
+        {
+          "id": "Ikuti kelas percobaan dan observasi bersama guru dan psikolog.",
+          "en": "Join a trial class observed by teachers and the school psychologist."
+        },
+        {
+          "id": "Terima laporan observasi dan rekomendasi.",
+          "en": "Receive the observation report and recommendation."
+        },
+        {
+          "id": "Jika diterima, bayar enrollment fee untuk mengamankan kursi.",
+          "en": "If accepted, pay the enrolment fee to secure the place."
+        },
+        {
+          "id": "Lengkapi dokumen pendukung.",
+          "en": "Submit the supporting documents."
+        }
+      ],
+      "documents": [],
+      "test": {
+        "id": "Observasi kelas percobaan.",
+        "en": "Trial-class observation."
+      },
+      "notes": {
+        "id": "Halaman resmi tidak menyebut tahun ajaran; dicatat sebagai 2026/2027 (asumsi saat dicek). Konfirmasi ke sekolah. Halaman admission berlaku untuk semua kampus Stella Maris.",
+        "en": "The official page states no academic year; recorded as 2026/2027 (assumed at the time of checking). Confirm with the school. The admission page is shared by all Stella Maris campuses."
+      },
+      "source": {
+        "title": "Admissions – Stella Maris International School (situs resmi)",
+        "url": "https://stella-maris.sch.id/admission.html"
+      },
+      "checked": "2026-12-29"
+    }
   ]
 }

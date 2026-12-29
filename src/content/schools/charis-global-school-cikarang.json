@@ -43,5 +43,64 @@
       },
       "checked": "2026-11-22"
     }
+  ],
+  "admission": [
+    {
+      "level": "SMP",
+      "academicYear": "2026/2027",
+      "steps": [
+        {
+          "id": "Dapatkan dan lengkapi formulir beserta dokumen.",
+          "en": "Get and complete the form with the documents."
+        },
+        {
+          "id": "Kembalikan formulir; jadwal tes diinformasikan bagian Admission.",
+          "en": "Return the form; Admission informs the test schedule."
+        },
+        {
+          "id": "Ikuti tes masuk dan wawancara orang tua dan murid.",
+          "en": "Take the entrance test and parent-student interview."
+        },
+        {
+          "id": "Hasil diumumkan lewat telepon dan/atau surat/email.",
+          "en": "Results are given by phone and/or letter/email."
+        },
+        {
+          "id": "Terdaftar resmi setelah pembayaran selesai.",
+          "en": "Officially enrolled once payment is complete."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Fotokopi akta lahir (1 lembar)",
+          "en": "Copy of birth certificate (1)"
+        },
+        {
+          "id": "Fotokopi kartu keluarga (1 lembar)",
+          "en": "Copy of family card (1)"
+        },
+        {
+          "id": "Pasfoto 3x4 (2 lembar)",
+          "en": "Two 3x4 photos"
+        },
+        {
+          "id": "Fotokopi rapor (murid pindahan)",
+          "en": "Copy of report cards (transfer students)"
+        }
+      ],
+      "test": {
+        "id": "Kelas 7: tes Matematika, Bahasa Inggris, IPA dan wawancara.",
+        "en": "Grade 7: Maths, English and Science tests plus interview."
+      },
+      "notes": {
+        "id": "Halaman resmi tidak menyebut tahun ajaran; dicatat sebagai 2026/2027 (asumsi saat dicek). Konfirmasi ke sekolah.",
+        "en": "The official page states no academic year; recorded as 2026/2027 (assumed at the time of checking). Confirm with the school."
+      },
+      "source": {
+        "title": "Tes & PPDB – Charis Global School (situs resmi)",
+        "url": "https://charisglobalschool.com/tes-ppdb-3/"
+      },
+      "checked": "2026-12-29"
+    }
   ]
 }
