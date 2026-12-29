@@ -58,5 +58,60 @@
       },
       "checked": "2026-11-22"
     }
+  ],
+  "admission": [
+    {
+      "level": "SMP",
+      "academicYear": "2026/2027",
+      "steps": [
+        {
+          "id": "Isi formulir pendaftaran daring sesuai kelas.",
+          "en": "Fill in the online form for the grade."
+        },
+        {
+          "id": "Bayar biaya formulir Rp500.000 dan konfirmasi ke sekolah.",
+          "en": "Pay the Rp500,000 form fee and confirm with the school."
+        },
+        {
+          "id": "Ikuti interview dan observasi (online/offline).",
+          "en": "Attend the interview and observation (online/offline)."
+        },
+        {
+          "id": "Terima hasil dan perincian biaya, lalu selesaikan pembayaran.",
+          "en": "Receive the result and fee breakdown, then pay."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Akta kelahiran",
+          "en": "Birth certificate"
+        },
+        {
+          "id": "Ijazah/surat pindah dan rapor",
+          "en": "Certificate/transfer letter and report cards"
+        },
+        {
+          "id": "Kartu keluarga",
+          "en": "Family card"
+        },
+        {
+          "id": "KTP orang tua",
+          "en": "Parents' ID cards"
+        }
+      ],
+      "test": {
+        "id": "Interview dan observasi.",
+        "en": "Interview and observation."
+      },
+      "notes": {
+        "id": "Halaman resmi tidak menyebut tahun ajaran; dicatat sebagai 2026/2027 (asumsi saat dicek). Konfirmasi ke sekolah. Daftar biaya lengkap dikirim sekolah lewat email/WA.",
+        "en": "The official page states no academic year; recorded as 2026/2027 (assumed at the time of checking). Confirm with the school. The full fee list is sent by the school by email/WhatsApp."
+      },
+      "source": {
+        "title": "Biaya pendidikan & pendaftaran online – Sekolah Nasional Plus Tunas Global (situs resmi)",
+        "url": "https://www.tunasglobaldepok.com/biaya-pendidikan-pendaftaran-online"
+      },
+      "checked": "2026-12-29"
+    }
   ]
 }

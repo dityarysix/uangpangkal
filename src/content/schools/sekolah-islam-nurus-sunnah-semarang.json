@@ -14,14 +14,78 @@
       "academicYear": "2027/2028",
       "registrationFee": 275000,
       "notes": {
-        "id": "Program SD Reguler (target hafalan 3 juz) dan SD Tahfidz (12 juz). Situs hanya mencantumkan biaya pendaftaran; ada potongan untuk siswa berprestasi. Uang pangkal dan SPP tidak dipublikasikan. Pendaftaran dibuka 20 Agustus 2025 hingga kuota terpenuhi.",
-        "en": "Regular SD (3 juz memorisation target) and Tahfidz SD (12 juz). The site only lists the registration fee; discounts for high achievers. Entry fee and tuition are not published. Registration opened 20 August 2025 until places are filled."
+        "id": "Program SD Reguler (target hafalan 3 juz) dan SD Tahfidz (12 juz). Situs hanya mencantumkan biaya pendaftaran; ada potongan untuk siswa berprestasi. Uang pangkal dan SPP tidak dipublikasikan.",
+        "en": "Regular SD (memorisation target 3 juz) and Tahfidz SD (12 juz). Only the registration fee is published; there are discounts for achievers. Entry fee and tuition are not published."
       },
       "source": {
-        "title": "SPMB Sekolah Islam Nurus Sunnah Semarang TP 2027/2028 (situs resmi)",
+        "title": "PPDB Sekolah Islam Nurus Sunnah Semarang (situs resmi)",
         "url": "https://nurussunnah.sch.id/ppdb/"
       },
-      "checked": "2026-11-22"
+      "checked": "2026-12-29"
+    }
+  ],
+  "admission": [
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "period": {
+        "id": "Gelombang I: 1 Agustus–30 September 2026; gelombang II: 1 Oktober–31 Desember 2026.",
+        "en": "Wave I: 1 August–30 September 2026; wave II: 1 October–31 December 2026."
+      },
+      "steps": [
+        {
+          "id": "Lengkapi biodata lewat tautan pendaftaran.",
+          "en": "Complete the personal data through the registration link."
+        },
+        {
+          "id": "Wawancara calon siswa dan orang tua.",
+          "en": "Interview with the child and parents."
+        },
+        {
+          "id": "Pengumuman hasil.",
+          "en": "Results announcement."
+        },
+        {
+          "id": "Daftar ulang dengan melunasi pembayaran.",
+          "en": "Re-register by settling the payment."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Fotokopi/scan akta kelahiran",
+          "en": "Copy of birth certificate"
+        },
+        {
+          "id": "Fotokopi/scan kartu keluarga",
+          "en": "Copy of family card"
+        },
+        {
+          "id": "Foto formal 3x4 latar merah",
+          "en": "Formal 3x4 photo, red background"
+        },
+        {
+          "id": "Fotokopi/scan KTP orang tua",
+          "en": "Copy of parents' ID cards"
+        },
+        {
+          "id": "SKTM (bagi yang tidak mampu)",
+          "en": "Low-income letter (if applicable)"
+        },
+        {
+          "id": "Ijazah (dikumpulkan saat terbit)",
+          "en": "Certificate (submit once issued)"
+        }
+      ],
+      "notes": {
+        "id": "Alur dan dokumen dari halaman PPDB (halaman itu masih memuat jadwal 2025); jadwal dari pengumuman SPMB 2027/2028. Ada potongan biaya untuk alumni (s.d. Rp4 juta) dan umum (s.d. Rp2 juta), syarat berlaku. Tes tertulis hanya untuk SMP ke atas.",
+        "en": "Flow and documents from the PPDB page (which still shows 2025 dates); schedule from the 2027/2028 announcement. Discounts up to Rp4M (alumni) and Rp2M (others), conditions apply. The written test is only for SMP and above."
+      },
+      "source": {
+        "title": "SPMB Nurus Sunnah 2027/2028 (situs resmi)",
+        "url": "https://nurussunnah.sch.id/2026/08/06/spmb-nurus-sunnah-2027-2028/",
+        "published": "2026-08-06"
+      },
+      "checked": "2026-12-29"
     }
   ]
 }

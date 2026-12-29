@@ -1,0 +1,181 @@
+{
+  "name": "Madrasah & SMAS IT Al-Bashirah Makassar",
+  "city": "Kota Makassar",
+  "address": "Jl. Inspeksi PAM Manggala, Kota Makassar",
+  "levels": [
+    "TK",
+    "SD",
+    "SMP",
+    "SMA"
+  ],
+  "religion": "Islam",
+  "website": "https://al-bashirah.sch.id/",
+  "fees": [
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "registrationFee": 175000,
+      "entryFee": {
+        "min": 5970000
+      },
+      "tuition": {
+        "amount": 370000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Buku paket",
+            "en": "Textbooks"
+          },
+          "amount": 788000
+        },
+        {
+          "label": {
+            "id": "Map rapor",
+            "en": "Report folder"
+          },
+          "amount": 125000
+        }
+      ],
+      "notes": {
+        "id": "MIS. Infaq bulanan Rp370.000; seragam gratis; diskon hingga Rp2 juta untuk gelombang I (1 Des 2026–28 Feb 2027).",
+        "en": "MIS (Islamic primary). Monthly infaq Rp370,000; free uniforms; up to Rp2M off in wave I (1 Dec 2026–28 Feb 2027)."
+      },
+      "source": {
+        "title": "SPMB Al Bashirah 2027/2028 (situs resmi)",
+        "url": "https://al-bashirah.sch.id/spmb"
+      },
+      "checked": "2026-12-29"
+    },
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "entryFee": {
+        "min": 5000000
+      },
+      "tuition": {
+        "amount": 350000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Seragam 4 set (putra)",
+            "en": "Uniforms, 4 sets (boys)"
+          },
+          "amount": 780000
+        },
+        {
+          "label": {
+            "id": "Seragam 4 set (putri)",
+            "en": "Uniforms, 4 sets (girls)"
+          },
+          "amount": 1200000
+        },
+        {
+          "label": {
+            "id": "Buku umum & agama",
+            "en": "General and religious books"
+          },
+          "amount": 1550000
+        },
+        {
+          "label": {
+            "id": "Penunjang pelajaran",
+            "en": "Learning support"
+          },
+          "amount": 155000
+        },
+        {
+          "label": {
+            "id": "Komite (1 tahun)",
+            "en": "Committee (1 year)"
+          },
+          "amount": 120000
+        },
+        {
+          "label": {
+            "id": "Rapor MTs",
+            "en": "Report book"
+          },
+          "amount": 125000
+        }
+      ],
+      "notes": {
+        "id": "MTs. Diskon hingga Rp2 juta untuk gelombang I.",
+        "en": "MTs (Islamic junior secondary). Up to Rp2M off in wave I."
+      },
+      "source": {
+        "title": "SPMB Al Bashirah 2027/2028 (situs resmi)",
+        "url": "https://al-bashirah.sch.id/spmb"
+      },
+      "checked": "2026-12-29"
+    },
+    {
+      "level": "SMA",
+      "academicYear": "2027/2028",
+      "registrationFee": 150000,
+      "entryFee": {
+        "min": 4000000
+      },
+      "tuition": {
+        "amount": 300000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Buku",
+            "en": "Books"
+          },
+          "amount": 1000000
+        },
+        {
+          "label": {
+            "id": "Seragam putra",
+            "en": "Uniforms (boys)"
+          },
+          "amount": 800000
+        },
+        {
+          "label": {
+            "id": "Seragam putri",
+            "en": "Uniforms (girls)"
+          },
+          "amount": 1270000
+        },
+        {
+          "label": {
+            "id": "Map rapor",
+            "en": "Report folder"
+          },
+          "amount": 100000
+        },
+        {
+          "label": {
+            "id": "Dana Pos (1 tahun)",
+            "en": "Pos fund (1 year)"
+          },
+          "amount": 120000
+        },
+        {
+          "label": {
+            "id": "Kartu siswa",
+            "en": "Student card"
+          },
+          "amount": 30000
+        }
+      ],
+      "notes": {
+        "id": "SMAS IT. Uang pangkal = sarana prasarana; potongan hingga Rp2 juta untuk gelombang I.",
+        "en": "SMAS IT. Entry fee = facilities fee; up to Rp2M off in wave I."
+      },
+      "source": {
+        "title": "SPMB Al Bashirah 2027/2028 (situs resmi)",
+        "url": "https://al-bashirah.sch.id/spmb"
+      },
+      "checked": "2026-12-29"
+    }
+  ]
+}

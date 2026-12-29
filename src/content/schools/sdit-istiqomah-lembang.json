@@ -1,0 +1,74 @@
+{
+  "name": "SDIT Istiqomah Lembang",
+  "city": "Kabupaten Bandung Barat",
+  "district": "Lembang",
+  "address": "Jl. Kayu Ambon No. 36, Lembang, Kabupaten Bandung Barat",
+  "levels": [
+    "SD"
+  ],
+  "religion": "Islam",
+  "website": "https://sditistiqomahlembang.sch.id/",
+  "fees": [
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "registrationFee": 450000,
+      "entryFee": {
+        "min": 12350000,
+        "max": 12455000
+      },
+      "tuition": {
+        "amount": 450000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Biaya masuk Rp12,35 juta (putra) / Rp12,455 juta (putri), sudah termasuk SPP Juli 2027.",
+        "en": "Entry package Rp12.35M (boys) / Rp12.455M (girls), including July 2027 tuition."
+      },
+      "source": {
+        "title": "Informasi SPMB SDIT Istiqomah Lembang 2027/2028 (situs resmi)",
+        "url": "https://sditistiqomahlembang.sch.id/page/informasi-spmb-tahun-ajaran-20272028"
+      },
+      "checked": "2026-12-29"
+    }
+  ],
+  "admission": [
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "period": {
+        "id": "Pendaftaran 1 Januari–28 Februari 2027; observasi 6 Maret; hasil 13 Maret; daftar ulang 15–31 Maret 2027.",
+        "en": "Registration 1 January–28 February 2027; observation 6 March; results 13 March; re-registration 15–31 March 2027."
+      },
+      "steps": [
+        {
+          "id": "Isi formulir dan bayar biaya pendaftaran dan observasi Rp450.000.",
+          "en": "Fill in the form and pay the Rp450,000 registration and observation fee."
+        },
+        {
+          "id": "Ikuti observasi kematangan.",
+          "en": "Attend the readiness observation."
+        },
+        {
+          "id": "Daftar ulang: minimal 50% dalam 10 hari setelah diterima.",
+          "en": "Re-register: at least 50% within 10 days of acceptance."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Usia minimal 6 tahun pada Juli 2027",
+          "en": "At least 6 years old in July 2027"
+        }
+      ],
+      "test": {
+        "id": "Observasi kematangan.",
+        "en": "Readiness observation."
+      },
+      "source": {
+        "title": "Informasi SPMB SDIT Istiqomah Lembang 2027/2028 (situs resmi)",
+        "url": "https://sditistiqomahlembang.sch.id/page/informasi-spmb-tahun-ajaran-20272028"
+      },
+      "checked": "2026-12-29"
+    }
+  ]
+}

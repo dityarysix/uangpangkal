@@ -1,0 +1,117 @@
+{
+  "name": "Semen Padang Schools",
+  "city": "Kota Padang",
+  "address": "Komplek Social Center PT Semen Padang, Indarung, Padang",
+  "levels": [
+    "TK",
+    "SD",
+    "SMP",
+    "SMA",
+    "SMK"
+  ],
+  "website": "https://spmb.semenpadangschools.id/",
+  "fees": [
+    {
+      "level": "TK",
+      "academicYear": "2027/2028",
+      "registrationFee": 150000,
+      "entryFee": {
+        "min": 1500000
+      },
+      "tuition": {
+        "amount": 420000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Uang partisipasi Tahap I Rp1,5 juta. Belum termasuk perlengkapan.",
+        "en": "Participation fee, stage I: Rp1.5M. Supplies not included."
+      },
+      "source": {
+        "title": "Brosur SPMB 2027/2028 Semen Padang Schools (situs SPMB resmi)",
+        "url": "https://spmb.semenpadangschools.id/testimonials/"
+      },
+      "checked": "2026-12-29"
+    },
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "registrationFee": 150000,
+      "entryFee": {
+        "min": 4000000
+      },
+      "tuition": {
+        "amount": 450000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Uang partisipasi Tahap 1 (12 Agustus–31 Desember 2026) Rp4 juta; tahap berikutnya tidak tercantum di brosur SD.",
+        "en": "Participation fee for stage 1 (12 August–31 December 2026): Rp4M; later stages are not on the SD brochure."
+      },
+      "source": {
+        "title": "Brosur SPMB 2027/2028 Semen Padang Schools (situs SPMB resmi)",
+        "url": "https://spmb.semenpadangschools.id/testimonials/"
+      },
+      "checked": "2026-12-29"
+    },
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "registrationFee": 150000,
+      "tuition": {
+        "amount": 430000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Uang partisipasi tidak dicantumkan.",
+        "en": "The participation (entry) fee is not listed."
+      },
+      "source": {
+        "title": "Pendaftaran SPMB Semen Padang Schools 2027/2028 (situs resmi)",
+        "url": "https://semenpadangschools.id/pendaftaran-spmb-semen-padang-schools-tahun-2027-2028-telah-dibuka/",
+        "published": "2026-10-07"
+      },
+      "checked": "2026-12-29"
+    },
+    {
+      "level": "SMA",
+      "academicYear": "2027/2028",
+      "registrationFee": 150000,
+      "tuition": {
+        "amount": 500000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Uang partisipasi tidak dicantumkan.",
+        "en": "The participation (entry) fee is not listed."
+      },
+      "source": {
+        "title": "Pendaftaran SPMB Semen Padang Schools 2027/2028 (situs resmi)",
+        "url": "https://semenpadangschools.id/pendaftaran-spmb-semen-padang-schools-tahun-2027-2028-telah-dibuka/",
+        "published": "2026-10-07"
+      },
+      "checked": "2026-12-29"
+    },
+    {
+      "level": "SMK",
+      "academicYear": "2027/2028",
+      "registrationFee": 150000,
+      "entryFee": {
+        "min": 2400000,
+        "max": 4500000
+      },
+      "tuition": {
+        "amount": 450000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Uang investasi pendidikan menurut tahap: Rp2,4 juta (s.d. 31 Des 2026), Rp3,1 juta (Jan–Apr 2027), Rp4,1 juta (Mei–Jun 2027), Rp4,5 juta (mulai Juli 2027). Belum termasuk perlengkapan.",
+        "en": "Education investment fee by stage: Rp2.4M (to 31 Dec 2026), Rp3.1M (Jan–Apr 2027), Rp4.1M (May–Jun 2027), Rp4.5M (from July 2027). Supplies not included."
+      },
+      "source": {
+        "title": "Brosur SPMB 2027/2028 Semen Padang Schools (situs SPMB resmi)",
+        "url": "https://spmb.semenpadangschools.id/testimonials/"
+      },
+      "checked": "2026-12-29"
+    }
+  ]
+}

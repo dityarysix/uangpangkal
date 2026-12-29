@@ -1,0 +1,44 @@
+{
+  "name": "SD Islam Sultan Agung 3 Semarang",
+  "city": "Kota Semarang",
+  "district": "Tembalang",
+  "address": "Jl. Perum Bumi Wanamukti Blok N 2.15, Sambiroto, Tembalang, Kota Semarang",
+  "levels": [
+    "SD"
+  ],
+  "religion": "Islam",
+  "website": "https://sd03.sula.sch.id/",
+  "fees": [
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "registrationFee": 100000,
+      "entryFee": {
+        "min": 12000000,
+        "max": 16000000
+      },
+      "tuition": {
+        "amount": 900000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Paket seragam",
+            "en": "Uniform package"
+          },
+          "amount": 1800000
+        }
+      ],
+      "notes": {
+        "id": "DPI menurut gelombang: Rp12 juta (April–Agustus 2026), Rp14 juta (September–Desember 2026), Rp16 juta (Januari–Juli 2027).",
+        "en": "Development fee (DPI) by wave: Rp12M (April–August 2026), Rp14M (September–December 2026), Rp16M (January–July 2027)."
+      },
+      "source": {
+        "title": "Informasi SPMB SD Islam Sultan Agung 3 2027/2028 (situs resmi)",
+        "url": "https://sd03.sula.sch.id/informasi-spmb/"
+      },
+      "checked": "2026-12-29"
+    }
+  ]
+}

@@ -2,11 +2,12 @@
   "name": "SMPIT Surau Minang Padang",
   "city": "Kota Padang",
   "district": "Kuranji",
-  "address": "Jl. Raya Ampang (belakang Kantor Pos Kuranji), Kota Padang",
+  "address": "Komplek Yayasan Pendidikan Surau Minang, Kampung Lalang (belakang Kantor Pos Kuranji), Kel. Pasar Ambacang, Kec. Kuranji, Kota Padang",
   "levels": [
     "SMP"
   ],
   "religion": "Islam",
+  "website": "https://spmb.surauminang.sch.id",
   "fees": [
     {
       "level": "SMP",
@@ -30,6 +31,40 @@
         "published": "2026-11-02"
       },
       "checked": "2026-11-22"
+    }
+  ],
+  "admission": [
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "period": {
+        "id": "Pembukaan 11 November 2026. Gelombang 1: Nov 2026–Jan 2027; gelombang 2: Feb–Apr 2027; gelombang 3: Mei–Juli 2027.",
+        "en": "Opens 11 November 2026. Wave 1: Nov 2026–Jan 2027; wave 2: Feb–Apr 2027; wave 3: May–July 2027."
+      },
+      "steps": [],
+      "documents": [
+        {
+          "id": "Ijazah SD/MI (bisa menyusul)",
+          "en": "SD/MI certificate (may follow)"
+        },
+        {
+          "id": "Fotokopi akta lahir",
+          "en": "Copy of birth certificate"
+        },
+        {
+          "id": "Fotokopi kartu keluarga",
+          "en": "Copy of family card"
+        },
+        {
+          "id": "Pasfoto 3x4 (4 lembar)",
+          "en": "Four 3x4 photos"
+        }
+      ],
+      "source": {
+        "title": "SPMB 2027/2028 Yayasan Pendidikan Surau Minang (situs resmi)",
+        "url": "https://spmb.surauminang.sch.id"
+      },
+      "checked": "2026-12-29"
     }
   ]
 }

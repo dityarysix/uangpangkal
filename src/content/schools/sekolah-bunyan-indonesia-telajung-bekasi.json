@@ -1,0 +1,262 @@
+{
+  "name": "Sekolah Bunyan Indonesia Telajung Bekasi",
+  "city": "Kabupaten Bekasi",
+  "district": "Cikarang Barat",
+  "address": "Telajung, Cikarang Barat, Kabupaten Bekasi",
+  "levels": [
+    "TK",
+    "SD",
+    "SMP",
+    "SMA"
+  ],
+  "religion": "Islam",
+  "website": "https://pmb.bunyan.co.id/",
+  "fees": [
+    {
+      "level": "TK",
+      "academicYear": "2027/2028",
+      "registrationFee": 300000,
+      "entryFee": {
+        "min": 2500000
+      },
+      "tuition": {
+        "amount": 275000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Seragam",
+            "en": "Uniforms"
+          },
+          "amount": 650000
+        },
+        {
+          "label": {
+            "id": "Program 1 tahun (TK A; TK B Rp2,3 juta)",
+            "en": "One-year programme (TK A; TK B Rp2.3M)"
+          },
+          "amount": 2050000
+        },
+        {
+          "label": {
+            "id": "Kesehatan",
+            "en": "Health"
+          },
+          "amount": 125000
+        },
+        {
+          "label": {
+            "id": "Media/buku pelajaran",
+            "en": "Media and books"
+          },
+          "amount": 700000
+        },
+        {
+          "label": {
+            "id": "Pemeliharaan inventaris",
+            "en": "Inventory maintenance"
+          },
+          "amount": 50000
+        }
+      ],
+      "notes": {
+        "id": "Total TK A Rp6,65 juta, TK B Rp6,9 juta. Sumber menulis SPP 'Rp275.00' (dibaca Rp275.000).",
+        "en": "Total TK A Rp6.65M, TK B Rp6.9M. The source prints tuition as 'Rp275.00' (read as Rp275,000)."
+      },
+      "source": {
+        "title": "Panduan SPMB Sekolah Bunyan Indonesia 2027/2028 (situs resmi, PDF)",
+        "url": "https://pmb.bunyan.co.id/assets/panduan-spmb.pdf"
+      },
+      "checked": "2026-12-29"
+    },
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "registrationFee": 500000,
+      "entryFee": {
+        "min": 6000000
+      },
+      "tuition": {
+        "amount": 500000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Seragam",
+            "en": "Uniforms"
+          },
+          "amount": 1000000
+        },
+        {
+          "label": {
+            "id": "Program 1 tahun",
+            "en": "One-year programme"
+          },
+          "amount": 1700000
+        },
+        {
+          "label": {
+            "id": "Kesehatan",
+            "en": "Health"
+          },
+          "amount": 130000
+        },
+        {
+          "label": {
+            "id": "Media/buku pelajaran",
+            "en": "Media and books"
+          },
+          "amount": 850000
+        },
+        {
+          "label": {
+            "id": "Pemeliharaan inventaris",
+            "en": "Inventory maintenance"
+          },
+          "amount": 100000
+        }
+      ],
+      "notes": {
+        "id": "SDIT Bunyan Indonesia Telajung. Total dana awal tahun Rp10,78 juta termasuk SPP Juli. Ada potongan uang pangkal menurut jalur.",
+        "en": "SDIT Bunyan Indonesia Telajung. First-year initial total Rp10.78M including July tuition. Entry-fee discounts apply for some tracks."
+      },
+      "source": {
+        "title": "Panduan SPMB Sekolah Bunyan Indonesia 2027/2028 (situs resmi, PDF)",
+        "url": "https://pmb.bunyan.co.id/assets/panduan-spmb.pdf"
+      },
+      "checked": "2026-12-29"
+    },
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "registrationFee": 500000,
+      "entryFee": {
+        "min": 7000000
+      },
+      "tuition": {
+        "amount": 1500000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Keasramaan (dibayar di awal)",
+            "en": "Boarding (paid on entry)"
+          },
+          "amount": 3000000
+        },
+        {
+          "label": {
+            "id": "Program 1 tahun",
+            "en": "One-year programme"
+          },
+          "amount": 3100000
+        },
+        {
+          "label": {
+            "id": "Seragam putra",
+            "en": "Uniforms (boys)"
+          },
+          "amount": 1650000
+        },
+        {
+          "label": {
+            "id": "Seragam putri",
+            "en": "Uniforms (girls)"
+          },
+          "amount": 1850000
+        },
+        {
+          "label": {
+            "id": "Kesehatan",
+            "en": "Health"
+          },
+          "amount": 225000
+        },
+        {
+          "label": {
+            "id": "Media/buku pelajaran",
+            "en": "Media and books"
+          },
+          "amount": 850000
+        }
+      ],
+      "notes": {
+        "id": "Unit berasrama (IT). Total awal Rp17,825 juta (ikhwan) / Rp18,025 juta (akhwat) termasuk SPP Juli. Sumber menulis uang pangkal akhwat 'Rp7.000.0000' (dibaca Rp7 juta).",
+        "en": "Boarding unit. Initial total Rp17.825M (boys) / Rp18.025M (girls) including July tuition. The source prints the girls' entry fee as 'Rp7.000.0000' (read as Rp7M)."
+      },
+      "source": {
+        "title": "Panduan SPMB Sekolah Bunyan Indonesia 2027/2028 (situs resmi, PDF)",
+        "url": "https://pmb.bunyan.co.id/assets/panduan-spmb.pdf"
+      },
+      "checked": "2026-12-29"
+    },
+    {
+      "level": "SMA",
+      "academicYear": "2027/2028",
+      "registrationFee": 500000,
+      "entryFee": {
+        "min": 7000000
+      },
+      "tuition": {
+        "amount": 1500000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Keasramaan (dibayar di awal)",
+            "en": "Boarding (paid on entry)"
+          },
+          "amount": 3000000
+        },
+        {
+          "label": {
+            "id": "Program 1 tahun",
+            "en": "One-year programme"
+          },
+          "amount": 3300000
+        },
+        {
+          "label": {
+            "id": "Seragam putra",
+            "en": "Uniforms (boys)"
+          },
+          "amount": 1650000
+        },
+        {
+          "label": {
+            "id": "Seragam putri",
+            "en": "Uniforms (girls)"
+          },
+          "amount": 1850000
+        },
+        {
+          "label": {
+            "id": "Kesehatan",
+            "en": "Health"
+          },
+          "amount": 225000
+        },
+        {
+          "label": {
+            "id": "Media/buku pelajaran",
+            "en": "Media and books"
+          },
+          "amount": 850000
+        }
+      ],
+      "notes": {
+        "id": "Unit berasrama (IT). Total awal Rp18,025 juta (ikhwan) / Rp18,225 juta (akhwat) termasuk SPP Juli. Sumber menulis uang pangkal akhwat 'Rp7.000.0000' (dibaca Rp7 juta).",
+        "en": "Boarding unit. Initial total Rp18.025M (boys) / Rp18.225M (girls) including July tuition. The source prints the girls' entry fee as 'Rp7.000.0000' (read as Rp7M)."
+      },
+      "source": {
+        "title": "Panduan SPMB Sekolah Bunyan Indonesia 2027/2028 (situs resmi, PDF)",
+        "url": "https://pmb.bunyan.co.id/assets/panduan-spmb.pdf"
+      },
+      "checked": "2026-12-29"
+    }
+  ]
+}

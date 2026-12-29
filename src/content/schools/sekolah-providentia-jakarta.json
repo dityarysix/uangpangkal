@@ -47,5 +47,68 @@
       },
       "checked": "2026-11-22"
     }
+  ],
+  "admission": [
+    {
+      "level": "SD",
+      "academicYear": "2026/2027",
+      "steps": [
+        {
+          "id": "Beli formulir pendaftaran.",
+          "en": "Buy the registration form."
+        },
+        {
+          "id": "Kembalikan formulir beserta persyaratan.",
+          "en": "Return it with the requirements."
+        },
+        {
+          "id": "Pengamatan dan wawancara.",
+          "en": "Observation and interview."
+        },
+        {
+          "id": "Lakukan pembayaran.",
+          "en": "Pay."
+        },
+        {
+          "id": "Beli seragam dan buku.",
+          "en": "Buy uniforms and books."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Fotokopi akta lahir",
+          "en": "Copy of birth certificate"
+        },
+        {
+          "id": "Fotokopi kartu keluarga",
+          "en": "Copy of family card"
+        },
+        {
+          "id": "Fotokopi KTP orang tua",
+          "en": "Copy of parents' ID cards"
+        },
+        {
+          "id": "Fotokopi surat permandian (khusus Katolik)",
+          "en": "Copy of baptism certificate (Catholic applicants)"
+        },
+        {
+          "id": "Surat pindah dan surat mutasi (khusus pindahan)",
+          "en": "Transfer letters (transfer students)"
+        }
+      ],
+      "test": {
+        "id": "Pengamatan dan wawancara.",
+        "en": "Observation and interview."
+      },
+      "notes": {
+        "id": "Halaman resmi tidak menyebut tahun ajaran; dicatat sebagai 2026/2027 (asumsi saat dicek). Konfirmasi ke sekolah.",
+        "en": "The official page states no academic year; recorded as 2026/2027 (assumed at the time of checking). Confirm with the school."
+      },
+      "source": {
+        "title": "Pendaftaran – Sekolah Providentia (situs resmi)",
+        "url": "https://www.providentia.sch.id/index.php/pendaftaran/"
+      },
+      "checked": "2026-12-29"
+    }
   ]
 }

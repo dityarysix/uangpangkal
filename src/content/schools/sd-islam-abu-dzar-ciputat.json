@@ -14,6 +14,27 @@
   "fees": [
     {
       "level": "SD",
+      "academicYear": "2026/2027",
+      "registrationFee": 500000,
+      "entryFee": {
+        "min": 22000000
+      },
+      "tuition": {
+        "amount": 1000000,
+        "period": "month"
+      },
+      "notes": {
+        "id": "Data lama dari brosur 2026/2027: formulir Rp500.000, uang masuk Rp22 juta, SPP Rp1 juta per bulan.",
+        "en": "Older data from the 2026/2027 brochure: form Rp500,000, entry fee Rp22M, tuition Rp1M per month."
+      },
+      "source": {
+        "title": "Brosur SPMB SD Islam Abu Dzar 2026/2027 (situs SPMB resmi)",
+        "url": "https://spmb.abudzar.sch.id/"
+      },
+      "checked": "2026-12-29"
+    },
+    {
+      "level": "SD",
       "academicYear": "2027/2028",
       "entryFee": {
         "min": 22000000,
@@ -32,6 +53,61 @@
         "url": "https://spmb.abudzar.sch.id/index.php/persyaratan-sd-islam"
       },
       "checked": "2026-11-30"
+    }
+  ],
+  "admission": [
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "period": {
+        "id": "Pendaftaran 27 Agustus–25 Oktober 2026; berkas 2–6 November; ujian 7 November; pengumuman 13 November; daftar ulang 13–20 November 2026 (sudah lewat saat dicek).",
+        "en": "Registration 27 August–25 October 2026; documents 2–6 November; test 7 November; results 13 November; re-registration 13–20 November 2026 (already closed when checked)."
+      },
+      "steps": [
+        {
+          "id": "Isi formulir daring dan bayar biaya formulir.",
+          "en": "Fill in the online form and pay the form fee."
+        },
+        {
+          "id": "Serahkan berkas dan ikuti ujian seleksi.",
+          "en": "Submit documents and sit the selection test."
+        },
+        {
+          "id": "Lihat pengumuman lalu daftar ulang.",
+          "en": "Check the results, then re-register."
+        }
+      ],
+      "documents": [
+        {
+          "id": "Usia minimal 6 tahun pada 1 Juli 2027",
+          "en": "Minimum age 6 on 1 July 2027"
+        },
+        {
+          "id": "Fotokopi akta kelahiran",
+          "en": "Copy of birth certificate"
+        },
+        {
+          "id": "Fotokopi KTP orang tua",
+          "en": "Copy of parents' ID cards"
+        },
+        {
+          "id": "Fotokopi kartu keluarga",
+          "en": "Copy of family card"
+        },
+        {
+          "id": "Pasfoto 3x4 (2 lembar), latar merah",
+          "en": "Two 3x4 photos, red background"
+        }
+      ],
+      "test": {
+        "id": "Membaca, menulis, berhitung; mengaji dasar; kematangan/kemandirian; kuesioner orang tua.",
+        "en": "Reading, writing, arithmetic; basic Quran reading; maturity/independence; parent questionnaire."
+      },
+      "source": {
+        "title": "Persyaratan SPMB SD Islam Abu Dzar (situs resmi)",
+        "url": "https://spmb.abudzar.sch.id/index.php/persyaratan-sd-islam"
+      },
+      "checked": "2026-12-29"
     }
   ]
 }

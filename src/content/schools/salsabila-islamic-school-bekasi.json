@@ -56,6 +56,50 @@
         "published": "2026-08-12"
       },
       "checked": "2026-11-22"
+    },
+    {
+      "level": "SD",
+      "academicYear": "2027/2028",
+      "registrationFee": 800000,
+      "entryFee": {
+        "min": 18000000
+      },
+      "tuition": {
+        "amount": 1300000,
+        "period": "month"
+      },
+      "otherFees": [
+        {
+          "label": {
+            "id": "Administrasi pendidikan (1 tahun)",
+            "en": "Education administration (1 year)"
+          },
+          "amount": 7200000
+        },
+        {
+          "label": {
+            "id": "Komite (1 tahun)",
+            "en": "Committee (1 year)"
+          },
+          "amount": 250000
+        },
+        {
+          "label": {
+            "id": "Infaq pendidikan",
+            "en": "Education infaq"
+          },
+          "amount": 500000
+        }
+      ],
+      "notes": {
+        "id": "Total awal Rp27,25 juta termasuk SPP Juli 2027. Diskon bersyarat (mis. Rp4 juta untuk pendaftar eksternal yang melunasi s.d. 31 Desember 2026). Snack/katering wajib Rp30.000 per hari belajar.",
+        "en": "Initial total Rp27.25M including July 2027 tuition. Conditional discounts (e.g. Rp4M for external applicants paying in full by 31 December 2026). Compulsory snack/catering Rp30,000 per school day."
+      },
+      "source": {
+        "title": "Rincian Biaya SDIT Salsabila 2027/2028 (situs resmi, PDF)",
+        "url": "https://spmb.salsabila.sch.id/assets/uploads/sd/setting/1788532904827.pdf"
+      },
+      "checked": "2026-12-29"
     }
   ]
 }

@@ -44,5 +44,32 @@
       },
       "checked": "2026-11-22"
     }
+  ],
+  "admission": [
+    {
+      "level": "SMP",
+      "academicYear": "2027/2028",
+      "period": {
+        "id": "Pendaftaran mulai Agustus 2026.",
+        "en": "Registration from August 2026."
+      },
+      "steps": [
+        {
+          "id": "Daftar lewat tautan formulir daring yang ada di halaman SPMB.",
+          "en": "Register through the online form linked on the SPMB page."
+        }
+      ],
+      "documents": [],
+      "notes": {
+        "id": "Berlaku untuk murid baru dan pindahan TK–SMP. Biaya tidak dicantumkan.",
+        "en": "Applies to new and transfer students, TK–SMP. Fees are not listed."
+      },
+      "source": {
+        "title": "SPMB 2027/2028 – Perguruan Advent Menteng (situs resmi)",
+        "url": "https://adventmenteng.sch.id/spmb-2027-2028/",
+        "published": "2026-10-01"
+      },
+      "checked": "2026-12-29"
+    }
   ]
 }
