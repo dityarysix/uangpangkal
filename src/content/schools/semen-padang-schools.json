@@ -57,20 +57,23 @@
       "level": "SMP",
       "academicYear": "2027/2028",
       "registrationFee": 150000,
+      "entryFee": {
+        "min": 3300000,
+        "max": 5700000
+      },
       "tuition": {
         "amount": 430000,
         "period": "month"
       },
       "notes": {
-        "id": "Uang partisipasi tidak dicantumkan.",
-        "en": "The participation (entry) fee is not listed."
+        "id": "Uang partisipasi menurut tahap: Rp3,3 juta (1 Agu–31 Des 2026), Rp3,8 juta (1 Jan–30 Apr 2027), Rp5 juta (1 Mei–30 Jun 2027), Rp5,7 juta (mulai 1 Juli 2027).",
+        "en": "Participation fee by stage: Rp3.3M (1 Aug–31 Dec 2026), Rp3.8M (1 Jan–30 Apr 2027), Rp5M (1 May–30 Jun 2027), Rp5.7M (from 1 July 2027)."
       },
       "source": {
-        "title": "Pendaftaran SPMB Semen Padang Schools 2027/2028 (situs resmi)",
-        "url": "https://semenpadangschools.id/pendaftaran-spmb-semen-padang-schools-tahun-2027-2028-telah-dibuka/",
-        "published": "2026-10-07"
+        "title": "Brosur SPMB 2027/2028 Semen Padang Schools (situs SPMB resmi)",
+        "url": "https://spmb.semenpadangschools.id/testimonials/"
       },
-      "checked": "2026-12-29"
+      "checked": "2026-12-30"
     },
     {
       "level": "SMA",
