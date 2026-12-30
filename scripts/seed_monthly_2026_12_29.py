@@ -295,8 +295,8 @@ add(SPS, NAME_SP, "Kota Padang", "TK", SPB, **SPA, registrationFee=150000, entry
 add(SPS, NAME_SP, "Kota Padang", "SD", SPB, registrationFee=150000, entryFee={"min": 4000000}, tuition={"amount": 450000, "period": M},
     notes=L("Uang partisipasi Tahap 1 (12 Agustus–31 Desember 2026) Rp4 juta; tahap berikutnya tidak tercantum di brosur SD.",
             "Participation fee for stage 1 (12 August–31 December 2026): Rp4M; later stages are not on the SD brochure."))
-add(SPS, NAME_SP, "Kota Padang", "SMP", SP, registrationFee=150000, tuition={"amount": 430000, "period": M},
-    notes=L("Uang partisipasi tidak dicantumkan.", "The participation (entry) fee is not listed."))
+add(SPS, NAME_SP, "Kota Padang", "SMP", SPB, registrationFee=150000, entryFee={"min": 3300000, "max": 5700000}, tuition={"amount": 430000, "period": M},
+    notes=L("Uang partisipasi menurut tahap; rincian lihat seed_fix_2026_12_30.py.", "Participation fee by stage; see seed_fix_2026_12_30.py."))
 add(SPS, NAME_SP, "Kota Padang", "SMA", SP, registrationFee=150000, tuition={"amount": 500000, "period": M},
     notes=L("Uang partisipasi tidak dicantumkan.", "The participation (entry) fee is not listed."))
 add(SPS, NAME_SP, "Kota Padang", "SMK", SPB, registrationFee=150000, entryFee={"min": 2400000, "max": 4500000}, tuition={"amount": 450000, "period": M},
